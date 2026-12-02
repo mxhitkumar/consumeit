@@ -19,6 +19,17 @@
 .hm-hero .lede { max-width: 46ch; }
 .hm-hero .btn-row { margin-top: 0.5rem; justify-self: stretch; }
 .hm-hero__line { font-size: 0.9375rem; font-weight: 600; color: var(--text-soft); }
+/* Keyword sub-line inside the H1: reads as a quiet strapline under the slogan. */
+.hm-hero h1 .hm-hero__kw {
+  display: block;
+  max-width: 40ch;
+  margin-top: 0.9rem;
+  font-size: clamp(1.0625rem, 1.7vw, 1.3rem);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  color: var(--text-soft);
+}
 .hm-hero__art { width: 100%; max-width: 420px; margin-inline: auto; }
 @media (min-width: 900px) {
   .hm-hero__inner { grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); gap: 2rem; }
@@ -211,6 +222,22 @@
   .hm-services__head { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
   .hm-services .stick { margin-bottom: 0.5rem; }
 }
+.hm-services__more { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; margin-top: clamp(1.75rem, 3vw, 2.5rem); }
+.hm-services__sep { color: var(--line-strong); }
+
+/* ---- Our work so far (trust strip; case-study markup stays commented) ----- */
+.hm-proof__grid { display: grid; gap: 2.5rem; grid-template-columns: minmax(0, 1fr); }
+.hm-proof__copy { display: grid; gap: 1.1rem; align-content: start; }
+.hm-proof .lede { max-width: 52ch; }
+.hm-proof__p { max-width: 60ch; color: var(--text-soft); }
+.hm-proof__list { margin-top: 0.25rem; }
+.hm-proof__h { margin-bottom: 1rem; font-size: 0.9375rem; font-weight: 600; letter-spacing: -0.01em; color: var(--text-mute); }
+.hm-proof__cases { margin-top: clamp(2.5rem, 5vw, 4rem); }
+.hm-proof__casegrid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); margin-bottom: 1rem; }
+@media (min-width: 900px) {
+  .hm-proof__grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(3rem, 6vw, 5rem); align-items: start; }
+  .hm-proof__facts { padding-top: 2.25rem; }
+}
 
 /* ---- How it works --------------------------------------------------------- */
 .hm-how__head { display: grid; gap: 1.1rem; margin-bottom: clamp(2.25rem, 5vw, 4rem); }
@@ -278,11 +305,11 @@
 .hm-ind__b p { margin-top: 0.7rem; color: var(--text-soft); max-width: 36ch; }
 @media (min-width: 720px) {
   .hm-ind { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 1.5rem; row-gap: clamp(2.5rem, 5vw, 4rem); }
-  .hm-ind__b:nth-child(1) { grid-column: 1 / 8; }
-  .hm-ind__b:nth-child(2) { grid-column: 9 / 13; margin-top: clamp(2rem, 6vw, 5rem); }
-  .hm-ind__b:nth-child(3) { grid-column: 2 / 7; }
-  .hm-ind__b:nth-child(4) { grid-column: 8 / 13; margin-top: clamp(1.5rem, 4vw, 3.5rem); }
+  .hm-ind__b:nth-child(odd) { grid-column: 1 / 7; }
+  .hm-ind__b:nth-child(4n + 3) { grid-column: 2 / 7; }
+  .hm-ind__b:nth-child(even) { grid-column: 8 / 13; margin-top: clamp(1.5rem, 5vw, 4rem); }
 }
+.hm-ind__more { margin-top: 1rem; }
 
 /* ---- Honest work ---------------------------------------------------------- */
 .hm-honest .eyebrow { margin-bottom: 1.1rem; }
@@ -358,6 +385,14 @@ html:not(.js) .hm-faq .faq__a { height: auto; }
 @media (min-width: 900px) {
   .hm-faq__grid { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr); gap: clamp(3rem, 8vw, 7rem); }
 }
+
+/* ---- From the blog -------------------------------------------------------- */
+.hm-blog__inner { display: grid; gap: 1rem; justify-items: start; }
+.hm-blog__h { max-width: 28ch; font-size: clamp(1.6rem, 3.4vw, 2.5rem); }
+.hm-blog__p { max-width: 58ch; color: var(--text-soft); }
+.hm-blog__links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; margin-top: 0.25rem; }
+.hm-blog__all { font-size: 0.9375rem; color: var(--text-soft); text-decoration: underline; text-underline-offset: 3px; }
+.hm-blog__all:hover { color: var(--text); }
 
 /* ---- Final call to action ------------------------------------------------- */
 .hm-final { overflow: hidden; }

@@ -232,8 +232,22 @@
     /* Plain-language labels for the email body, in reading order. */
     var FIELDS = [
       ['name', 'Name'], ['email', 'Email'], ['company', 'Business or brand'],
-      ['website', 'Website or social link'], ['country', 'Country'], ['service', 'What I need']
+      ['website', 'Website or social link'], ['country', 'Country'], ['service', 'What I need'],
+      ['industry', 'Industry']
     ];
+
+    /* Industry pages link here as /contact.html?industry=<slug>. Only known
+       slugs are used; the label is added to the email body as "Industry: …". */
+    (function industryFromUrl() {
+      var INDUSTRIES = {
+        'coaching-institutes': 'Coaching institute', 'schools': 'School',
+        'clinics': 'Clinic or doctor', 'local-retail': 'Local shop or retail',
+        'real-estate': 'Real estate'
+      };
+      var field = form.querySelector('[name="industry"]');
+      var m = /[?&]industry=([a-z-]+)(?:&|$)/.exec(w.location.search);
+      if (field && m && Object.prototype.hasOwnProperty.call(INDUSTRIES, m[1])) field.value = INDUSTRIES[m[1]];
+    })();
 
     function value(data, key) { return String(data.get(key) || '').trim(); }
 

@@ -17,6 +17,9 @@
 .sv-hero__copy > :nth-child(3) { animation-delay: 0.16s; }
 .sv-hero__copy > :nth-child(4) { animation-delay: 0.24s; }
 .sv-hero__copy > :nth-child(5) { animation-delay: 0.32s; }
+.sv-hero__copy > :nth-child(6) { animation-delay: 0.4s; }
+.sv-hero__copy > :nth-child(7) { animation-delay: 0.48s; }
+.sv-hero .tr-pagemeta { margin-top: 1rem; }
 
 /* One hand-drawn illustration per page (generated inline SVG, drawn once) */
 .sv-art { width: 100%; max-width: 30rem; justify-self: center; }
@@ -46,7 +49,7 @@
 /* Sections on a 3 / 9 rail: eyebrow and labels left, the work right */
 .sv-sec { padding-block: clamp(3rem, 7vw, 5.5rem); }
 .sv-sec--lead { padding-block: clamp(1rem, 2vw, 1.5rem) clamp(3rem, 7vw, 5.5rem); }
-.sv-rail { display: grid; gap: 1.25rem; }
+.sv-rail { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
 @media (min-width: 900px) { .sv-rail { grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); gap: 3rem; } }
 .sv-rail__h { padding-top: 0.5rem; }
 .sv-rail__m > h2 { margin-bottom: 1.5rem; max-width: 22ch; }
@@ -115,6 +118,40 @@ html:not(.js) .sv-faq .ico { display: none; }
 .sv-strip h2 { font-size: clamp(2rem, 4.6vw, 3.4rem); letter-spacing: -0.035em; }
 .sv-strip__r { display: grid; gap: 1.75rem; justify-items: start; }
 .sv-strip .stick { max-width: 26rem; font-size: 1.125rem; }
+
+/* Explained: question H2s, a direct answer first, then detail (AEO) */
+.sv-qa { display: grid; gap: clamp(2.5rem, 5vw, 3.5rem); }
+.sv-qa__item { display: grid; gap: 1rem; padding-top: clamp(1.75rem, 3.5vw, 2.5rem); border-top: 1px solid var(--line-strong); }
+.sv-qa__item:first-child { padding-top: 0; border-top: 0; }
+.sv-qa h2 { font-size: clamp(1.45rem, 2.8vw, 2.05rem); line-height: 1.15; letter-spacing: -0.028em; max-width: 26ch; }
+.sv-qa p { color: var(--text-soft); max-width: 64ch; }
+.sv-qa .sv-qa__a { font-size: clamp(1.0625rem, 1.5vw, 1.1875rem); line-height: 1.55; color: var(--text); }
+.sv-qa strong { color: var(--text); font-weight: 600; }
+.sv-qa a, .sv-read a, .sv-rail__m > .lede a, .sv-gh h3 a, .sv-head__sub a {
+  color: var(--accent-ink); text-decoration: underline; text-underline-offset: 0.15em; text-decoration-thickness: 1px;
+}
+.sv-qa a:hover, .sv-read a:hover, .sv-rail__m > .lede a:hover, .sv-gh h3 a:hover { text-decoration-thickness: 2px; }
+.sv-gh h3 a { color: inherit; }
+.sv-list--one { grid-template-columns: minmax(0, 1fr); max-width: 64ch; }
+.sv-qa__more { margin-top: clamp(2rem, 4vw, 2.75rem); }
+.sv-read { margin-top: clamp(2rem, 4vw, 2.75rem); padding: 1rem 1.25rem; max-width: 64ch; border-left: 3px solid var(--accent); background: var(--mint); color: var(--text-soft); }
+.sv-head__sub { color: var(--text-mute); }
+
+/* Cost drivers table. It wraps rather than scrolling at phone width. */
+.sv-tablewrap { max-width: 64ch; overflow-x: auto; }
+.sv-table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; line-height: 1.5; }
+.sv-table caption { text-align: left; padding-bottom: 0.6rem; font-size: 0.875rem; color: var(--text-mute); }
+.sv-table th, .sv-table td { padding: 0.75rem 1rem 0.75rem 0; text-align: left; vertical-align: top; border-top: 1px solid var(--line); }
+.sv-table thead th { font-size: 0.8125rem; font-weight: 600; color: var(--text-mute); border-top: 0; border-bottom: 1px solid var(--line-strong); }
+.sv-table tbody th { width: 40%; font-weight: 600; color: var(--text); }
+.sv-table td { color: var(--text-soft); }
+@media (max-width: 479px) {
+  .sv-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .sv-table tr { display: grid; gap: 0.2rem; padding-block: 0.75rem; border-top: 1px solid var(--line); }
+  .sv-table th, .sv-table td { display: block; width: auto; padding: 0; border: 0; }
+}
+
+/* FAQ answers keep the shared accordion look; links inside use site.css. */
 
 /* Final call to action (the one ink band) */
 .sv-cta { display: grid; gap: 2rem; align-items: end; }

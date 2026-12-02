@@ -4,11 +4,48 @@
 # for Blueprint-managed services. If this site was created manually through the
 # Render dashboard, either connect it as a Blueprint or copy the header rules
 # below into  Dashboard → your static site → Settings → Headers.
+#
+# Build: tools/build.py copies ONLY the public files (pages, assets, robots.txt,
+# sitemap.xml, llms.txt) into ./dist and fails if a page is out of date with
+# _partials/ or the sitemap is stale. Repo internals (_partials/, tools/,
+# *.md, render.yaml, preview.py) are therefore never published.
+# MANUAL: the Render dashboard must also use Build Command
+# "python3 tools/build.py" and Publish Directory "./dist" unless this service
+# is Blueprint-managed (see README "Deployment").
 services:
   - type: web
     runtime: static
     name: consumeit
-    staticPublishPath: .
+    buildCommand: python3 tools/build.py
+    staticPublishPath: ./dist
+
+    # Section URLs without a page of their own. Render redirect rules answer
+    # with a 301.
+    routes:
+      - type: redirect
+        source: /industries
+        destination: /industries.html
+      - type: redirect
+        source: /industries/
+        destination: /industries.html
+      - type: redirect
+        source: /blog
+        destination: /blog.html
+      - type: redirect
+        source: /blog/
+        destination: /blog.html
+      - type: redirect
+        source: /services
+        destination: /service.html
+      - type: redirect
+        source: /services/
+        destination: /service.html
+      - type: redirect
+        source: /locations
+        destination: /locations/india.html
+      - type: redirect
+        source: /locations/
+        destination: /locations/india.html
 
     headers:
       # ---- Applied to every response -------------------------------------

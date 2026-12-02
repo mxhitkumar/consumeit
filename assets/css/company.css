@@ -226,3 +226,46 @@
 }
 html[data-motion="paused"] :is(.co-hero__copy > *, .co-venn__c, .co-venn__b, .co-doodle path, .co-uline path) { animation: none; }
 html[data-motion="paused"] :is(.co-venn__c, .co-node) { transform: none; }
+
+/* ---- About: story, founder, method artefacts, clients, where (Phase 2) ---------------- */
+.co-hero h1.co-h1--long { font-size: clamp(2.1rem, 4.6vw, 3.6rem); line-height: 1.06; }
+.co-say__q { margin-bottom: 1rem; font-size: 1rem; font-weight: 600; letter-spacing: 0; color: var(--text-mute); }
+.co-mini { margin-bottom: 1rem; font-size: 1rem; font-weight: 600; letter-spacing: 0; color: var(--text-mute); }
+.co-story__grid { display: grid; gap: clamp(2rem, 5vw, 3rem); align-items: start; }
+@media (min-width: 900px) {
+  .co-story__grid { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 4rem; }
+}
+.co-prose { display: grid; gap: 1rem; max-width: 62ch; }
+.co-prose p { color: var(--text-soft); line-height: 1.65; }
+.co-prose a, .co-how-note a, .co-links a { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.co-founder__grid { display: grid; gap: clamp(1.75rem, 4vw, 2.5rem); align-items: start; }
+.co-founder__grid h2 { margin-top: 0.75rem; }
+.co-founder__grid .lede { margin-top: 1rem; max-width: 40ch; }
+@media (min-width: 900px) {
+  .co-founder__grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4rem; }
+}
+.co-step__get { font-size: 0.9375rem; }
+.co-step__get strong { color: var(--text); font-weight: 600; }
+.co-step > .co-step__get { grid-column: 2; }
+.co-types .ix__t { font-size: clamp(1.05rem, 1.8vw, 1.25rem); }
+.co-more { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.co-where { display: grid; gap: clamp(1.75rem, 4vw, 2.5rem); align-items: start; }
+.co-where h2 { margin-top: 0.75rem; }
+.co-where .lede { margin-top: 1rem; max-width: 44ch; }
+@media (min-width: 900px) {
+  .co-where { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 4rem; }
+}
+.co-links { list-style: none; display: grid; gap: 0.6rem; margin-top: 1.5rem; padding: 0; }
+
+/* ---- Contact: questions after the form and the NAP block --------------------------------- */
+.co-qa { display: grid; gap: clamp(1.75rem, 4vw, 2.5rem); align-items: start; }
+.co-qa h2 { margin-top: 0.75rem; }
+.co-qa .lede { margin-top: 1rem; max-width: 40ch; }
+@media (min-width: 900px) {
+  .co-qa { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4rem; }
+}
+.co-qa .faq__a p a { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+html:not(.js) .co-qa .faq__a { height: auto; }
+.co-qa .faq h3 { font-size: inherit; font-weight: inherit; letter-spacing: normal; line-height: inherit; }
+.co-next__a { margin-top: 1rem; max-width: 52ch; }
+.co-types .ix__t { grid-column: 2 / -1; }

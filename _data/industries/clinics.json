@@ -1,0 +1,158 @@
+{
+  "slug": "clinics",
+  "order": 3,
+  "status": "live",
+  "name": "Clinics and doctors",
+  "name_plural": "Clinics and doctors",
+  "audience_type": "Clinics, doctors and medical practices",
+  "title": "Digital Marketing for Clinics and Doctors | Consumeit",
+  "meta_description": "Digital marketing for clinics and doctors in India: a Google Business Profile, patient education videos and easy booking, kept within NMC advertising rules.",
+  "h1": "Digital marketing for clinics and doctors, *inside the NMC rules.*",
+  "lede": "Patient education, Google search and appointment booking for clinics in Haryana and across India, planned around the NMC's 2026 advertising guidelines and the Drugs and Magic Remedies Act.",
+  "intro": [
+    "Consumeit is a digital marketing agency in Rohtak, Haryana that helps clinics and doctors be found and understood online: a complete Google Business Profile, a website that makes booking easy, and educational videos in which the doctor explains common conditions in plain words.",
+    "Healthcare is the field where marketing habits from other businesses cause the most harm. Patient testimonials, before-and-after photos, paid reviews and \"guaranteed cure\" claims are either banned or risky for doctors in India. What works instead is slower and lasts longer: useful information, accurate listings and a smooth path from search to appointment. This page explains how we approach that work, and what we refuse to do."
+  ],
+  "card_summary": "Google listings, patient education and easy booking, inside the NMC rules.",
+  "glance": [
+    {"label": "Best first channel", "value": "Google Business Profile and a booking page"},
+    {"label": "Busiest months", "value": "Monsoon and winter, depending on your speciality"},
+    {"label": "Main rules to know", "value": "NMC advertising guidelines (2026), Drugs and Magic Remedies Act"},
+    {"label": "Number we watch", "value": "Appointments booked online and by phone"}
+  ],
+  "h2": {
+    "short": "What does digital marketing for a clinic involve?",
+    "pains": "Common problems for clinics and doctors",
+    "channels": "Which marketing channels work for clinics and doctors?",
+    "formats": "What content can a doctor post?",
+    "rules": "What advertising rules apply to doctors and clinics in India?",
+    "kpis": "How do you measure marketing for a clinic?",
+    "plan": "What would the first 90 days look like for a clinic?",
+    "season": "Are there busy seasons for clinics?",
+    "services": "Consumeit services that fit a clinic",
+    "faq": "Questions doctors and clinics often have"
+  },
+  "pain_points": [
+    {"title": "Patients reach the wrong address", "body": "Old listings, a duplicate profile from a previous clinic or wrong timings send patients to a closed door. Many clinics don't know how many listings exist in their name."},
+    {"title": "Unsure what is allowed", "body": "Other clinics post patient videos and discount offers, and you can't tell whether that is allowed or just hasn't been caught yet. You would rather post nothing than risk your registration."},
+    {"title": "No time to make content", "body": "Between OPD hours and emergencies there is no time to write captions or edit videos. Any plan has to fit into one short recording session a month."},
+    {"title": "Reviews you can't control", "body": "One angry review sits at the top of your listing, and the advice you hear is to buy positive ones. That breaks the rules, so you are left wondering what you can do."}
+  ],
+  "channels": [
+    {"priority": 1, "channel": "Google Business Profile", "why": "Most patients search for the doctor or clinic by name, or for \"dermatologist near me\", and decide from the map listing. Correct timings, specialities, doctor names, photos of the clinic and a booking link matter more than any social post."},
+    {"priority": 2, "channel": "A simple website with doctor profiles and booking", "why": "Patients check qualifications and experience before booking. A clear page for each doctor, what the clinic treats, consultation fees if you choose to show them, and an online or WhatsApp booking path turn searches into appointments."},
+    {"priority": 3, "channel": "Educational videos on YouTube and Instagram", "why": "Short, factual explainers by the doctor, such as when a fever needs a check-up, build trust and get shared. They must teach, not sell: no cure promises, no patient faces and no before-and-after images."},
+    {"priority": 4, "channel": "WhatsApp for appointments and reminders", "why": "Patients prefer to message. A WhatsApp Business number with quick replies for timings, location and booking, plus appointment reminders, cuts missed visits and front-desk calls."}
+  ],
+  "skip": [
+    {"channel": "Patient testimonial videos", "why": "The NMC's 2026 guidelines bar using patient testimonials to promote a doctor, even when the patient agrees. We don't film or post them."},
+    {"channel": "Before-and-after photos", "why": "The same guidelines prohibit advertising results this way, and the photos raise privacy problems of their own."},
+    {"channel": "Bought reviews, ratings or followers", "why": "Buying or manipulating reviews and followers is prohibited for doctors and breaks Google's own policy. A calm reply to a bad review does more good."},
+    {"channel": "Discounts and free-procedure offers", "why": "Offers that push people towards consultations or treatment they may not need are barred. Fees can be shared as plain information instead."}
+  ],
+  "formats": [
+    {"format": "Doctor explains", "example_topic": "Three signs that a child's cough needs a doctor visit, in two minutes"},
+    {"format": "Myth or fact Reel", "example_topic": "Does eating sugar cause diabetes? A diabetologist answers in plain words"},
+    {"format": "What to expect at your first visit", "example_topic": "What happens in a first physiotherapy session, and what to bring"},
+    {"format": "Seasonal health advice", "example_topic": "Dengue season: when to get tested, and warning signs to watch for"},
+    {"format": "Clinic walk-through", "example_topic": "Reception, waiting area and how the token system works, with no patients on camera"},
+    {"format": "Doctor profile", "example_topic": "Qualifications, registration details and the conditions the doctor treats most often"}
+  ],
+  "compliance": [
+    {
+      "rule": "NMC Guidelines on Ethical Advertising and Public Communication (6 Oct 2026)",
+      "plain_meaning": "These apply to registered doctors, hospitals and medical institutions. As reported, they bar patient testimonials used for promotion, before-and-after photos, buying or manipulating reviews, ratings and followers, AI-made endorsements, and pay-per-patient deals with agencies or platforms. Health education is allowed.",
+      "note": "The official notice is a scanned PDF. We read it in full with you before planning any content.",
+      "source_label": "NMC notice, 6 Oct 2026",
+      "source_url": "https://nmc.org.in/whats-new/download/1874",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "rule": "NMC Registered Medical Practitioner (Professional Conduct) Regulations, 2023",
+      "plain_meaning": "Notified in August 2023 and held in abeyance later that month. Until that changes, the 2002 Code of Medical Ethics Regulations apply, and they treat soliciting patients through advertising as unethical. So we plan education, not promotion.",
+      "source_label": "NMC, Code of Medical Ethics Regulations, 2002",
+      "source_url": "https://nmc.org.in/page/rules-regulations-rules-regulations-of-erstwhile-mci-code-of-medical-ethics-regulations-2002",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "rule": "Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954",
+      "plain_meaning": "Ads may not claim that a drug or remedy diagnoses, cures or prevents the diseases and conditions listed in the Act, and \"magic\" cure claims are banned outright. We keep treatment claims out of all marketing copy.",
+      "note": "The Act's own page on India Code did not load when we checked, so we link to the India Code home page; search for the Act's title there.",
+      "source_label": "India Code (official texts of Indian laws)",
+      "source_url": "https://www.indiacode.nic.in/",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "rule": "Google Maps policy on fake engagement",
+      "plain_meaning": "Reviews must not be paid for, rewarded with discounts or free services, written by staff, or asked for only from happy patients. Breaking this can get reviews removed from your listing.",
+      "source_label": "Google, prohibited and restricted content",
+      "source_url": "https://support.google.com/contributionpolicy/answer/7400114",
+      "last_checked": "2026-12-02"
+    }
+  ],
+  "kpis": [
+    {"metric": "Appointments booked", "why": "Online, on WhatsApp and by phone, counted by where the patient found you. This is the number that matters."},
+    {"metric": "Calls and direction requests from Google", "why": "Shows how many people acted on the map listing, month by month."},
+    {"metric": "Missed appointments", "why": "Reminders should reduce no-shows. If they don't, we change the reminder timing or wording."},
+    {"metric": "Repeat questions at the front desk", "why": "When reception hears fewer of the same questions about timings, fees or preparation, the website and videos are doing their job."}
+  ],
+  "kpi_note": "We don't chase follower counts, and we never report a star rating as something we achieved. Ratings belong to your patients.",
+  "plan_90": [
+    {"weeks": "Weeks 1–2", "phase": "Clean up the listings", "actions": [
+      "Find every listing in the clinic's or doctor's name and fix or merge duplicates where Google allows",
+      "Complete the Google Business Profile with timings, specialities, doctors and a booking link",
+      "Review current posts and remove testimonials, before-and-after images and claims that break the rules",
+      "Agree on the topics each doctor is comfortable explaining"
+    ]},
+    {"weeks": "Weeks 3–6", "phase": "Make booking easy", "actions": [
+      "Publish or fix doctor profile pages with qualifications and registration details",
+      "Set up WhatsApp Business with quick replies and appointment reminders",
+      "Record the first batch of educational videos in one short session",
+      "Add tracking so each appointment request shows its source"
+    ]},
+    {"weeks": "Weeks 7–12", "phase": "Educate steadily", "actions": [
+      "Publish one or two educational videos a week from that recording",
+      "Reply to every Google review with a short response that shares no medical details",
+      "Write two or three pages that answer common patient questions",
+      "Review appointments by source and plan the next recording"
+    ]}
+  ],
+  "seasonality": [
+    "Clinics don't have a sales season, but patient questions follow the weather. In Haryana and Delhi NCR, the monsoon and the weeks after it usually bring questions about fever, dengue and stomach infections; October and November bring smog and breathing complaints; winter brings joint pain and respiratory visits. Which of these matter depends on your speciality.",
+    "We plan educational content a few weeks before each season, so the explainer is already published when patients start searching. Nothing in it promises a cure or pushes a test or treatment; it tells people what to watch for and when to see a doctor."
+  ],
+  "season_calendar": [
+    {"months": "March to May", "what": "Heat, hydration and summer skin or eye problems; exam-time stress for students, if relevant to you"},
+    {"months": "June to September", "what": "Monsoon fevers, dengue and water-borne illness: warning signs and when to get tested"},
+    {"months": "October to November", "what": "Smog and breathing complaints; festival-season diet questions"},
+    {"months": "December to February", "what": "Cold-weather joint pain, respiratory infections and reminders about routine check-ups"}
+  ],
+  "services": [
+    {"slug": "seo", "anchor": "Local SEO for clinics", "why": "Google Business Profile clean-up and pages that answer what patients search for."},
+    {"slug": "web-development", "anchor": "Clinic website design", "why": "Doctor profiles, clear timings and an appointment form that works on a phone."},
+    {"slug": "branding-design", "anchor": "Patient education videos", "why": "Recording and editing short explainers by your doctors, with no patients on camera."}
+  ],
+  "faqs": [
+    {"q": "Can doctors in India advertise on social media?", "a": "Doctors can share educational information, but promotion is tightly limited. The NMC's guidelines of October 2026 bar patient testimonials, before-and-after photos, manipulated reviews and pay-per-patient deals. We help clinics publish useful, accurate health information and correct listings, and we check every plan against the current NMC rules."},
+    {"q": "Can a clinic ask patients for Google reviews?", "a": "Be careful here. Google forbids paying for reviews, offering rewards or asking only happy patients, and the NMC guidelines restrict doctors from seeking reviews or testimonials for promotion. Read the notice with your adviser before asking anyone. What you can always do is reply politely to every review without sharing medical details."},
+    {"q": "What can a clinic post if testimonials are not allowed?", "a": "Teach. Short videos in which the doctor explains symptoms, tests, when to visit and what to expect at a first appointment build more trust than any testimonial. Add clinic timings, location and how to book. Patients who understand you before they arrive are calmer and easier to help."},
+    {"q": "Does a clinic need a website if it has a Google listing?", "a": "The Google Business Profile brings the first click, but patients often want more: doctor qualifications, what the clinic treats, consultation fees and how to prepare. A small website answers those questions and gives you a place to send people from WhatsApp and Instagram. See [website design](/services/web-development.html)."},
+    {"q": "Can you run Google ads for a clinic?", "a": "Google allows some healthcare ads with restrictions, and Indian rules limit what doctors may promote, so we treat paid ads as the last step, not the first. If we use them, the ad points to information or booking, makes no treatment claims and never pays per patient. Many clinics need a clean listing more than ads."},
+    {"q": "Do you guarantee more patients?", "a": "No. Patient numbers depend on your care, location, fees and reputation, and an agency promising patient numbers is a warning sign. We commit to the work agreed in writing and report appointments by source every month, so you can judge whether the marketing helps."}
+  ],
+  "sibling_industries": ["schools", "local-retail"],
+  "related_posts": [
+    {"url": "/blog/how-to-choose-digital-marketing-agency-india.html", "title": "How to choose a digital marketing agency in India", "summary": "Costs, questions to ask and red flags before you hire anyone."}
+  ],
+  "cta": {
+    "h2": "Easy to find, *and easy to trust.*",
+    "lede": "Tell us your speciality, your city and how patients book today. We'll suggest what to fix first, within the rules."
+  },
+  "primary_kw": "digital marketing for clinics",
+  "secondary_kws": ["digital marketing for doctors", "healthcare marketing in India", "clinic Google Business Profile", "NMC social media rules for doctors", "clinic marketing in Haryana"],
+  "search_keywords": ["doctor", "clinic", "hospital", "dentist", "dental", "medical", "health", "physio", "healthcare", "nmc", "patients"],
+  "search_title": "Clinics and doctors",
+  "search_blurb": "Google listings and patient education, within NMC rules.",
+  "date_published": "2026-12-02",
+  "last_reviewed": "2026-12-02"
+}

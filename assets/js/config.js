@@ -1,10 +1,11 @@
 /* =============================================================================
-   ConsumeIT — Site configuration
+   Consumeit — Site configuration
    Single source of truth for every outbound contact channel and tracking id.
-   Edit THIS file only; nothing else hardcodes a phone number, email or ID.
+   The email and social links are also written into _partials/*.html and the
+   JSON-LD in _partials/ld-org.html; change them there too, then re-stamp.
    ============================================================================= */
 window.CONSUMEIT = {
-  brand: 'ConsumeIT',
+  brand: 'Consumeit',
   origin: 'https://www.consumeit.in',
 
   contact: {
@@ -14,7 +15,7 @@ window.CONSUMEIT = {
        floating WhatsApp dock and every "Chat on WhatsApp" action sitewide.
        Left empty, those controls gracefully fall back to the contact page. */
     whatsapp: '',
-    whatsappMessage: "Hi ConsumeIT, I'd like to discuss a project.",
+    whatsappMessage: "Hi Consumeit, I'd like to discuss a project.",
 
     /* Set to an E.164 number (e.g. '+919812345678') to expose call actions. */
     phone: '',
@@ -29,7 +30,7 @@ window.CONSUMEIT = {
   /* Public profiles. Empty strings are skipped when the footer renders. */
   social: {
     linkedin: '',
-    instagram: '',
+    instagram: 'https://www.instagram.com/consumeit.in/',
     x: '',
     youtube: '',
     facebook: ''

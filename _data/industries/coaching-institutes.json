@@ -1,0 +1,159 @@
+{
+  "slug": "coaching-institutes",
+  "order": 1,
+  "status": "live",
+  "name": "Coaching institutes",
+  "name_plural": "Coaching institutes",
+  "audience_type": "Coaching institutes and tuition centres",
+  "title": "Digital Marketing for Coaching Institutes | Consumeit",
+  "meta_description": "Digital marketing for coaching institutes in India: YouTube lessons, WhatsApp, Google and lead ads, planned around exam dates and the CCPA coaching ad rules.",
+  "h1": "Digital marketing for coaching institutes, *without the 100% selection claims.*",
+  "lede": "Admissions content, search and ads for coaching institutes in Rohtak, across Haryana and India, planned around exam calendars and the CCPA's 2024 coaching advertising rules.",
+  "intro": [
+    "Consumeit is a digital marketing agency in Rohtak, Haryana that plans and makes admissions marketing for coaching institutes: YouTube lessons, Reels, a Google Business Profile, enquiry pages and lead ads. We have built websites for coaching institutes, so we know the enquiry usually starts on a phone and ends in a demo class.",
+    "Students and parents compare institutes on faculty, results, fees and batch timings. The CCPA's 2024 guidelines now limit how results can be advertised, so the safest marketing is also the most convincing: show real teaching, state only facts you can prove, and make it easy to book a demo class. That is the approach on this page, whether you coach for JEE and NEET, HSSC CET and other government job exams, or HTET."
+  ],
+  "card_summary": "Admissions content, YouTube lessons and lead ads, within the CCPA coaching rules.",
+  "glance": [
+    {"label": "Best first channel", "value": "YouTube lessons plus a Google Business Profile"},
+    {"label": "Busiest enquiry months", "value": "After board and entrance results, and when exam notices come out"},
+    {"label": "Main rule to know", "value": "CCPA coaching advertising guidelines, 2024"},
+    {"label": "Number we watch", "value": "Demo classes booked, then admissions"}
+  ],
+  "h2": {
+    "short": "What does digital marketing for a coaching institute involve?",
+    "pains": "Problems coaching institutes tell us about",
+    "channels": "Which marketing channels work best for coaching institutes?",
+    "formats": "What content should a coaching institute post?",
+    "rules": "What advertising rules apply to coaching institutes in India?",
+    "kpis": "Which numbers show that admissions marketing is working?",
+    "plan": "What would the first 90 days look like for a coaching institute?",
+    "season": "When should a coaching institute advertise?",
+    "services": "Consumeit services that fit a coaching institute",
+    "faq": "Questions coaching institute owners ask us"
+  },
+  "pain_points": [
+    {"title": "Every poster says 100% selection", "body": "Every institute in town claims toppers and selections, so students stop believing any of it. You need a way to stand out that doesn't depend on a bigger claim than the next poster."},
+    {"title": "Leads that never answer the phone", "body": "Lead forms fill up in admission season, but many numbers don't pick up or were filled in by curious students with no plan to join. Counsellors spend the day calling people who were never going to come."},
+    {"title": "Faculty leave, and the content goes with them", "body": "Your best teacher's videos built the channel. When that teacher moves to another institute, the face of your marketing goes too. Content needs to belong to the institute, not to one person."},
+    {"title": "Quiet months between batches", "body": "Enquiries spike after results and exam notifications, then drop for months. Posting stops in the quiet months, so when the next season starts the page looks abandoned and you start again from zero."}
+  ],
+  "channels": [
+    {"priority": 1, "channel": "YouTube: free lessons and doubt-solving", "why": "Students search YouTube before they search for an institute. A short series of real lessons on one exam topic shows how your faculty teach, keeps working for years and gives the demo-class link a reason to be clicked."},
+    {"priority": 2, "channel": "Google Business Profile and local search", "why": "Searches like \"HSSC CET coaching in Rohtak\" or \"NEET coaching near me\" show the map first. A complete profile with batch timings, classroom photos and answers to common questions decides who gets the call."},
+    {"priority": 3, "channel": "WhatsApp for follow-up and batch updates", "why": "Parents and students answer WhatsApp faster than calls. We set up a broadcast list for people who opted in, a demo-class reminder and quick replies for fees and timings. Never bulk messages to bought lists."},
+    {"priority": 4, "channel": "Instagram Reels for reach in your city", "why": "Short clips of a teacher solving one question, or a 30-second explainer on a syllabus change, reach students in nearby towns. Reels work best at the top of the funnel, pointing to YouTube or the demo booking."},
+    {"priority": 5, "channel": "Meta and Google lead ads in admission windows", "why": "Paid ads are worth it only in the weeks when students are deciding. We run them with qualifying questions (exam, class, town) so counsellors call fewer people who were never going to join."}
+  ],
+  "skip": [
+    {"channel": "Buying \"student databases\"", "why": "Bought phone lists are often outdated, can break data protection and telemarketing rules, and train students to ignore your number. Opt-in leads are slower, but they answer."},
+    {"channel": "Topper posters without proper consent", "why": "Using a student's photo or rank without written consent taken after the result is exactly what the CCPA guidelines target. We won't design them."},
+    {"channel": "Paid follower growth", "why": "Bought followers don't book demo classes, and an inflated count makes your real engagement look worse."}
+  ],
+  "formats": [
+    {"format": "Ten-minute topic lesson", "example_topic": "Three previous-year HSSC CET reasoning questions, solved step by step"},
+    {"format": "Doubt-solving Reel", "example_topic": "One NEET biology diagram explained in 45 seconds"},
+    {"format": "Exam notice explainer", "example_topic": "What changed in this year's HTET notification, and who is eligible"},
+    {"format": "Faculty introduction", "example_topic": "Meet the physics teacher: how a doubt class runs and how tests are checked"},
+    {"format": "Study plan carousel", "example_topic": "A 60-day revision plan before JEE Main session 2"},
+    {"format": "Parent FAQ video", "example_topic": "Fees, refund policy and batch size, answered by the director on camera"},
+    {"format": "Classroom walk-through", "example_topic": "Library, test hall and the batch timetable board"}
+  ],
+  "compliance": [
+    {
+      "rule": "CCPA Guidelines for Prevention of Misleading Advertisement in Coaching Sector, 2024",
+      "plain_meaning": "No false or unprovable claims about selections, ranks, success rates, guaranteed admission or job security. Courses, duration, faculty, fees and refund terms must be described truthfully, and disclaimers must be in the same font size as the main claim.",
+      "source_label": "PIB release, CCPA, 13 Nov 2024",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2073013",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "rule": "Same guidelines: student results and testimonials",
+      "plain_meaning": "A successful student's name, photo or testimonial can be used only with written consent taken after the result. The ad must show the student's name, rank and the course they took, and say whether that course was paid for.",
+      "source_label": "PIB release, CCPA, 13 Nov 2024",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2073013",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "rule": "Same guidelines: false urgency",
+      "plain_meaning": "No invented scarcity such as \"only 5 seats left\" to rush a decision. We state seat limits only when you can show them.",
+      "source_label": "PIB release, CCPA, 13 Nov 2024",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2073013",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "rule": "ASCI Guidelines for Influencer Advertising in Digital Media",
+      "plain_meaning": "If a YouTuber or student creator promotes your institute for money, free classes or any other benefit, the post itself must carry a clear label such as #ad. A note in the bio is not enough.",
+      "source_label": "ASCI influencer guidelines",
+      "source_url": "https://www.ascionline.in/social/guidelines/",
+      "last_checked": "2026-12-02"
+    }
+  ],
+  "kpis": [
+    {"metric": "Demo classes booked", "why": "The clearest sign that marketing reached the right student. We count bookings by source: YouTube, Google, WhatsApp or ads."},
+    {"metric": "Demo-to-admission rate", "why": "Shows whether the leads were real and whether the demo class convinced them. A low rate points to lead quality or the demo itself, not the ads."},
+    {"metric": "Cost per admission from paid ads", "why": "Ad spend divided by the admissions that came from ads, so you can compare it with your fee and decide how much to spend next season."},
+    {"metric": "Lessons watched to the end", "why": "Watch time on lesson videos tells us which teachers and topics hold attention, and what to film next."}
+  ],
+  "kpi_note": "We don't report follower counts or reach as success. A Reel can go viral with students from other states who will never join a batch in your town.",
+  "plan_90": [
+    {"weeks": "Weeks 1–2", "phase": "Fix the basics", "actions": [
+      "Complete the Google Business Profile: courses, batch timings, classroom photos and answers to common questions",
+      "Set up a demo-class booking page with a short form and a WhatsApp option",
+      "Check every current ad and poster against the CCPA guidelines and remove claims you can't prove",
+      "Agree on the two or three exams to focus on first"
+    ]},
+    {"weeks": "Weeks 3–6", "phase": "Start teaching in public", "actions": [
+      "Film and publish the first lesson series with one or two faculty members",
+      "Cut two or three Reels a week from those lessons",
+      "Start a WhatsApp broadcast for students who opted in, with one useful update a week",
+      "Set up tracking so every demo booking shows where it came from"
+    ]},
+    {"weeks": "Weeks 7–12", "phase": "Add paid reach and review", "actions": [
+      "Run lead ads in the admission window, with qualifying questions",
+      "Compare demo bookings and admissions by channel",
+      "Drop the formats that didn't lead to bookings and film more of those that did",
+      "Agree on the plan for the next admission season"
+    ]}
+  ],
+  "seasonality": [
+    "Coaching demand follows exam calendars, not the festive calendar. For JEE and NEET, many families decide in the weeks after board and entrance results, roughly April to June, when new and repeater batches start. For HSSC CET, HTET and other state exams, the trigger is the official notification: enquiries can jump the week a notice comes out, whatever the month.",
+    "We keep a calendar of the exams you coach for and check official notices from bodies such as NTA, HSSC and the Board of School Education Haryana, because dates move from year to year. Ads go live when students are deciding; lessons and Reels keep running in between, so the channel is alive when the next season opens."
+  ],
+  "season_calendar": [
+    {"months": "January to March", "what": "Board exams and the first JEE Main session: revision content, test series and crash-course awareness"},
+    {"months": "April to June", "what": "Board and entrance results: the main window for new and repeater batches, demo classes and lead ads"},
+    {"months": "July to September", "what": "Batches settle: parent updates, foundation courses for younger students"},
+    {"months": "October to December", "what": "Mock tests and revision for winter and spring exams; plan next year's admission content"},
+    {"months": "Any month", "what": "A new HSSC, HTET or other state exam notification: an explainer video within days, then targeted ads"}
+  ],
+  "services": [
+    {"slug": "digital-marketing", "anchor": "Social media marketing and lead ads", "why": "Reels, YouTube planning, WhatsApp follow-up and Meta or Google ads in admission windows."},
+    {"slug": "web-development", "anchor": "Coaching institute website design", "why": "Course pages, batch timings and a demo-class booking form that works on a phone."},
+    {"slug": "seo", "anchor": "Local SEO for coaching searches", "why": "A Google Business Profile and a page for each exam you coach, so you show up in local searches."},
+    {"slug": "branding-design", "anchor": "Lesson video editing", "why": "Editing for lesson series, Reels cut from lessons and simple thumbnails."}
+  ],
+  "faqs": [
+    {"q": "Can we still advertise our toppers?", "a": "Yes, with care. Under the CCPA's 2024 coaching guidelines you need the student's written consent, taken after the result, and the ad must show their name, rank and the course they actually took, including whether it was paid. We design results posts only when you can share that consent and proof."},
+    {"q": "Which works better for coaching admissions, YouTube or Instagram?", "a": "They do different jobs. YouTube is where students search for lessons and compare teachers, and a good lesson keeps bringing enquiries for years. Instagram Reels reach students nearby quickly. We usually start with YouTube lessons and cut Reels from them, so one shoot feeds both."},
+    {"q": "How much should a coaching institute spend on ads?", "a": "It depends on your fee, your seats and how many admissions you need, so we don't quote a standard figure. We start with a small test budget in the admission window, measure the cost per demo class and per admission, and only then suggest more. Ad spend is paid to Meta or Google, separate from our fee; see [pricing](/pricing.html)."},
+    {"q": "Should our videos be in Hindi or English?", "a": "Use the language your teachers use in class. Many students in Haryana prefer Hindi or a mix of Hindi and English, especially for government job exams, while JEE and NEET students are often comfortable with more English. We agree the language for each course before filming and add captions so videos work with the sound off."},
+    {"q": "Can you guarantee a number of admissions?", "a": "No. Admissions depend on your teaching, fees, results, location and competition, and no honest agency controls those. We promise the work we agree in writing, and we report demo bookings and admissions by channel every month so you can see what the marketing is doing."},
+    {"q": "Do you work with coaching institutes outside Rohtak?", "a": "Yes. We are based in Rohtak, Haryana and work online with institutes across India. Your team can film lessons on a phone with a simple setup we explain, and if you need help with filming or editing, we include it in the written quote before any work starts."}
+  ],
+  "sibling_industries": ["schools", "local-retail"],
+  "related_posts": [
+    {"url": "/blog/how-to-choose-digital-marketing-agency-india.html", "title": "How to choose a digital marketing agency in India", "summary": "Costs, questions to ask and red flags before you hire anyone."}
+  ],
+  "cta": {
+    "h2": "More demo classes, *fewer empty claims.*",
+    "lede": "Tell us which exams you coach for and when your next batch starts. We'll suggest the first three things to do."
+  },
+  "primary_kw": "digital marketing for coaching institutes",
+  "secondary_kws": ["coaching institute marketing", "coaching centre advertising rules", "admissions marketing for coaching", "coaching institute marketing in Haryana", "YouTube marketing for coaching"],
+  "search_keywords": ["coaching", "coaching institute", "coaching centre", "tuition", "institute", "jee", "neet", "htet", "hssc", "cet", "admissions", "batch", "ccpa"],
+  "search_title": "Coaching institutes",
+  "search_blurb": "Admissions marketing within the CCPA coaching rules.",
+  "date_published": "2026-12-02",
+  "last_reviewed": "2026-12-02"
+}

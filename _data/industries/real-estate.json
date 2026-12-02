@@ -1,0 +1,160 @@
+{
+  "slug": "real-estate",
+  "order": 5,
+  "status": "live",
+  "name": "Real estate",
+  "name_plural": "Real estate businesses",
+  "audience_type": "Real estate developers, builders and registered agents",
+  "title": "Digital Marketing for Real Estate in Haryana | Consumeit",
+  "meta_description": "Real estate digital marketing in Haryana: qualified leads, site-visit videos and RERA-compliant ads for projects in Rohtak, Sonipat, Gurugram and nearby areas.",
+  "h1": "Real estate digital marketing in Haryana, *for site visits, not just leads.*",
+  "lede": "Lead forms with qualifying questions, project walk-through videos and RERA-compliant creatives for builders, developers and channel partners in Rohtak, Sonipat, Gurugram and the rest of Haryana.",
+  "intro": [
+    "Consumeit is a digital marketing agency in Rohtak, Haryana that plans property marketing around one goal: buyers who turn up for a site visit. We make project and locality videos, set up lead forms that ask the right questions, and design ads that carry the project's RERA registration number and the authority's website, as the law requires.",
+    "Property buyers research for months, compare several projects and involve the whole family before they visit. Cheap leads from instant forms rarely survive that process, and a sales team that calls hundreds of uninterested numbers loses heart. Better marketing here means fewer, better leads: honest information on price, possession and location, clear answers to loan and approval questions, and a fast, polite follow-up."
+  ],
+  "card_summary": "Qualified leads, walk-through videos and RERA-compliant ads across Haryana.",
+  "glance": [
+    {"label": "Best first channel", "value": "Lead forms with qualifying questions, plus walk-through videos"},
+    {"label": "Busiest months", "value": "Navratri to Diwali; quieter during Shraadh and Kharmas"},
+    {"label": "Main rule to know", "value": "RERA number and the authority's website in every ad"},
+    {"label": "Number we watch", "value": "Site visits, then bookings"}
+  ],
+  "h2": {
+    "short": "What does digital marketing for real estate involve?",
+    "pains": "Common problems for builders and brokers",
+    "channels": "Which channels bring real estate leads who actually visit?",
+    "formats": "What content works for a real estate project?",
+    "rules": "What advertising rules apply to real estate in Haryana?",
+    "kpis": "Which numbers matter in real estate marketing?",
+    "plan": "What would the first 90 days look like for a project?",
+    "season": "When do property buyers in Haryana decide?",
+    "services": "Consumeit services that fit real estate",
+    "faq": "Questions builders and brokers often have"
+  },
+  "pain_points": [
+    {"title": "Hundreds of leads, few site visits", "body": "Instant lead forms make it easy to submit without reading. Your team calls numbers that don't answer or were filled in by mistake, and the cost per lead looks great until you count the visits."},
+    {"title": "Every project looks the same online", "body": "Rendered towers, \"luxury living\" and \"prime location\" on every ad in Gurugram and Sonipat. Buyers can't tell projects apart and scroll past all of them."},
+    {"title": "Unsure what RERA needs in an ad", "body": "Brokers and channel partners make their own creatives, often without the registration number, and the project carries the risk."},
+    {"title": "Buyers ask questions the ads don't answer", "body": "Possession date, approvals, loan tie-ups, maintenance charges, the drive to the highway or IMT. When the answer isn't online, the buyer moves to a project that explains itself."}
+  ],
+  "channels": [
+    {"priority": 1, "channel": "Meta lead forms with qualifying questions", "why": "Higher-intent forms ask about budget, preferred configuration, timeline and whether the buyer knows the location. Fewer people submit, but more of them visit. We connect the form to a fast WhatsApp or phone follow-up."},
+    {"priority": 2, "channel": "Google Search for project and locality searches", "why": "People searching a project name, \"plots in Rohtak\" or \"flats on Dwarka Expressway\" are already comparing. Search ads and a fast project page catch that intent and stop competitors taking your project-name searches."},
+    {"priority": 3, "channel": "YouTube walk-throughs and locality videos", "why": "A real walk-through of the sample flat, the site and the drive from the nearest landmark answers more than a brochure, and filters out buyers for whom the location doesn't work."},
+    {"priority": 4, "channel": "WhatsApp follow-up and visit reminders", "why": "A quick reply with the brochure, price sheet, location pin and visit slots, then a reminder the day before, turns more enquiries into visits."},
+    {"priority": 5, "channel": "Project pages that answer real questions", "why": "One page per project with RERA details, price range, possession timeline, approvals, payment plans and a map, built to load quickly on a phone."}
+  ],
+  "skip": [
+    {"channel": "\"Assured returns\" and price-rise promises", "why": "Guaranteed returns or appreciation are claims most projects can't prove, and they invite misleading-advertisement complaints. We describe the project, not a profit."},
+    {"channel": "Bought \"investor\" databases", "why": "Purchased lists are usually stale and sold to every competitor. They waste calling time and can break data protection rules."},
+    {"channel": "Ads before RERA registration", "why": "The RERA Act bars advertising a project that needs registration before it is registered. We wait for the number."}
+  ],
+  "formats": [
+    {"format": "Site walk-through video", "example_topic": "Sample flat, tower progress and clubhouse, filmed on a weekday at the actual site"},
+    {"format": "Locality drive video", "example_topic": "The drive from IMT Rohtak to the project in real time, with landmarks"},
+    {"format": "Price and payment-plan explainer", "example_topic": "What the all-inclusive price covers, and which charges are extra"},
+    {"format": "RERA check explainer", "example_topic": "How to look up this project's registration on the HRERA website"},
+    {"format": "Construction progress update", "example_topic": "This quarter's progress, with dated photos"},
+    {"format": "Buyer question answered", "example_topic": "What documents does a home loan for a plot usually need?"},
+    {"format": "Neighbourhood guide", "example_topic": "Schools, hospitals and markets within 5 km of the project"}
+  ],
+  "compliance": [
+    {
+      "rule": "RERA Act, 2016, Section 3: register before advertising",
+      "plain_meaning": "A project that needs registration can't be advertised, marketed, booked or sold until the state authority registers it. In Haryana that is HRERA Gurugram for Gurugram district and HRERA Panchkula for the other districts, including Rohtak and Sonipat.",
+      "source_label": "MoHUA, RERA Act, 2016",
+      "source_url": "https://mohua.gov.in/cms/real-estate-regulation-and-development-act-2016.php",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "rule": "RERA Act, 2016, Section 11(2): details in every ad",
+      "plain_meaning": "Every advertisement and prospectus must prominently show the authority's website address and the project's registration number. We put both on every creative, including those made for channel partners.",
+      "note": "HRERA can set its own format for these details, so we check its current directions before each campaign.",
+      "source_label": "Haryana RERA",
+      "source_url": "https://haryanarera.gov.in/",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "rule": "RERA Act, 2016, Section 9: agent registration",
+      "plain_meaning": "Brokers and channel partners who help sell units in a registered project must themselves be registered as real estate agents with the authority. We ask partners for their registration before sharing any creatives.",
+      "source_label": "MoHUA, RERA Act, 2016",
+      "source_url": "https://mohua.gov.in/cms/real-estate-regulation-and-development-act-2016.php",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "rule": "CCPA Guidelines for Prevention of Misleading Advertisements, 2022",
+      "plain_meaning": "Claims about distance, amenities, approvals or price must be true and complete. \"Only 5 units left\" must be true, and conditions on offers must be clear, not hidden in fine print.",
+      "source_label": "PIB release, CCPA, 10 Jun 2022",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1832906",
+      "last_checked": "2026-12-02"
+    }
+  ],
+  "kpis": [
+    {"metric": "Cost per site visit", "why": "Ad spend divided by completed site visits. This is the number we optimise, not the cost per lead."},
+    {"metric": "Lead-to-visit rate by source", "why": "Shows which channel and which form bring people who actually come to the site."},
+    {"metric": "Time to first reply", "why": "Property enquiries cool quickly, so we track how fast the first WhatsApp message or call goes out."},
+    {"metric": "Bookings by source", "why": "The final number, traced back to the channel and campaign that brought the buyer."}
+  ],
+  "kpi_note": "A low cost per lead is the most misleading number in property marketing. We report it, but we judge campaigns on visits and bookings.",
+  "plan_90": [
+    {"weeks": "Weeks 1–2", "phase": "Get the facts and rules right", "actions": [
+      "Collect the RERA registration, approvals, price sheet, payment plans and possession timeline",
+      "Make a creative checklist with the registration number and HRERA website, for your team and channel partners",
+      "Set up a fast project page with a map, FAQs and visit booking",
+      "Agree on lead qualifying questions with the sales team"
+    ]},
+    {"weeks": "Weeks 3–6", "phase": "Film and launch", "actions": [
+      "Film the site walk-through, the sample flat and a locality drive",
+      "Launch lead forms and search ads with a modest test budget",
+      "Set up WhatsApp replies with the brochure, price sheet, location pin and visit slots",
+      "Track every lead from source to site visit in one sheet or CRM"
+    ]},
+    {"weeks": "Weeks 7–12", "phase": "Cut what doesn't bring visits", "actions": [
+      "Compare cost per site visit by channel, audience and form",
+      "Move budget to what brings visits and pause the rest",
+      "Publish construction updates and answer recurring buyer questions",
+      "Plan the festive-season push"
+    ]}
+  ],
+  "seasonality": [
+    "Property decisions in Haryana follow the family calendar as much as the market. Many buyers prefer to book during auspicious periods such as Navratri, Dussehra, Dhanteras and Diwali, and around Akshaya Tritiya, while Shraadh (Pitru Paksha) and Kharmas are traditionally avoided for new purchases. Year-end tax planning before March and new launches also shift demand.",
+    "We use the quiet periods to film progress, answer buyer questions and build a list of interested families, then put most of the ad budget into the weeks before an auspicious window. Local news matters too: a new road link, industrial units opening around IMT Rohtak or a new sector in Gurugram can each bring a wave of searches, and we plan content around them when they happen."
+  ],
+  "season_calendar": [
+    {"months": "Mid-January to March", "what": "After Kharmas: new launches, and buyers planning before the financial year ends"},
+    {"months": "April to June", "what": "Akshaya Tritiya bookings; summer site visits early or late in the day"},
+    {"months": "July to August", "what": "Monsoon: film progress, answer questions, build the list of interested buyers"},
+    {"months": "September", "what": "Shraadh period in most years: lighter ads while festive creatives are prepared"},
+    {"months": "October to November", "what": "Navratri to Diwali: the main booking window and the heaviest ad spend"},
+    {"months": "Mid-December to mid-January", "what": "Kharmas: many families delay bookings, so we nurture leads and share progress"}
+  ],
+  "services": [
+    {"slug": "digital-marketing", "anchor": "Real estate lead generation ads", "why": "Meta lead forms with qualifying questions, search ads and WhatsApp follow-up."},
+    {"slug": "web-development", "anchor": "Real estate project landing pages", "why": "Fast project pages with RERA details, price range, a map and visit booking."},
+    {"slug": "branding-design", "anchor": "Site walk-through videos", "why": "Walk-throughs, locality drives and progress updates, edited for YouTube and Reels."}
+  ],
+  "faqs": [
+    {"q": "Does every real estate ad in Haryana need a RERA number?", "a": "For projects that must be registered, yes. Section 11(2) of the RERA Act requires every advertisement to show the project's registration number and the authority's website address prominently, and Section 3 bars advertising before registration. We add both to every creative and check HRERA's current directions."},
+    {"q": "Why are our Facebook property leads so poor?", "a": "Instant forms make submitting too easy, so many people tap through without reading. Adding questions on budget, configuration and timeline, or using a higher-intent form, lowers the number of leads but raises the share who visit. A fast WhatsApp follow-up matters as much as the form itself."},
+    {"q": "Which is better for real estate, Google ads or Facebook ads?", "a": "They catch buyers at different stages. Google Search reaches people already searching for a project, builder or locality, so those leads tend to be warmer. Meta reaches people who weren't searching yet, which suits new launches but needs better qualifying. Most projects use both and judge them by cost per site visit."},
+    {"q": "Can channel partners use our ads?", "a": "Yes, if they are registered as real estate agents and keep the project's RERA number and the authority's website on every creative. We can make a partner kit with approved creatives and wording, so partners don't invent their own claims about price, distance or returns."},
+    {"q": "How much does real estate digital marketing cost?", "a": "It depends on the number of projects and locations and how much filming is needed, so we give a written quote rather than a standard figure. Ad spend is paid directly to Meta or Google and is separate from our fee. We start with a test budget and scale only what brings site visits. See [pricing](/pricing.html)."},
+    {"q": "Do you work with brokers as well as builders?", "a": "Yes. Builders usually need project pages, walk-through videos and launch campaigns. Brokers and channel partners usually need a strong Google Business Profile, locality content and a steady flow of buyer enquiries across several projects. Either way, every ad follows the RERA rules for the projects it shows."}
+  ],
+  "sibling_industries": ["local-retail", "coaching-institutes"],
+  "related_posts": [
+    {"url": "/blog/how-to-choose-digital-marketing-agency-india.html", "title": "How to choose a digital marketing agency in India", "summary": "Costs, questions to ask and red flags before you hire anyone."}
+  ],
+  "cta": {
+    "h2": "Fewer leads, *more site visits.*",
+    "lede": "Tell us the project, where it is and its RERA status. We'll suggest a launch plan and how we would measure it."
+  },
+  "primary_kw": "real estate digital marketing in Haryana",
+  "secondary_kws": ["real estate marketing agency", "property lead generation", "RERA advertising rules in Haryana", "real estate marketing in Gurugram", "real estate marketing in Rohtak"],
+  "search_keywords": ["real estate", "property", "builder", "developer", "broker", "channel partner", "plots", "flats", "rera", "hrera", "site visit", "gurugram", "sonipat"],
+  "search_title": "Real estate in Haryana",
+  "search_blurb": "Site-visit leads and RERA-compliant ads.",
+  "date_published": "2026-12-02",
+  "last_reviewed": "2026-12-02"
+}

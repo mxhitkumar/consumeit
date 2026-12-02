@@ -140,3 +140,27 @@ html:not(.js) .in-faq .faq__a { height: auto; }
 /* Reduced motion or paused: nothing moves, everything stays visible. */
 @media (prefers-reduced-motion: reduce) { .in-hero__main, .in-hero__side { animation: none; } }
 html[data-motion="paused"] .in-hero__main, html[data-motion="paused"] .in-hero__side { animation: none; }
+
+/* Phase 2: question-led sections on pricing, FAQ and the two location pages. */
+.in-hero__kicker { margin-bottom: 1rem; }
+.in-hero__main--long { max-width: 20ch; font-size: clamp(2.2rem, 4.8vw, 3.75rem); }
+.in-prose { display: grid; gap: 1.1rem; max-width: 44rem; }
+.in-prose > p { color: var(--text-soft); line-height: 1.65; }
+.in-prose a, .in-group__head p a, .in-two__head .stick a, .in-steps__after a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 3px; }
+.band--ink .in-prose a { color: inherit; }
+.in-sub { margin-top: 1rem; font-size: 1.2rem; letter-spacing: -0.02em; }
+.in-list { display: grid; gap: 0.75rem; padding-left: 1.25rem; color: var(--text-soft); }
+.in-list li::marker { color: var(--accent-ink); }
+.in-list strong { color: var(--text); font-weight: 600; }
+.in-table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; line-height: 1.5; }
+.in-table th, .in-table td { padding: 0.85rem 0.75rem 0.85rem 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.in-table thead th { font-size: 0.8125rem; font-weight: 600; color: var(--text-mute); border-bottom-color: var(--text); }
+.in-table tbody th { font-weight: 600; color: var(--text); min-width: 9rem; }
+.in-table td { color: var(--text-soft); }
+.in-table a { color: var(--text); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+/* Index rows inside the narrow column of .in-two: description sits under the title. */
+@media (min-width: 860px) {
+  .in-two .ix__link { grid-template-columns: 3rem minmax(0, 1fr) 2rem; gap: 0.35rem 1rem; }
+  .in-two .ix__d { grid-column: 2; justify-self: start; text-align: left; }
+  .in-two .ix__go { grid-column: 3; }
+}

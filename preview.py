@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Local preview server for the ConsumeIT static site.
+"""Local preview server for the Consumeit static site.
 
     python3 preview.py            -> http://localhost:8000
 
@@ -29,7 +29,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 
 socketserver.TCPServer.allow_reuse_address = True
 with socketserver.TCPServer(("127.0.0.1", PORT), Handler) as httpd:
-    print("ConsumeIT preview running:  http://localhost:%d" % PORT)
+    print("Consumeit preview running:  http://localhost:%d" % PORT)
     print("  homepage        http://localhost:%d/" % PORT)
     print("  campaign page   http://localhost:%d/content-creation.html" % PORT)
     print("Press Ctrl+C to stop.")

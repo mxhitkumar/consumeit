@@ -1,0 +1,67 @@
+/* Industry pages (ind- prefix): industries.html and industries/*.html.
+   Loaded after services.css, whose sv- layout (hero, rail, notes, FAQ, CTA)
+   these pages reuse. Only what services.css lacks lives here. Tokens and the
+   craft kit (.stick, .strike, .ix, .note, .legal-table) come from site.css.
+   Flat colour only; no motion beyond what site.css already gives. */
+
+/* Hero "At a glance" note */
+.ind-glance { width: 100%; max-width: 24rem; justify-self: center; }
+.ind-glance .stick { padding: 1.4rem 1.4rem 1.2rem; }
+.ind-glance__h { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.02em; color: var(--text-mute); }
+.ind-glance__list { display: grid; gap: 0.85rem; margin: 0.85rem 0 0; }
+.ind-glance__list dt { font-size: 0.8125rem; color: var(--text-mute); }
+.ind-glance__list dd { margin: 0.1rem 0 0; font-weight: 600; color: var(--text); line-height: 1.4; }
+
+/* Running prose (intro, seasons) */
+.ind-prose { display: grid; gap: 1rem; max-width: 68ch; }
+.ind-prose p { color: var(--text-soft); line-height: 1.7; }
+.ind-prose a,
+.ind-rank a, .ind-skip a, .ind-formats a, .ind-rules a, .ind-kpis a,
+.ind-plan a, .ind-season a, .sv-notes a, .ind-kpinote a, .sv-faq .faq__a a {
+  color: var(--accent-ink); text-decoration: underline; text-underline-offset: 0.18em;
+}
+.sv-rail__m > .ind-prose + .table-scroll { margin-top: 1.75rem; }
+
+/* What works here: ranked channels */
+.ind-rank { list-style: none; display: grid; gap: 1.5rem; border-top: 1px solid var(--line-strong); padding-top: 1.5rem; }
+.ind-rank__row { display: grid; grid-template-columns: 3rem minmax(0, 1fr); gap: 0 1.1rem; align-items: start; }
+.ind-rank h3 { padding-top: 0.45rem; font-size: 1.2rem; letter-spacing: -0.02em; }
+.ind-rank p { margin-top: 0.35rem; color: var(--text-soft); max-width: 60ch; }
+.ind-sub { margin-top: clamp(2.25rem, 4vw, 3rem); font-size: 1.15rem; letter-spacing: -0.02em; }
+.ind-skip { list-style: none; display: grid; gap: 1rem; margin-top: 1rem; }
+.ind-skip li { padding: 1rem 1.15rem; border: 1px dashed var(--line-strong); border-radius: var(--r-sm); }
+.ind-skip s { font-weight: 600; color: var(--text); }
+.ind-skip p { margin-top: 0.35rem; color: var(--text-soft); font-size: 0.9375rem; }
+
+/* Content formats */
+.ind-formats { display: grid; margin: 0; border-top: 1px solid var(--line-strong); }
+.ind-formats__row { display: grid; gap: 0.35rem 2rem; padding-block: 1.15rem; border-bottom: 1px solid var(--line-strong); }
+@media (min-width: 720px) { .ind-formats__row { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); } }
+.ind-formats dt { font-weight: 600; letter-spacing: -0.01em; }
+.ind-formats dd { margin: 0; color: var(--text-soft); }
+.ind-formats__k { display: block; font-size: 0.75rem; font-weight: 600; color: var(--text-mute); text-transform: uppercase; letter-spacing: 0.06em; }
+
+/* Rules and seasons tables (built on .legal-table) */
+.ind-rules, .ind-season { font-size: 0.9375rem; }
+.ind-rules th[scope="row"], .ind-season th[scope="row"] { min-width: 11rem; }
+.ind-rules td, .ind-season td { color: var(--text-soft); }
+.ind-rules td:last-child { white-space: nowrap; }
+.ind-rules__note { display: block; margin-top: 0.4rem; font-size: 0.8125rem; color: var(--text-mute); }
+.ind-legal, .ind-kpinote { margin-top: 1.25rem; max-width: 68ch; font-size: 0.875rem; }
+
+/* What we track */
+.ind-kpis { display: grid; gap: 1rem; margin: 0; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+.ind-kpis__row { padding: 1.1rem 1.2rem; border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: var(--surface); }
+.ind-kpis dt { font-weight: 600; letter-spacing: -0.01em; }
+.ind-kpis dd { margin: 0.35rem 0 0; font-size: 0.9375rem; color: var(--text-soft); }
+
+/* 90-day plan: three phases */
+.ind-plan { list-style: none; display: grid; gap: 2rem; }
+@media (min-width: 900px) { .ind-plan { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem; } }
+.ind-plan__step .sv-step__n { margin-bottom: 1rem; }
+.ind-plan__weeks { font: 600 0.8125rem var(--mono); color: var(--text-mute); }
+.ind-plan h3 { margin: 0.25rem 0 0.9rem; font-size: 1.3rem; letter-spacing: -0.02em; }
+.ind-plan .sv-list { grid-template-columns: 1fr; gap: 0.6rem; }
+
+/* Hub */
+.ind-inside { margin-top: 0.5rem; }

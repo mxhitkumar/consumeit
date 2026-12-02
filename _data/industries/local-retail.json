@@ -1,0 +1,151 @@
+{
+  "slug": "local-retail",
+  "order": 4,
+  "status": "live",
+  "name": "Local shops and retail",
+  "name_plural": "Local shops",
+  "audience_type": "Local shops and retail stores",
+  "title": "Digital Marketing for Local Shops and Retail | Consumeit",
+  "meta_description": "Digital marketing for local shops in India: Google Business Profile, a WhatsApp catalogue, Instagram Reels and festive offers that bring people to the counter.",
+  "h1": "Digital marketing for local shops that *want footfall, not just likes.*",
+  "lede": "Google Business Profile, a WhatsApp catalogue, Reels and festive campaigns for clothing, sweets, jewellery, electronics and other local shops in Rohtak, across Haryana and India.",
+  "intro": [
+    "Consumeit is a digital marketing agency in Rohtak, Haryana that helps local shops get more people through the door and more orders on WhatsApp. We have built websites for local retail businesses. Many customers now check a shop on Google Maps or Instagram before they visit, and many would rather message than call.",
+    "A local shop doesn't need to reach the whole country. It needs the people within a few kilometres to know what is in stock, what it costs and when the shop is open, especially before festivals and weddings. That is the work on this page: a complete map listing, a catalogue people can browse on WhatsApp, short videos of new stock, and offers that state their conditions honestly."
+  ],
+  "card_summary": "Google Maps, a WhatsApp catalogue and festive Reels that bring people to the counter.",
+  "glance": [
+    {"label": "Best first channel", "value": "Google Business Profile and a WhatsApp catalogue"},
+    {"label": "Busiest months", "value": "Navratri to Diwali, then the wedding season"},
+    {"label": "Main rules to know", "value": "Legal Metrology declarations, honest offer terms, influencer labels"},
+    {"label": "Number we watch", "value": "Store visits, calls and WhatsApp orders"}
+  ],
+  "h2": {
+    "short": "What does digital marketing for a local shop involve?",
+    "pains": "Problems shop owners tell us about",
+    "channels": "Which marketing channels work best for local shops?",
+    "formats": "What should a local shop post on Instagram and WhatsApp?",
+    "rules": "What rules apply to shop ads and offers in India?",
+    "kpis": "How do you measure marketing for a local shop?",
+    "plan": "What would the first 90 days look like for a local shop?",
+    "season": "When should a local shop spend on marketing?",
+    "services": "Consumeit services that fit a local shop",
+    "faq": "Questions shop owners ask us"
+  },
+  "pain_points": [
+    {"title": "Customers ask \"price?\" and vanish", "body": "Every post gets comments asking the price. You reply in DMs, and most people never come back. Without prices or a catalogue, browsing stops at the first question."},
+    {"title": "Shopping apps take the festive sale", "body": "Big app discounts pull customers away in the very weeks that should be your best. Your advantage is that people can touch, try and take home the same day, but nobody is saying so."},
+    {"title": "The Maps listing is wrong or missing", "body": "An old phone number, the wrong closing time or no photos. Someone searching \"saree shop near me\" or \"mobile repair near me\" picks the shop with the better listing."},
+    {"title": "No time to post between customers", "body": "You run the counter all day. Posting happens in a spare minute, which means rarely, and almost never in the weeks before a festival, when it matters most."}
+  ],
+  "channels": [
+    {"priority": 1, "channel": "Google Business Profile", "why": "The map listing is the shop window for people searching nearby. Current timings, photos of the shop and stock, product categories, posts about new arrivals and answers to questions bring walk-ins and calls."},
+    {"priority": 2, "channel": "WhatsApp Business catalogue and broadcast", "why": "Customers already message shops on WhatsApp. A catalogue with photos, prices and sizes answers \"price?\" before anyone asks, and a broadcast to customers who opted in announces new stock and festival hours."},
+    {"priority": 3, "channel": "Instagram Reels of new stock", "why": "Short videos of products being unboxed, tried on or demonstrated reach people in your city. Showing the price in the video brings more serious messages than \"DM for price\" ever does."},
+    {"priority": 4, "channel": "Local Meta ads before festivals", "why": "A small budget, a radius of a few kilometres and a clear offer in the two or three weeks before Diwali or the wedding season. The ads stop when the season ends."}
+  ],
+  "skip": [
+    {"channel": "\"DM for price\" posts", "why": "They create work at the counter and lose shoppers who only want to compare. We show prices or price ranges wherever you are comfortable."},
+    {"channel": "Nationwide reach and celebrity influencers", "why": "Reach outside your city doesn't bring walk-ins. A local creator who actually visits the shop is worth more, with a clear #ad label."},
+    {"channel": "Fake \"sale ends today\" countdowns", "why": "False urgency is a misleading practice under consumer protection rules, and regular customers notice when the sale never ends."}
+  ],
+  "formats": [
+    {"format": "New arrivals Reel", "example_topic": "This week's lehenga colours for the wedding season, with prices"},
+    {"format": "Product demo", "example_topic": "How to choose a mixer grinder: three models compared at the counter"},
+    {"format": "Behind the counter", "example_topic": "How we pack a sweets box for Diwali orders"},
+    {"format": "Customer question answered", "example_topic": "Can I exchange a size after the festival? Our exchange policy in 30 seconds"},
+    {"format": "Festival lookbook carousel", "example_topic": "Five Karva Chauth outfits at different budgets"},
+    {"format": "How to reach us", "example_topic": "The route from the bus stand to the shop, and where to park"},
+    {"format": "Catalogue update", "example_topic": "New school-bag stock for April, added to the WhatsApp catalogue"}
+  ],
+  "compliance": [
+    {
+      "rule": "Legal Metrology (Packaged Commodities) Rules, 2011",
+      "plain_meaning": "Pre-packaged goods must carry declarations such as the maximum retail price (inclusive of all taxes), net quantity and the maker's or packer's details, and nothing may be sold above MRP. Online sellers must show those declarations on the listing too, so we keep MRP and quantity in catalogue and ad copy.",
+      "source_label": "Department of Consumer Affairs, Legal Metrology",
+      "source_url": "https://consumeraffairs.gov.in/pages/legal-metrology-division",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "rule": "CCPA Guidelines for Prevention of Misleading Advertisements, 2022",
+      "plain_meaning": "An offer called \"free\" must not hide charges, offer conditions must be clear, and disclaimers can't hide important details. Sale prices and \"limited stock\" claims must be true.",
+      "source_label": "PIB release, CCPA, 10 Jun 2022",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1832906",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "rule": "ASCI Guidelines for Influencer Advertising in Digital Media",
+      "plain_meaning": "When a local creator posts about your shop in return for money, free products or a discount, the post itself must carry a clear label such as #ad, not only a line in the bio.",
+      "source_label": "ASCI influencer guidelines",
+      "source_url": "https://www.ascionline.in/social/guidelines/",
+      "last_checked": "2026-12-02"
+    }
+  ],
+  "kpis": [
+    {"metric": "Direction requests and calls", "why": "Taps for directions and calls from the Google listing are the closest online signal of footfall. We compare them month by month and against the same festival last year."},
+    {"metric": "WhatsApp enquiries and orders", "why": "Counted with labels in WhatsApp Business, so you can see how many messages turned into a sale or a visit."},
+    {"metric": "Offer redemptions", "why": "A code word per channel shows which post or ad actually brought the customer to the counter."},
+    {"metric": "Returning customers on the broadcast list", "why": "Growth of the opted-in list, and how many people on it come back each season."}
+  ],
+  "kpi_note": "Views on a Reel are cheap and often come from outside your city. We call a post successful only when it shows up at the counter or in WhatsApp orders.",
+  "plan_90": [
+    {"weeks": "Weeks 1–2", "phase": "Fix how people find you", "actions": [
+      "Correct the Google Business Profile: timings, phone, categories and photos of the shop front, the inside and the stock",
+      "Set up WhatsApp Business with a greeting, quick replies and a first catalogue of best-sellers",
+      "Decide which products show prices and how offers will be worded",
+      "Pick one code word per channel to track offers"
+    ]},
+    {"weeks": "Weeks 3–6", "phase": "Show the stock", "actions": [
+      "Film a batch of Reels in one visit: new arrivals, demos and a how-to-reach-us video",
+      "Post two or three times a week and add each product to the catalogue",
+      "Start a broadcast list for customers who opt in at the counter",
+      "Publish a weekly Google post about new stock or opening hours"
+    ]},
+    {"weeks": "Weeks 7–12", "phase": "Push the season", "actions": [
+      "Plan the next festival or wedding-season offer with clear terms",
+      "Run a small local ad in the weeks before it",
+      "Count visits, WhatsApp orders and code-word redemptions",
+      "Keep what brought customers in and drop the rest"
+    ]}
+  ],
+  "seasonality": [
+    "For most local shops in Haryana, the year is shaped by festivals and weddings. Navratri, Dussehra, Karva Chauth, Dhanteras and Diwali, roughly October to November, are the biggest weeks for clothing, jewellery, sweets, electronics and home goods. The wedding season that follows runs through winter, and Teej, Raksha Bandhan, Lohri and Holi each bring their own shoppers.",
+    "We start festive content four to six weeks before each peak, because people browse before they buy, and run ads only in the final two or three weeks. In quiet months we build the catalogue, film stock and grow the WhatsApp list, so the next festival starts with an audience instead of from zero."
+  ],
+  "season_calendar": [
+    {"months": "January to March", "what": "Lohri, weddings and Holi; school supplies ahead of the April session"},
+    {"months": "April to June", "what": "Summer stock and Akshaya Tritiya for jewellers; build the catalogue"},
+    {"months": "July to September", "what": "Teej and Raksha Bandhan; film festive stock early and grow the broadcast list"},
+    {"months": "October to November", "what": "Navratri, Dussehra, Karva Chauth, Dhanteras and Diwali: the main push and local ads"},
+    {"months": "Late November to February", "what": "Wedding season for clothing, jewellery, gifts and electronics"}
+  ],
+  "services": [
+    {"slug": "seo", "anchor": "Local SEO and Google Business Profile", "why": "Map listing set-up, photos, posts and categories, so nearby shoppers find you first."},
+    {"slug": "digital-marketing", "anchor": "Instagram marketing and local ads", "why": "Reels of new stock, a posting plan and small radius ads before festivals."},
+    {"slug": "web-development", "anchor": "Shop website and catalogue page", "why": "A simple site with your range, prices, location and WhatsApp ordering."},
+    {"slug": "branding-design", "anchor": "Product photos and Reels editing", "why": "Editing, festival creatives and one consistent look across your posts."}
+  ],
+  "faqs": [
+    {"q": "Does a small shop really need digital marketing?", "a": "Yes, but probably less than you think. Many customers check Google Maps or Instagram before visiting, so a correct listing, real photos and quick WhatsApp replies matter most. A shop can start there, spend almost nothing on ads, and add Reels and festive campaigns once the basics are bringing calls."},
+    {"q": "Should a shop show prices on Instagram?", "a": "Where you can, yes. Price is the first question people ask, and \"DM for price\" loses shoppers who only want to compare. If prices change often, show a starting price or a range and keep exact prices in the WhatsApp catalogue, which is easy to update from your phone."},
+    {"q": "How can a shop use WhatsApp without spamming customers?", "a": "Message only customers who agreed to hear from you, for example by asking at the counter or with a QR code at billing. Send useful updates, such as new stock and festival hours, rather than daily forwards. Use the WhatsApp Business catalogue so people can browse in their own time."},
+    {"q": "How early should a shop start Diwali marketing?", "a": "Start content about four to six weeks before the festival, so people see your range while they are still deciding, and add catalogue items as stock arrives. Paid local ads work best in the last two or three weeks. After Diwali, keep posting through the wedding season instead of stopping."},
+    {"q": "Can you help a shop sell online?", "a": "We can set up a website with your range and a WhatsApp ordering path, and make product photos and listings. Full online shops with carts and payments are something we [discuss case by case](/contact.html) first. Many local shops get more from WhatsApp orders and pick-up than from a full online store."},
+    {"q": "Can you guarantee more footfall?", "a": "No. Footfall depends on your stock, prices, location and service, which no agency controls. We promise the work agreed in writing, track direction requests, calls, WhatsApp orders and code-word redemptions, and report them every month so you can see what the marketing brings to the counter."}
+  ],
+  "sibling_industries": ["real-estate", "clinics"],
+  "related_posts": [
+    {"url": "/blog/how-to-choose-digital-marketing-agency-india.html", "title": "How to choose a digital marketing agency in India", "summary": "Costs, questions to ask and red flags before you hire anyone."}
+  ],
+  "cta": {
+    "h2": "More people at the counter, *not just more likes.*",
+    "lede": "Tell us what you sell, where the shop is and which festival matters most to you. We'll suggest the first three steps."
+  },
+  "primary_kw": "digital marketing for local shops",
+  "secondary_kws": ["local business marketing in India", "retail store marketing", "Google Business Profile for shops", "WhatsApp marketing for shops", "shop marketing in Rohtak"],
+  "search_keywords": ["shop", "local shop", "store", "retail", "local business", "boutique", "jeweller", "sweets", "electronics", "near me", "whatsapp catalogue", "diwali", "small business"],
+  "search_title": "Local shops and retail",
+  "search_blurb": "Google Maps, WhatsApp catalogue and festive Reels.",
+  "date_published": "2026-12-02",
+  "last_reviewed": "2026-12-02"
+}

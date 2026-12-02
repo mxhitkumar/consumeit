@@ -1,0 +1,7 @@
+# Build output (tools/build.py); Render builds it on deploy
+dist/
+
+# OS / editor / Python clutter
+.DS_Store
+__pycache__/
+*.pyc

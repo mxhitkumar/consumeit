@@ -2,66 +2,98 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.consumeit.in/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.consumeit.in/service.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://www.consumeit.in/services/ai-automation.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <loc>https://www.consumeit.in/industries.html</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://www.consumeit.in/services/branding-design.html</loc>
-    <lastmod>2026-10-10</lastmod>
-  </url>
-  <url>
-    <loc>https://www.consumeit.in/services/digital-marketing.html</loc>
-    <lastmod>2026-10-10</lastmod>
-  </url>
-  <url>
-    <loc>https://www.consumeit.in/services/seo.html</loc>
-    <lastmod>2026-10-10</lastmod>
-  </url>
-  <url>
-    <loc>https://www.consumeit.in/services/web-development.html</loc>
-    <lastmod>2026-10-10</lastmod>
-  </url>
-  <url>
-    <loc>https://www.consumeit.in/content-creation.html</loc>
-    <lastmod>2026-10-10</lastmod>
-  </url>
-  <url>
-    <loc>https://www.consumeit.in/pricing.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <loc>https://www.consumeit.in/blog.html</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.consumeit.in/about.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.consumeit.in/blog/how-to-choose-digital-marketing-agency-india.html</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.consumeit.in/contact.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.consumeit.in/content-creation.html</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.consumeit.in/faq.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.consumeit.in/industries/clinics.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.consumeit.in/industries/coaching-institutes.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.consumeit.in/industries/local-retail.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.consumeit.in/industries/real-estate.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.consumeit.in/industries/schools.html</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.consumeit.in/locations/global.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.consumeit.in/locations/india.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.consumeit.in/pricing.html</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.consumeit.in/privacy.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.consumeit.in/services/ai-automation.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.consumeit.in/services/branding-design.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.consumeit.in/services/digital-marketing.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.consumeit.in/services/seo.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.consumeit.in/services/web-development.html</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.consumeit.in/terms.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
 </urlset>
