@@ -1089,7 +1089,7 @@ The [X], [N] and [Y] values in template A must come from the real study, never f
 
 ## 9. Implementation log (Phase 2)
 
-Phase 2 applied on 2026-12-02 on branch `rohit_branch`. Nothing is committed yet. Every page still uses a `.html` URL with an absolute, self-referencing canonical. All facts on the site come from the owner fact sheet: no invented metrics, results, reviews, ratings, certifications, client names or logos.
+Phase 2 applied on 2026-12-02 on branch `rohit_branch`, committed as `243cc11` and auto-deployed by Render. On 2026-12-03 production still published the repo root (`.`), so the Render dashboard switch in section 10 was still pending. Every page still uses a `.html` URL with an absolute, self-referencing canonical. All facts on the site come from the owner fact sheet: no invented metrics, results, reviews, ratings, certifications, client names or logos.
 
 ### 9.1 Files created or modified
 
