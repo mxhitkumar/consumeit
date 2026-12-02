@@ -297,3 +297,46 @@
   .bl-layout__aside, .band--ink { display: none; }
   .bl-prose { max-width: none; }
 }
+
+/* --------------------------------------------------------------------------
+   Hub: featured guide, topic groups (wave 2)
+   -------------------------------------------------------------------------- */
+@media (min-width: 900px) { .bl-cards--feature { grid-template-columns: minmax(0, 1fr); } }
+.bl-card--feature { background: var(--bg-warm); }
+.bl-card--feature h3 { font-size: clamp(1.4rem, 2.8vw, 2rem); max-width: 36ch; }
+.bl-card--feature p { max-width: 70ch; }
+.bl-card h4 { font-size: clamp(1.2rem, 2vw, 1.4rem); line-height: 1.28; letter-spacing: -0.02em; }
+.bl-card h4 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--r-lg); }
+.bl-card h4 a:focus-visible { outline: none; }
+
+.bl-topics ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; margin-top: 0.5rem; }
+.bl-topics a {
+  display: inline-block;
+  padding: 0.35rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.875rem;
+  color: var(--text-soft);
+}
+.bl-topics a:hover, .bl-topics a:focus-visible { border-color: var(--line-input); color: var(--text); }
+
+.bl-group { scroll-margin-top: 6rem; }
+.bl-group + .bl-group { margin-top: clamp(2.25rem, 5vw, 3.25rem); }
+.bl-group__h { font-size: clamp(1.25rem, 2.4vw, 1.6rem); letter-spacing: -0.02em; }
+.bl-group__d { margin: 0.4rem 0 1.25rem; color: var(--text-soft); max-width: 60ch; }
+.bl-more { margin-top: clamp(2rem, 4vw, 3rem); max-width: 68ch; color: var(--text-soft); }
+.bl-more a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 0.15em; }
+
+/* --------------------------------------------------------------------------
+   Post: related guides (end of every post)
+   -------------------------------------------------------------------------- */
+.bl-prose .bl-related { list-style: none; padding-left: 0; display: grid; gap: 0.75rem; }
+.bl-prose .bl-related li + li { margin-top: 0; }
+.bl-related li {
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+}
+.bl-prose .bl-related a { font-weight: 600; color: var(--text); }
+.bl-related span { display: block; margin-top: 0.2rem; font-size: 0.9375rem; color: var(--text-soft); }

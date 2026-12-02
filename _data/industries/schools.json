@@ -5,7 +5,7 @@
   "name": "Schools",
   "name_plural": "Schools",
   "audience_type": "Private schools and their management",
-  "title": "Digital Marketing for Schools in India | Consumeit",
+  "title": "School Admissions Digital Marketing in India | Consumeit",
   "meta_description": "Digital marketing for schools: admission-season content, a Google Business Profile, parent WhatsApp updates and a clear website, with consent for every photo.",
   "h1": "Digital marketing for schools that *parents can trust.*",
   "lede": "Admission-season content, a clear website and steady parent communication for private schools in Haryana and across India, with written parent consent behind every student photo.",
@@ -15,10 +15,22 @@
   ],
   "card_summary": "Admission-season content, a clear website and parent consent behind every photo.",
   "glance": [
-    {"label": "Best first channel", "value": "A website admissions page plus a Google Business Profile"},
-    {"label": "Busiest months", "value": "November to April"},
-    {"label": "Main rule to know", "value": "Written parent consent for student photos and videos"},
-    {"label": "Number we watch", "value": "Campus visits booked"}
+    {
+      "label": "Best first channel",
+      "value": "A website admissions page plus a Google Business Profile"
+    },
+    {
+      "label": "Busiest months",
+      "value": "November to April"
+    },
+    {
+      "label": "Main rule to know",
+      "value": "Written parent consent for student photos and videos"
+    },
+    {
+      "label": "Number we watch",
+      "value": "Campus visits booked"
+    }
   ],
   "h2": {
     "short": "What does digital marketing for a school involve?",
@@ -30,33 +42,94 @@
     "plan": "What would the first 90 days look like for a school?",
     "season": "When is admission season, and what happens when?",
     "services": "Consumeit services that fit a school",
-    "faq": "Questions schools often have"
+    "faq": "Questions schools often have",
+    "proof": "School projects we can show",
+    "author": "Who wrote this guide to school marketing?"
   },
   "pain_points": [
-    {"title": "Parents can't find the basics", "body": "Fees, transport routes, timings and the affiliation number are buried in a PDF or missing from the website, so the office answers the same five questions on the phone every day of admission season."},
-    {"title": "The website is years old", "body": "It was made when the school opened, nobody on staff can edit it, and it is hard to use on a phone. Parents judge the school by it anyway."},
-    {"title": "Lots of photos, no permission system", "body": "Teachers share event photos in personal WhatsApp groups and on the school page. Nobody is sure which parents agreed, and one complaint can force the whole page down."},
-    {"title": "Annual day gets all the effort", "body": "The page is busy around one or two events and silent the rest of the year, which tells parents very little about everyday teaching."}
+    {
+      "title": "Parents can't find the basics",
+      "body": "Fees, transport routes, timings and the affiliation number are buried in a PDF or missing from the website, so the office answers the same five questions on the phone every day of admission season."
+    },
+    {
+      "title": "The website is years old",
+      "body": "It was made when the school opened, nobody on staff can edit it, and it is hard to use on a phone. Parents judge the school by it anyway."
+    },
+    {
+      "title": "Lots of photos, no permission system",
+      "body": "Teachers share event photos in personal WhatsApp groups and on the school page. Nobody is sure which parents agreed, and one complaint can force the whole page down."
+    },
+    {
+      "title": "Annual day gets all the effort",
+      "body": "The page is busy around one or two events and silent the rest of the year, which tells parents very little about everyday teaching."
+    }
   ],
   "channels": [
-    {"priority": 1, "channel": "Website with a clear admissions page", "why": "Parents compare schools on their phones, often late at night. One page with classes offered, a fee summary, documents needed, transport, dates and a visit-booking form saves the office hours and wins the parents who never call."},
-    {"priority": 2, "channel": "Google Business Profile", "why": "Before visiting, most parents look up the map listing to check the location, photos and reviews. Keeping timings, admission dates and photos current there is the cheapest marketing a school can do."},
-    {"priority": 3, "channel": "WhatsApp updates for current parents", "why": "Current parents are a school's most trusted voice. A short weekly update on what the children learned, sent to parents who opted in, gets forwarded to friends who are choosing schools."},
-    {"priority": 4, "channel": "Instagram and Facebook for school life", "why": "Short videos of activities, labs and sports show the everyday school. Facebook still matters to many parents in smaller towns; Instagram matters more to younger parents."},
-    {"priority": 5, "channel": "Local ads in the admission window", "why": "A small Meta or Google campaign for parents along your bus routes, only while admissions are open, pointing to the visit-booking page."}
+    {
+      "priority": 1,
+      "channel": "Website with a clear admissions page",
+      "why": "Parents compare schools on their phones, often late at night. One page with classes offered, a fee summary, documents needed, transport, dates and a visit-booking form saves the office hours and wins the parents who never call."
+    },
+    {
+      "priority": 2,
+      "channel": "Google Business Profile",
+      "why": "Before visiting, most parents look up the map listing to check the location, photos and reviews. Keeping timings, admission dates and photos current there is the cheapest marketing a school can do."
+    },
+    {
+      "priority": 3,
+      "channel": "WhatsApp updates for current parents",
+      "why": "Current parents are a school's most trusted voice. A short weekly update on what the children learned, sent to parents who opted in, gets forwarded to friends who are choosing schools."
+    },
+    {
+      "priority": 4,
+      "channel": "Instagram and Facebook for school life",
+      "why": "Short videos of activities, labs and sports show the everyday school. Facebook still matters to many parents in smaller towns; Instagram matters more to younger parents."
+    },
+    {
+      "priority": 5,
+      "channel": "Local ads in the admission window",
+      "why": "A small Meta or Google campaign for parents along your bus routes, only while admissions are open, pointing to the visit-booking page."
+    }
   ],
   "skip": [
-    {"channel": "\"No. 1 school\" and ranking claims", "why": "Unless an independent source backs it, the claim misleads parents and invites complaints. We describe what the school offers instead."},
-    {"channel": "Viral trends and challenges with students", "why": "They put children on camera for reach rather than learning. The risk to the children and to the school's name isn't worth the views."},
-    {"channel": "Year-round paid ads", "why": "Parents decide within a few months, so ads outside the admission window mostly reach people who aren't choosing."}
+    {
+      "channel": "\"No. 1 school\" and ranking claims",
+      "why": "Unless an independent source backs it, the claim misleads parents and invites complaints. We describe what the school offers instead."
+    },
+    {
+      "channel": "Viral trends and challenges with students",
+      "why": "They put children on camera for reach rather than learning. The risk to the children and to the school's name isn't worth the views."
+    },
+    {
+      "channel": "Year-round paid ads",
+      "why": "Parents decide within a few months, so ads outside the admission window mostly reach people who aren't choosing."
+    }
   ],
   "formats": [
-    {"format": "Day-in-the-life video", "example_topic": "From morning assembly to home time: what a Class 3 day looks like"},
-    {"format": "Teacher introduction", "example_topic": "Our primary teachers on how they teach reading to beginners"},
-    {"format": "Admission explainer", "example_topic": "Documents, age criteria and dates for nursery admission, in one carousel"},
-    {"format": "Facility walk-through", "example_topic": "Science lab, library and computer room, filmed without students' faces"},
-    {"format": "Principal answers a parent question", "example_topic": "How homework works for Classes 1 to 5"},
-    {"format": "Event highlights with consent", "example_topic": "Sports day in 60 seconds, showing only children whose parents opted in"}
+    {
+      "format": "Day-in-the-life video",
+      "example_topic": "From morning assembly to home time: what a Class 3 day looks like"
+    },
+    {
+      "format": "Teacher introduction",
+      "example_topic": "Our primary teachers on how they teach reading to beginners"
+    },
+    {
+      "format": "Admission explainer",
+      "example_topic": "Documents, age criteria and dates for nursery admission, in one carousel"
+    },
+    {
+      "format": "Facility walk-through",
+      "example_topic": "Science lab, library and computer room, filmed without students' faces"
+    },
+    {
+      "format": "Principal answers a parent question",
+      "example_topic": "How homework works for Classes 1 to 5"
+    },
+    {
+      "format": "Event highlights with consent",
+      "example_topic": "Sports day in 60 seconds, showing only children whose parents opted in"
+    }
   ],
   "compliance": [
     {
@@ -90,69 +163,203 @@
     }
   ],
   "kpis": [
-    {"metric": "Campus visits booked", "why": "Parents who book a visit are serious. We track visits by source: the website, Google, WhatsApp or ads."},
-    {"metric": "Enquiries answered within a day", "why": "A quick, clear reply often decides which school a parent visits first. We help set up replies and track response time."},
-    {"metric": "Admissions from new families", "why": "The final number, compared with last year and split by how each family first heard of the school."},
-    {"metric": "Google Business Profile actions", "why": "Calls, direction requests and website clicks from the map listing, which show whether local parents can find you."}
+    {
+      "metric": "Campus visits booked",
+      "why": "Parents who book a visit are serious. We track visits by source: the website, Google, WhatsApp or ads."
+    },
+    {
+      "metric": "Enquiries answered within a day",
+      "why": "A quick, clear reply often decides which school a parent visits first. We help set up replies and track response time."
+    },
+    {
+      "metric": "Admissions from new families",
+      "why": "The final number, compared with last year and split by how each family first heard of the school."
+    },
+    {
+      "metric": "Google Business Profile actions",
+      "why": "Calls, direction requests and website clicks from the map listing, which show whether local parents can find you."
+    }
   ],
   "kpi_note": "Page likes from former students and staff feel good but don't fill nursery seats. We report them only as background.",
   "plan_90": [
-    {"weeks": "Weeks 1–2", "phase": "Get the facts straight", "actions": [
-      "Collect the fee summary, transport routes, timings, board and affiliation details in one place",
-      "Set up a written parent consent form for photos and videos, and a list of children who must not appear",
-      "Claim and complete the Google Business Profile with campus photos and admission dates",
-      "Agree on who at the school approves each post"
-    ]},
-    {"weeks": "Weeks 3–6", "phase": "Build the admissions page", "actions": [
-      "Publish an admissions page with documents, dates, fees and a visit-booking form",
-      "Add or tidy the Mandatory Public Disclosure section if the school is CBSE-affiliated",
-      "Film three or four short videos of everyday school life with consented students",
-      "Start a weekly WhatsApp update for parents who opted in"
-    ]},
-    {"weeks": "Weeks 7–12", "phase": "Reach new parents", "actions": [
-      "Run a small local ad campaign for parents near your bus routes, if admissions are open",
-      "Reply politely to every Google review, including the critical ones",
-      "Compare visits and enquiries by source",
-      "Plan content for results, annual day and next year's admission window"
-    ]}
+    {
+      "weeks": "Weeks 1–2",
+      "phase": "Get the facts straight",
+      "actions": [
+        "Collect the fee summary, transport routes, timings, board and affiliation details in one place",
+        "Set up a written parent consent form for photos and videos, and a list of children who must not appear",
+        "Claim and complete the Google Business Profile with campus photos and admission dates",
+        "Agree on who at the school approves each post"
+      ]
+    },
+    {
+      "weeks": "Weeks 3–6",
+      "phase": "Build the admissions page",
+      "actions": [
+        "Publish an admissions page with documents, dates, fees and a visit-booking form",
+        "Add or tidy the Mandatory Public Disclosure section if the school is CBSE-affiliated",
+        "Film three or four short videos of everyday school life with consented students",
+        "Start a weekly WhatsApp update for parents who opted in"
+      ]
+    },
+    {
+      "weeks": "Weeks 7–12",
+      "phase": "Reach new parents",
+      "actions": [
+        "Run a small local ad campaign for parents near your bus routes, if admissions are open",
+        "Reply politely to every Google review, including the critical ones",
+        "Compare visits and enquiries by source",
+        "Plan content for results, annual day and next year's admission window"
+      ]
+    }
   ],
   "seasonality": [
-    "Many private schools in Haryana start taking admission enquiries for the next session from November, and the CBSE academic session begins in April. Nursery and pre-primary seats usually fill first, so December to February is often the busiest time for parent questions. Exact dates vary by school, by board and with any state admission notices, so we plan around your own calendar.",
+    "For many private schools in Haryana, admission season runs from November, when enquiries for the next session open, to April, when the CBSE academic session begins. Nursery and pre-primary seats usually fill first, so December to February is often the busiest time for parent questions. Exact dates vary by school, by board and with any state admission notices, so we plan around your own calendar.",
     "Outside admission season, the job changes: show current parents what their children are learning, keep the map listing fresh and collect material for next year. A school that posts steadily from May to October has far more to show new parents when November comes."
   ],
   "season_calendar": [
-    {"months": "November to December", "what": "Admissions open: admissions page, fee and document explainers, campus-visit booking"},
-    {"months": "January to February", "what": "Peak visits and decisions: fast replies, small local ads, visit-day reminders"},
-    {"months": "March to April", "what": "Results, new session and orientation: welcome content for new families, last seats"},
-    {"months": "May to June", "what": "Summer break: teacher introductions, facility updates, next year's content plan"},
-    {"months": "July to October", "what": "School life, sports and festivals with consent; keep Google profile photos current"}
+    {
+      "months": "November to December",
+      "what": "Admissions open: admissions page, fee and document explainers, campus-visit booking"
+    },
+    {
+      "months": "January to February",
+      "what": "Peak visits and decisions: fast replies, small local ads, visit-day reminders"
+    },
+    {
+      "months": "March to April",
+      "what": "Results, new session and orientation: welcome content for new families, last seats"
+    },
+    {
+      "months": "May to June",
+      "what": "Summer break: teacher introductions, facility updates, next year's content plan"
+    },
+    {
+      "months": "July to October",
+      "what": "School life, sports and festivals with consent; keep Google profile photos current"
+    }
   ],
   "services": [
-    {"slug": "web-development", "anchor": "School website design", "why": "An admissions page, disclosure section and visit-booking form parents can use on a phone."},
-    {"slug": "seo", "anchor": "Local SEO for schools", "why": "A Google Business Profile and pages that show up when parents search for schools nearby."},
-    {"slug": "digital-marketing", "anchor": "Social media management for schools", "why": "A posting plan for school life, parent updates and small ads in admission season."}
+    {
+      "slug": "web-development",
+      "anchor": "School website design",
+      "why": "An admissions page, disclosure section and visit-booking form parents can use on a phone."
+    },
+    {
+      "slug": "seo",
+      "anchor": "Local SEO for schools",
+      "why": "A Google Business Profile and pages that show up when parents search for schools nearby."
+    },
+    {
+      "slug": "digital-marketing",
+      "anchor": "Social media management for schools",
+      "why": "A posting plan for school life, parent updates and small ads in admission season."
+    }
   ],
   "faqs": [
-    {"q": "Can a school post photos of students on social media?", "a": "Only with written permission from a parent. Photos and videos of children are personal data under the DPDP Act, 2023, which requires verifiable parental consent. We use a simple consent form, keep a list of children who must not appear, and film activities from angles that avoid faces when consent is missing."},
-    {"q": "When should a school start admission marketing?", "a": "About two months before your admission window opens, so for many schools in September or October. That leaves time to fix the website, update the Google profile and film everyday school life. Ads, if any, run only while admissions are open and stop once the seats are filled."},
-    {"q": "Should a school run Facebook and Instagram ads?", "a": "Sometimes, in short bursts. A small campaign for parents along your bus routes during admission season can fill visit slots. Year-round ads rarely pay off because parents decide within a few months. We test with a small budget first; ad spend is paid to Meta, separate from our fee."},
-    {"q": "How should a school handle bad Google reviews?", "a": "Reply calmly and publicly, thank the parent, share no details about any child, and offer to talk in person. Never offer anything in return for reviews or ask staff to post them, because Google's policy forbids both. Steady service and a polite reply say more than a perfect rating."},
-    {"q": "Do you build school websites?", "a": "Yes. We design school websites with an admissions page, fee summary, transport details, a photo gallery limited to consented images and, for CBSE schools, the Mandatory Public Disclosure section. The site is built to work well on a phone and to be easy for your office to update. See our [website design](/services/web-development.html) service."},
-    {"q": "Can you guarantee more admissions?", "a": "No. Admissions depend on your teaching, fees, location and reputation among parents, which no agency controls. We promise the work agreed in writing and a clear monthly report on visits, enquiries and admissions by source, so you can judge the marketing on facts."}
+    {
+      "q": "Can a school post photos of students on social media?",
+      "a": "Only with written permission from a parent. Photos and videos of children are personal data under the DPDP Act, 2023, which requires verifiable parental consent. We use a simple consent form, keep a list of children who must not appear, and film activities from angles that avoid faces when consent is missing."
+    },
+    {
+      "q": "When should a school start admission marketing?",
+      "a": "About two months before your admission window opens, so for many schools in September or October. That leaves time to fix the website, update the Google profile and film everyday school life. Ads, if any, run only while admissions are open and stop once the seats are filled."
+    },
+    {
+      "q": "Should a school run Facebook and Instagram ads?",
+      "a": "Sometimes, in short bursts. A small campaign for parents along your bus routes during admission season can fill visit slots. Year-round ads rarely pay off because parents decide within a few months. We test with a small budget first; ad spend is paid to Meta, separate from our fee."
+    },
+    {
+      "q": "How should a school handle bad Google reviews?",
+      "a": "Reply calmly and publicly, thank the parent, share no details about any child, and offer to talk in person. Never offer anything in return for reviews or ask staff to post them, because Google's policy forbids both. Steady service and a polite reply say more than a perfect rating."
+    },
+    {
+      "q": "Do you build school websites?",
+      "a": "Yes. We design school websites with an admissions page, fee summary, transport details, a photo gallery limited to consented images and, for CBSE schools, the Mandatory Public Disclosure section. The site is built to work well on a phone and to be easy for your office to update. See our [website design](/services/web-development.html) service."
+    },
+    {
+      "q": "Can you guarantee more admissions?",
+      "a": "No. Admissions depend on your teaching, fees, location and reputation among parents, which no agency controls. We promise the work agreed in writing and a clear monthly report on visits, enquiries and admissions by source, so you can judge the marketing on facts."
+    }
   ],
-  "sibling_industries": ["coaching-institutes", "clinics"],
+  "sibling_industries": [
+    "coaching-institutes",
+    "clinics",
+    "ca-firms"
+  ],
   "related_posts": [
-    {"url": "/blog/how-to-choose-digital-marketing-agency-india.html", "title": "How to choose a digital marketing agency in India", "summary": "Costs, questions to ask and red flags before you hire anyone."}
+    {
+      "url": "/blog/reels-plan-local-business.html",
+      "title": "A Reels plan for a local business",
+      "summary": "What to film, how often to post and how to plan around festivals."
+    },
+    {
+      "url": "/blog/website-cost-india.html",
+      "title": "How much does a website cost in India?",
+      "summary": "What drives the price of a business website, and what to ask before you pay."
+    },
+    {
+      "url": "/blog/google-business-profile-guide-india.html",
+      "title": "Google Business Profile guide for India",
+      "summary": "Set up, verify and keep a map listing accurate, step by step."
+    }
   ],
   "cta": {
     "h2": "Ready for *admission season?*",
     "lede": "Tell us your board, the classes you offer and when admissions open. We'll suggest what to fix first and what to film."
   },
   "primary_kw": "digital marketing for schools",
-  "secondary_kws": ["school marketing ideas", "school admission marketing", "school social media marketing", "school website design", "school marketing in Haryana"],
-  "search_keywords": ["school", "schools", "school admission", "admissions", "cbse", "hbse", "principal", "nursery", "private school", "school website", "parents"],
+  "secondary_kws": [
+    "school marketing ideas",
+    "school admission marketing",
+    "school social media marketing",
+    "school website design",
+    "school marketing in Haryana"
+  ],
+  "search_keywords": [
+    "school",
+    "schools",
+    "school admission",
+    "admissions",
+    "cbse",
+    "hbse",
+    "principal",
+    "nursery",
+    "private school",
+    "school website",
+    "parents"
+  ],
   "search_title": "Schools",
   "search_blurb": "Admission-season content and parent-friendly websites.",
   "date_published": "2026-12-02",
-  "last_reviewed": "2026-12-02"
+  "last_reviewed": "2026-12-03",
+  "channels_answer": "Start with an admissions page on your website and an accurate [Google Business Profile](/blog/google-business-profile-guide-india.html), then use WhatsApp updates for current parents and small local ads only while admissions are open.",
+  "formats_answer": "Show everyday school life with consent: day-in-the-life [Reels](/blog/reels-plan-local-business.html), teacher introductions, admission explainers and the principal answering parent questions.",
+  "plan_answer": "The first 90 days get facts and disclosures right, build an admissions page parents can use on a phone, then reach new parents along your bus routes.",
+  "author_answer": "This guide is published by Consumeit, whose founder Rohit Mudgil has 5+ years in content creation and content strategy. Each rule in the table, including the CBSE, BSEH and data protection sources, links to its official source with the date it was last checked.",
+  "compare": {
+    "rule_body": "CBSE or BSEH, DPDP Act",
+    "main_channel": "Admissions page and Google listing",
+    "busy_season": "November to April"
+  },
+  "related_links": [
+    {
+      "url": "/pricing.html",
+      "title": "How Consumeit prices its work",
+      "summary": "Written quotes, what affects them and why ad spend is separate.",
+      "kind": "Page"
+    },
+    {
+      "url": "/locations/india.html",
+      "title": "Consumeit in Rohtak, Haryana and India",
+      "summary": "Where we are based and how we work with clients online.",
+      "kind": "Page"
+    },
+    {
+      "url": "/how-we-work.html",
+      "title": "How we work",
+      "summary": "Our method, with a sample report, scope and content calendar.",
+      "kind": "Page"
+    }
+  ]
 }

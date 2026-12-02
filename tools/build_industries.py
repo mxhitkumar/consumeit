@@ -77,6 +77,21 @@ FIXED_URLS = {
     "/blog.html",
     "/blog/how-to-choose-digital-marketing-agency-india.html",
     "/about.html",
+    # Wave 2 URL plan (blog posts, free tools, glossary, methodology)
+    "/blog/how-long-does-seo-take.html",
+    "/blog/agency-vs-freelancer-vs-in-house.html",
+    "/blog/google-business-profile-guide-india.html",
+    "/blog/reels-plan-local-business.html",
+    "/blog/meta-ads-budget-india.html",
+    "/blog/website-cost-india.html",
+    "/blog/social-media-marketing-cost-india.html",
+    "/blog/advertising-rules-coaching-clinics-india.html",
+    "/free-tools.html",
+    "/free-tools/whatsapp-link-generator.html",
+    "/free-tools/ad-budget-gst-calculator.html",
+    "/free-tools/utm-builder.html",
+    "/glossary.html",
+    "/how-we-work.html",
 }
 SERVICE_NAMES = {
     "digital-marketing": "Social media marketing and ads",
@@ -216,7 +231,9 @@ def check_data(d: dict, slug: str, slugs: set, p: Problems) -> None:
             "lede", "intro", "card_summary", "pain_points", "channels", "skip", "formats", "kpis",
             "kpi_note", "plan_90", "seasonality", "season_calendar", "compliance", "faqs",
             "services", "sibling_industries", "related_posts", "primary_kw", "secondary_kws",
-            "status", "h2", "cta", "last_reviewed", "date_published", "glance"]
+            "status", "h2", "cta", "last_reviewed", "date_published", "glance",
+            "channels_answer", "formats_answer", "plan_answer", "author_answer", "compare",
+            "related_links"]
     for k in need:
         if k not in d or d[k] in ("", [], None):
             p.add(w, f"missing field {k!r}")
@@ -287,11 +304,21 @@ def check_data(d: dict, slug: str, slugs: set, p: Problems) -> None:
             p.add(w, f"sibling_industries {s!r} has no data file")
         if s == slug:
             p.add(w, "sibling_industries lists the page itself")
-    for r in d["related_posts"]:
+    for r in d["related_posts"] + d["related_links"]:
         url = r["url"]
         if url not in FIXED_URLS and not (ROOT / url.lstrip("/")).is_file():
-            p.add(w, f"related post {url} does not exist")
-    for k in ("short", "pains", "channels", "formats", "rules", "kpis", "plan", "season", "services", "faq"):
+            p.add(w, f"related link {url} does not exist")
+        if not (r.get("title") and r.get("summary")):
+            p.add(w, f"related item needs title and summary: {url}")
+    for k in ("rule_body", "main_channel", "busy_season"):
+        if not d["compare"].get(k):
+            p.add(w, f"compare.{k} missing")
+    for k in ("channels_answer", "formats_answer", "plan_answer", "author_answer"):
+        n = len(words(d[k]))
+        if not 12 <= n <= 60:
+            p.add(w, f"{k} has {n} words (12-60: a direct one- or two-sentence answer)")
+    for k in ("short", "pains", "channels", "formats", "rules", "kpis", "plan", "season", "services", "faq",
+              "proof", "author"):
         if not d["h2"].get(k):
             p.add(w, f"h2.{k} missing")
     for k in ("h2", "lede"):
@@ -301,7 +328,8 @@ def check_data(d: dict, slug: str, slugs: set, p: Problems) -> None:
 
 def body_strings(d: dict) -> list:
     """Every data string rendered into the page body (for the word gate)."""
-    out = [d["h1"], d["lede"], *d["intro"], *d["h2"].values(), d["seasonality_intro"] if d.get("seasonality_intro") else ""]
+    out = [d["h1"], d["lede"], *d["intro"], *d["h2"].values(), d["seasonality_intro"] if d.get("seasonality_intro") else "",
+           d["channels_answer"], d["formats_answer"], d["plan_answer"], d["author_answer"]]
     for x in d["pain_points"]:
         out += [x["title"], x["body"]]
     for x in d["channels"]:
@@ -457,7 +485,24 @@ def ld(obj) -> str:
     return json.dumps(obj, indent=2, ensure_ascii=False).replace("</", "<\\/")
 
 
-def page_ld(d: dict, sib: dict) -> str:
+def lower_name(name: str) -> str:
+    """Lower-case a name for use mid-sentence, keeping acronyms such as CA and D2C."""
+    return " ".join(w if sum(ch.isupper() for ch in w) > 1 or any(ch.isdigit() for ch in w) else w.lower()
+                    for w in name.split())
+
+
+def citations(d: dict) -> list:
+    """One CreativeWork per distinct rule source (the visible 'Rules we follow' table)."""
+    out, seen = [], set()
+    for c in d["compliance"]:
+        if c["source_url"] in seen:
+            continue
+        seen.add(c["source_url"])
+        out.append({"@type": "CreativeWork", "name": c["source_label"], "url": c["source_url"]})
+    return out
+
+
+def page_ld(d: dict, sib: dict, image: str = "") -> str:
     url = f"{ORIGIN}/industries/{d['slug']}.html"
     graph = [
         {
@@ -474,20 +519,34 @@ def page_ld(d: dict, sib: dict) -> str:
             "publisher": {"@id": f"{ORIGIN}/#organization"},
             "datePublished": d["date_published"],
             "dateModified": d["last_reviewed"],
+            "lastReviewed": d["last_reviewed"],
+            "reviewedBy": {"@id": f"{ORIGIN}/about.html#founder"},
+            "primaryImageOfPage": {"@type": "ImageObject", "url": image, "width": 1200, "height": 630},
+            "citation": citations(d),
         },
         {
             "@type": "Service",
             "@id": f"{url}#service",
-            "name": f"Digital marketing for {d['name_plural'].lower()}",
-            "serviceType": f"Digital marketing for {d['name_plural'].lower()}",
+            "name": f"Digital marketing for {lower_name(d['name_plural'])}",
+            "serviceType": f"Digital marketing for {lower_name(d['name_plural'])}",
             "description": d["meta_description"],
             "url": url,
             "provider": {"@id": f"{ORIGIN}/#organization"},
             "audience": {"@type": "BusinessAudience", "audienceType": d["audience_type"]},
             "areaServed": [
                 {"@type": "Country", "name": "India"},
-                {"@type": "State", "name": "Haryana"},
+                {"@type": "State", "name": "Haryana",
+                 "containedInPlace": {"@type": "Country", "name": "India"}},
             ],
+            "hasOfferCatalog": {
+                "@type": "OfferCatalog",
+                "name": f"Consumeit services for {lower_name(d['name_plural'])}",
+                "itemListElement": [
+                    {"@type": "Offer",
+                     "itemOffered": {"@type": "Service", "name": SERVICE_NAMES.get(s["slug"], s["anchor"]),
+                                     "url": f"{ORIGIN}/services/{s['slug']}.html"}} for s in d["services"]
+                ],
+            },
             "isRelatedTo": [
                 {"@type": "Service", "name": SERVICE_NAMES.get(s["slug"], s["anchor"]),
                  "url": f"{ORIGIN}/services/{s['slug']}.html"} for s in d["services"]
@@ -532,7 +591,12 @@ def hub_ld(items: list, hub: dict) -> str:
             "mainEntity": {"@id": f"{url}#list"},
             "author": {"@id": f"{ORIGIN}/about.html#founder"},
             "publisher": {"@id": f"{ORIGIN}/#organization"},
+            "datePublished": hub["published"],
             "dateModified": hub["date"],
+            "lastReviewed": hub["date"],
+            "reviewedBy": {"@id": f"{ORIGIN}/about.html#founder"},
+            "primaryImageOfPage": {"@type": "ImageObject", "url": og_image("industries"), "width": 1200, "height": 630},
+            "citation": [{"@type": "CreativeWork", "name": c["name"], "url": c["url"]} for c in hub["citations"]],
         },
         {
             "@type": "ItemList",
@@ -552,6 +616,16 @@ def hub_ld(items: list, hub: dict) -> str:
                 {"@type": "ListItem", "position": 2, "name": "Industries", "item": url},
             ],
         },
+        {
+            "@type": "FAQPage",
+            "@id": f"{url}#faq",
+            "url": url,
+            "isPartOf": {"@id": f"{url}#webpage"},
+            "mainEntity": [
+                {"@type": "Question", "name": plain(f["q"]),
+                 "acceptedAnswer": {"@type": "Answer", "text": plain(f["a"])}} for f in hub["faqs"]
+            ],
+        },
     ]
     return ld({"@context": "https://schema.org", "@graph": graph})
 
@@ -568,21 +642,68 @@ def context(d: dict, all_data: dict) -> dict:
     c["compliance"] = [dict(x, checked_human=fmt_date(x["last_checked"])) for x in d["compliance"]]
     c["seasonality"] = d["seasonality"] if isinstance(d["seasonality"], list) else [d["seasonality"]]
     c["channels"] = sorted(d["channels"], key=lambda x: x["priority"])
-    c["jsonld"] = page_ld(d, c["siblings"])
-    c["og_alt"] = f"Consumeit: digital marketing for {d['name_plural'].lower()}"
+    c["related"] = ([dict(r, kind=r.get("kind", "Guide")) for r in d["related_posts"]]
+                    + [dict(r, kind=r.get("kind", "Page")) for r in d["related_links"]])
+    c["og_image"] = og_image(f"industries-{d['slug']}")
+    c["jsonld"] = page_ld(d, c["siblings"], c["og_image"])
+    c["og_alt"] = (f"Digital marketing for {lower_name(d['name_plural'])}, a guide from Consumeit, "
+                   "a digital marketing agency in Rohtak, Haryana")
     return c
 
 
+def og_image(name: str) -> str:
+    """Absolute URL of the page's own Open Graph image (tools/make_og.py), or the shared one."""
+    if (ROOT / "assets/img/og" / f"{name}.png").is_file():
+        return f"{ORIGIN}/assets/img/og/{name}.png"
+    return f"{ORIGIN}/assets/img/og-image.png"
+
+
 HUB = {
-    "title": "Digital Marketing by Industry in India | Consumeit",
-    "description": ("Which industries does Consumeit work with? Coaching institutes, schools, clinics, "
-                    "local shops and real estate, with the rules, channels and seasons for each."),
-    "date": "2026-12-02",
+    "title": "Digital Marketing for 8 Industries in India | Consumeit",
+    "description": ("Digital marketing by industry in India: coaching, schools, clinics, shops, real estate, "
+                    "restaurants, D2C brands and CA firms, with rules and channels for each."),
+    "published": "2026-12-02",
+    "date": "2026-12-03",
+    # Sources cited in the visible 'Different rules' card on the hub.
+    "citations": [
+        {"name": "NMC notice on ethical advertising, 6 Oct 2026", "url": "https://nmc.org.in/whats-new/download/1874"},
+        {"name": "Central Consumer Protection Authority, guidelines and advisories",
+         "url": "https://ccpa.doca.gov.in/guidelines.php"},
+    ],
+    # Rendered as the visible hub FAQ and as FAQPage JSON-LD (same text).
+    "faqs": [
+        {"q": "Do you work with industries that are not listed here?",
+         "a": ("Yes. These eight pages cover the industries we have planned in detail, not the only ones we take on. "
+               "Startups, professionals and brands in other fields can still work with us. Tell us what you sell and "
+               "who buys it, and we will say honestly whether we are a good fit before any quote.")},
+        {"q": "Which advertising rules apply to my industry?",
+         "a": ("It depends on what you sell. Doctors follow NMC rules, coaching institutes follow the CCPA's 2024 "
+               "coaching guidelines, builders follow RERA, CAs follow the ICAI Code of Ethics and food businesses "
+               "follow FSSAI rules. Almost everyone is also covered by the CCPA's 2022 guidelines on misleading ads "
+               "and ASCI's influencer rules. Each industry page links to the official source and shows when we last "
+               "checked it.")},
+        {"q": "Can you market a regulated profession like doctors or chartered accountants?",
+         "a": ("It depends on the profession. For CA firms, yes, within ICAI rules: we plan education rather than "
+               "promotion, such as explainer videos, accurate listings and useful articles. For doctors, the NMC's "
+               "notice of 6 October 2026 says a doctor shall not engage any third party for marketing medical services "
+               "(para 8.1(ii)), so we only take on work such as education content or website accuracy after you "
+               "confirm with your lawyer or State Medical Council that it is allowed. We never post patient or client "
+               "testimonials or buy reviews.")},
+        {"q": "Is each industry page a fixed package with a fixed price?",
+         "a": ("No. Each page shows a typical starting plan, not a package. We have no fixed public price list: after "
+               "a short call we send a written quote for the work agreed, and any ad spend is paid separately to the "
+               "platform. Our pricing page explains how a quote is put together.")},
+        {"q": "How quickly will industry-specific marketing show results?",
+         "a": ("We cannot promise a date, and you should be wary of anyone who does. Listing fixes and booking "
+               "improvements can help within weeks, while search rankings and a following usually take months. We "
+               "agree the numbers to watch at the start and report them every month, so you can judge progress "
+               "yourself.")},
+    ],
 }
 
 
 def search_rows(items: list) -> list:
-    rows = ["industries|Industries we cover|Coaching, schools, clinics, shops and real estate.|I|"
+    rows = ["industries|Industries we cover|Coaching, schools, clinics, shops, real estate, restaurants, D2C and CA firms.|I|"
             "industries,who do you help,which industries,sectors,niche"]
     for d in items:
         kws = ",".join(dict.fromkeys(k.lower() for k in d.get("search_keywords", [])))
@@ -618,7 +739,8 @@ def main(argv: list) -> int:
         path = OUT_DIR / f"{d['slug']}.html"
         outputs[path] = render(TEMPLATE, context(d, data))
     live = [d for d in order if d["status"] == "live"]
-    hub_ctx = {"hub": HUB, "items": [dict(d, summary=d["card_summary"]) for d in live],
+    hub = dict(HUB, date_human=fmt_date(HUB["date"]), og_image=og_image("industries"))
+    hub_ctx = {"hub": hub, "items": [dict(d, summary=d["card_summary"]) for d in live],
                "jsonld": hub_ld(live, HUB), "count": len(live)}
     outputs[HUB_OUT] = render(HUB_TEMPLATE, hub_ctx)
 
@@ -631,7 +753,7 @@ def main(argv: list) -> int:
     for path, text in outputs.items():
         rel = path.relative_to(ROOT).as_posix()
         d = data.get(path.stem) if path.parent == OUT_DIR else None
-        check_page(rel, text, problems, d["faqs"] if d else None)
+        check_page(rel, text, problems, d["faqs"] if d else HUB["faqs"])
         titles.setdefault(HEAD_TITLE.search(text).group(1), []).append(rel)
     for other in stamp.pages():
         if other in outputs:

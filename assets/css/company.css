@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Consumeit - Company pages (about.html, contact.html). Every rule is
+   Consumeit - Company pages (about.html, contact.html; privacy.html and terms.html use the legal-page block at the end). Every rule is
    prefixed co-. Flat colour only, tokens from site.css, kit helpers (.ser,
    .ix, .stick, .strike, [data-scrub], [data-p], [data-pointer]) come from the
    shared kit. Motion: transform, opacity, stroke-dashoffset only, one-time.
@@ -269,3 +269,43 @@ html:not(.js) .co-qa .faq__a { height: auto; }
 .co-qa .faq h3 { font-size: inherit; font-weight: inherit; letter-spacing: normal; line-height: inherit; }
 .co-next__a { margin-top: 1rem; max-width: 52ch; }
 .co-types .ix__t { grid-column: 2 / -1; }
+
+/* ---- Phase 3: at-a-glance table, contact founder line, link lists ---------------------- */
+.co-table { width: 100%; margin-top: 1.5rem; border-collapse: collapse; font-size: 0.9375rem; line-height: 1.5; }
+.co-table th, .co-table td { padding: 0.75rem 0.75rem 0.75rem 0; border-top: 1px solid var(--line-strong); text-align: left; vertical-align: top; }
+.co-table th { width: 8.5rem; font-weight: 600; color: var(--text); }
+.co-table td { color: var(--text-soft); }
+.co-table a { color: var(--accent-ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.co-after { margin-top: clamp(1.5rem, 3vw, 2rem); }
+.co-founder-line { margin-top: 0.75rem; font-size: 0.9375rem; color: var(--text-soft); }
+.co-founder-line a { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.co-links--split { margin-top: 0; }
+@media (min-width: 700px) { .co-links--split { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2rem; } }
+.co-how-note + .co-how-note { margin-top: 1rem; }
+.co-where .lede a, .co-head .lede a { font-weight: 600; }
+
+/* ---- Legal pages (privacy, terms): "in short" summary, inline consent button, end CTA ---- */
+.co-short {
+  max-width: 62ch;
+  margin-top: 1.5rem;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--r-sm);
+  background: var(--bg-warm);
+}
+.co-short__h { font-weight: 700; letter-spacing: -0.01em; color: var(--text); }
+.co-short ul { display: grid; gap: 0.5rem; margin-top: 0.6rem; padding-left: 1.15rem; }
+.co-short li { color: var(--text-soft); font-size: 0.9375rem; line-height: 1.55; }
+.co-short strong { color: var(--text); font-weight: 600; }
+.co-short a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 0.15em; }
+.legal .co-inline-btn { display: inline; padding: 0; font: inherit; color: var(--accent-ink); text-decoration: underline; text-underline-offset: 0.15em; }
+.co-legal-cta {
+  display: grid; gap: 0.6rem; justify-items: start;
+  margin-top: 2.5rem; padding: 1.25rem 1.35rem;
+  border: 1px solid var(--line-strong); border-radius: var(--r-sm);
+  background: var(--bg-warm);
+}
+.co-legal-cta__h { font-size: 1.125rem; font-weight: 700; letter-spacing: -0.015em; color: var(--text); }
+.legal .co-legal-cta p { margin-top: 0; }
+.legal .co-legal-cta .btn { color: var(--on-accent); text-decoration: none; }

@@ -1,0 +1,401 @@
+{
+  "slug": "d2c-brands",
+  "order": 7,
+  "status": "live",
+  "name": "D2C brands",
+  "name_plural": "D2C brands",
+  "audience_type": "Direct-to-consumer (D2C) and online-first consumer brands",
+  "title": "Digital Marketing for D2C Brands in India | Consumeit",
+  "meta_description": "Digital marketing for D2C brands in India: Meta creative testing, creator content with ASCI labels, marketplace listings and checkout free of dark patterns.",
+  "h1": "Digital marketing for D2C brands, *tested one creative at a time.*",
+  "lede": "Creative testing on Meta, creator content that is labelled properly, marketplace listings that answer buyers' questions and repeat-purchase follow-up, for online-first brands across India.",
+  "intro": [
+    "Consumeit is a digital marketing agency in Rohtak, Haryana that works with direct-to-consumer brands selling through their own website, marketplaces or both. For a D2C brand, the ad account is the shop floor: the brands that keep growing usually make more ad creatives, test them in a planned way and learn from each round, rather than boosting whatever was posted last.",
+    "Selling online in India also comes with rules that a small brand can miss. Influencer posts need clear labels, the CCPA's 2023 dark patterns guidelines ban tricks such as fake countdown timers and pre-ticked add-ons, packaged products need Legal Metrology declarations shown on every listing, and green or health claims need proof. We build those checks into the work, so growth does not create a notice later."
+  ],
+  "card_summary": "Creative testing, labelled creator content and clean marketplace listings.",
+  "glance": [
+    {
+      "label": "Best first channel",
+      "value": "Meta ads with a planned creative test"
+    },
+    {
+      "label": "Busiest months",
+      "value": "Festive and gifting season, plus marketplace sale events"
+    },
+    {
+      "label": "Main rules to know",
+      "value": "ASCI influencer labels, CCPA dark patterns guidelines, Legal Metrology"
+    },
+    {
+      "label": "Number we watch",
+      "value": "Cost to acquire a customer, then repeat purchases"
+    }
+  ],
+  "h2": {
+    "short": "What does digital marketing for a D2C brand involve?",
+    "pains": "Problems D2C founders bring to us",
+    "channels": "Which channels grow a D2C brand in India?",
+    "formats": "What ad creatives should a D2C brand test?",
+    "rules": "What rules apply to D2C advertising and online selling in India?",
+    "kpis": "Which numbers tell a D2C brand the marketing is working?",
+    "plan": "What would the first 90 days look like for a D2C brand?",
+    "season": "When do D2C brands sell most in India?",
+    "services": "Consumeit services that fit a D2C brand",
+    "faq": "Questions D2C founders ask us",
+    "proof": "D2C brand projects we can show",
+    "author": "Who wrote this guide to D2C marketing?"
+  },
+  "channels_answer": "Start with Meta ads run as a structured creative test and product pages that answer buyers' questions, then add labelled creator content, marketplace listing work and WhatsApp or email follow-up to earn the second order.",
+  "formats_answer": "Test different reasons to buy, not different colours of the same ad: problem-and-fix videos, unboxings, founder stories, comparisons and creator reviews, each made in two or three versions.",
+  "plan_answer": "The first 90 days set up clean tracking and a compliance check, run two or three rounds of creative tests on a [planned budget](/blog/meta-ads-budget-india.html), then add follow-up for repeat orders.",
+  "author_answer": "This guide is published by Consumeit, whose founder Rohit Mudgil has 5+ years in content creation and content strategy. Each rule in the table, including the ASCI, CCPA and Legal Metrology texts, links to its official source with the date it was last checked.",
+  "pain_points": [
+    {
+      "title": "Ads that worked, then stopped",
+      "body": "One video brought cheap orders for a month, then costs crept up and nothing new has matched it. The account is running on a single creative that the audience is tired of."
+    },
+    {
+      "title": "Marketplace listings that don't convert",
+      "body": "People find the product on a marketplace, look at blurry images and a copied description, and buy a rival's product with clearer answers. The listing was written once, at launch, and never revisited."
+    },
+    {
+      "title": "Creators with no plan",
+      "body": "Products have gone out to dozens of creators. A few posted, most didn't label the post as paid or gifted, and nobody can say which ones led to sales."
+    },
+    {
+      "title": "Customers who buy once",
+      "body": "Every order is paid for with an ad, because first-time buyers rarely come back. There is no follow-up after delivery, no reason to reorder and no list of past customers you can talk to."
+    }
+  ],
+  "channels": [
+    {
+      "priority": 1,
+      "channel": "Meta ads with a creative testing plan",
+      "why": "Instagram and Facebook let a new brand put a product in front of people who have never heard of it. We test a small set of different ideas at once, keep the budget steady long enough to read the result, and write down what we learn so the next round starts smarter. Use the [ad budget and GST calculator](/free-tools/ad-budget-gst-calculator.html) to see what a test really costs."
+    },
+    {
+      "priority": 2,
+      "channel": "Product pages and checkout on your own site",
+      "why": "A page that answers size, ingredients, delivery time, returns and who makes the product sells better than a pretty banner. Prices, charges and add-ons are shown upfront, with nothing pre-ticked."
+    },
+    {
+      "priority": 3,
+      "channel": "Marketplace listing content",
+      "why": "On a marketplace, the title, images, bullet points and answers to buyer questions do the selling. We rewrite them around what buyers search for and ask, and keep the declarations the law needs complete and correct."
+    },
+    {
+      "priority": 4,
+      "channel": "Creator and customer content (UGC)",
+      "why": "Real people using the product make the most convincing ads. We brief a small number of creators properly, ask for a clear Ad or Collaboration label and reuse the best clips, with permission, in paid ads."
+    },
+    {
+      "priority": 5,
+      "channel": "WhatsApp and email for repeat orders",
+      "why": "A delivery update, a how-to-use message and a timely reminder when the product is likely to run out turn first orders into second ones, sent only to customers who opted in."
+    }
+  ],
+  "skip": [
+    {
+      "channel": "Fake countdown timers and \"only 2 left\"",
+      "why": "False urgency and false scarcity are dark patterns under the CCPA's 2023 guidelines. We use real deadlines and real stock numbers, or none."
+    },
+    {
+      "channel": "Pre-ticked add-ons and hidden charges",
+      "why": "Adding items at checkout without consent is basket sneaking, and revealing charges late is drip pricing. Both are listed dark patterns, and both raise returns and complaints."
+    },
+    {
+      "channel": "Unlabelled influencer posts",
+      "why": "A free product is a material connection under ASCI's guidelines, so the post must carry a label upfront. An unlabelled post is a risk to the brand as well as the creator."
+    },
+    {
+      "channel": "Unproven green or health claims",
+      "why": "Words such as eco-friendly, sustainable or immunity-boosting need evidence. If you can't show the proof, we leave the claim out."
+    }
+  ],
+  "formats": [
+    {
+      "format": "Problem-and-fix video",
+      "example_topic": "Frizzy hair after a hard-water wash, and what the product does about it, in fifteen seconds"
+    },
+    {
+      "format": "Unboxing and first use",
+      "example_topic": "What arrives in the box, how it is packed and how to use it the first time"
+    },
+    {
+      "format": "Founder story",
+      "example_topic": "Why we started making this in Haryana, told by the founder in one take"
+    },
+    {
+      "format": "Honest comparison",
+      "example_topic": "Our product next to the generic option: what you pay for and what you don't"
+    },
+    {
+      "format": "Creator review (labelled)",
+      "example_topic": "A creator's week with the product, with the Collaboration label upfront"
+    },
+    {
+      "format": "How it's made",
+      "example_topic": "From raw material to sealed pack, filmed in the unit with nothing staged"
+    },
+    {
+      "format": "Buyer question answered",
+      "example_topic": "Does it suit sensitive skin? The answer from the formulation sheet"
+    }
+  ],
+  "compliance": [
+    {
+      "rule": "CCPA Guidelines for Prevention and Regulation of Dark Patterns, 2023",
+      "plain_meaning": "Notified on 30 November 2023 for platforms, sellers and advertisers. They list thirteen dark patterns, including false urgency, basket sneaking, confirm shaming, forced action, subscription traps, interface interference, bait and switch, drip pricing, disguised advertisement and nagging. We review your site's checkout and offers against this list.",
+      "source_label": "CCPA notification, 30 Nov 2023 (PDF)",
+      "source_url": "https://ccpa.doca.gov.in/files/The%20Guidelines%20for%20Prevention%20and%20Regulation%20of%20Dark%20Patterns,%202023_1732707717.pdf",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "rule": "ASCI Guidelines for Influencer Advertising in Digital Media",
+      "plain_meaning": "Any material connection, including free products sent without conditions, must be disclosed upfront with a label such as Ad, Sponsored, Collaboration or Free gift, not buried among hashtags. The brand shares responsibility and should ask the creator to fix a post that doesn't comply.",
+      "source_label": "ASCI influencer guidelines (PDF)",
+      "source_url": "https://www.ascionline.in/social/wp-content/uploads/2025/04/ASCI-Influencer-Guidelines.pdf",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "rule": "Legal Metrology (Packaged Commodities) Rules, 2011, Rule 6",
+      "plain_meaning": "Pre-packaged products must carry declarations such as the maker's or importer's name and address, country of origin for imports, common name, net quantity, retail sale price, unit sale price and consumer care details. E-commerce listings must show these too (except the date of manufacture), and on a marketplace the seller is responsible for their accuracy.",
+      "note": "We check the current text with you, because these rules were amended again in 2026.",
+      "source_label": "Department of Consumer Affairs, Legal Metrology",
+      "source_url": "https://consumeraffairs.gov.in/pages/legal-metrology-division",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "rule": "CCPA Guidelines for Prevention of Misleading Advertisements, 2022",
+      "plain_meaning": "Ads must be truthful and must not exaggerate what a product does. Endorsements must reflect the endorser's genuine, current opinion based on real experience of the product, and any connection between the brand and the endorser must be disclosed.",
+      "source_label": "CCPA notification, 9 Jun 2022 (PDF)",
+      "source_url": "https://ccpa.doca.gov.in/files/CCPA_Notification.pdf",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "rule": "CCPA Guidelines for Prevention and Regulation of Greenwashing or Misleading Environmental Claims, 2024",
+      "plain_meaning": "Environmental claims such as eco-friendly, green, sustainable or biodegradable need to be specific, truthful and backed by evidence. Vague or exaggerated green claims are treated as misleading.",
+      "note": "The official file is a scanned PDF. We read the full text with you before using any environmental claim.",
+      "source_label": "CCPA, guidelines and advisories",
+      "source_url": "https://ccpa.doca.gov.in/guidelines.php",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "rule": "FSSAI (Advertising and Claims) Regulations, 2018 (food and beverage brands)",
+      "plain_meaning": "For food brands, claims must be truthful and match the label, words such as natural, fresh and pure have set conditions, and products may not be advertised as preventing or curing a disease. Health and nutrition claims need to meet the regulations' criteria.",
+      "source_label": "FSSAI, Gazette notification, 2018",
+      "source_url": "https://fssai.gov.in/docs/food-law/regulations/Gazette_Notification_Advertising_Claims_27_11_2018.pdf",
+      "last_checked": "2026-12-03"
+    }
+  ],
+  "kpis": [
+    {
+      "metric": "Cost to acquire a customer",
+      "why": "What it costs in ads to win one new buyer, worked out with GST and compared with the margin on the first order."
+    },
+    {
+      "metric": "Return on ad spend, with returns removed",
+      "why": "Revenue from ads after cancellations, returns and failed deliveries, not the platform's headline figure."
+    },
+    {
+      "metric": "Repeat purchase rate",
+      "why": "The share of buyers who order again within a period that suits your product. This is what makes the first ad pay off."
+    },
+    {
+      "metric": "Creative hit rate",
+      "why": "Of the ideas we test, how many beat the current best ad. It tells us whether the testing process is improving."
+    },
+    {
+      "metric": "Listing conversion on marketplaces",
+      "why": "Orders per product page visit, before and after we rework the images, title and answers."
+    }
+  ],
+  "kpi_note": "We don't report reach, views or follower growth as results on their own. A brand can go viral and lose money; we report the numbers that decide whether the business grows.",
+  "plan_90": [
+    {
+      "weeks": "Weeks 1–2",
+      "phase": "Audit and set up tracking",
+      "actions": [
+        "Check the website and checkout for dark patterns, hidden charges and missing declarations",
+        "Check pixel, conversion and UTM tracking so every order shows where it came from",
+        "Review past ads and write down what has and hasn't worked",
+        "Agree a test budget, the margin per order and the cost per customer you can afford"
+      ]
+    },
+    {
+      "weeks": "Weeks 3–6",
+      "phase": "Run the first creative tests",
+      "actions": [
+        "Make six to ten ads around three or four different reasons to buy",
+        "Brief three to five creators, with labels and usage rights agreed in writing",
+        "Rewrite the main product pages and top marketplace listings",
+        "Read results weekly and pause the losers without touching the winners"
+      ]
+    },
+    {
+      "weeks": "Weeks 7–12",
+      "phase": "Scale what works, start retention",
+      "actions": [
+        "Make new versions of the winning idea and test a fresh angle against it",
+        "Set up post-purchase WhatsApp or email messages for customers who opted in",
+        "Prepare creatives and stock for the next sale or gifting period",
+        "Report cost per customer, repeat orders and returns, then set the next quarter's tests"
+      ]
+    }
+  ],
+  "seasonality": [
+    "For many D2C brands in India, the biggest weeks fall between September and November, when marketplace sale events, Navratri, Diwali gifting and the start of the wedding season overlap. Ad costs often rise in those weeks too, because every brand is bidding for the same buyers. Smaller peaks come with Raksha Bandhan and Valentine's Day for gifting, summer for skincare and drinks, and winter for apparel and wellness products.",
+    "We use quieter months to run creative tests while costs are calmer, so the brand enters the festive season with ads that have already proved themselves. Stock matters as much as ads: we plan campaigns with your inventory and delivery partners in mind, because an ad that sells out a product you can't ship on time damages reviews for months."
+  ],
+  "season_calendar": [
+    {
+      "months": "January to March",
+      "what": "Creative testing while costs are calmer, Valentine's Day gifting and new-year routines"
+    },
+    {
+      "months": "April to July",
+      "what": "Summer products, skincare and drinks, and building a library of creator content"
+    },
+    {
+      "months": "August to September",
+      "what": "Raksha Bandhan gifting, stock planning and festive creative ready to launch"
+    },
+    {
+      "months": "October to December",
+      "what": "Marketplace sales, Diwali gifting and the wedding season, then retention messages for festive buyers"
+    }
+  ],
+  "services": [
+    {
+      "slug": "digital-marketing",
+      "anchor": "Meta ads and creative testing for D2C brands",
+      "why": "Structured tests, creator briefs and weekly reporting on cost per customer."
+    },
+    {
+      "slug": "branding-design",
+      "anchor": "Ad creatives and product videos",
+      "why": "Short videos, statics and product photos made in versions you can test."
+    },
+    {
+      "slug": "web-development",
+      "anchor": "D2C website and product pages",
+      "why": "Fast product pages and a checkout with clear prices and nothing pre-ticked."
+    },
+    {
+      "slug": "ai-automation",
+      "anchor": "Automated follow-up for repeat orders",
+      "why": "Delivery, how-to-use and reorder messages sent automatically to customers who opted in."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much should a D2C brand spend on Meta ads to start?",
+      "a": "There is no single right number. Start with a budget you can afford to spend on learning for a few weeks, large enough to test three or four ideas properly. Work backwards from your margin per order and the cost per customer you can afford. Our [Meta ads budget guide](/blog/meta-ads-budget-india.html) has worked examples."
+    },
+    {
+      "q": "Do influencers have to label gifted products as ads?",
+      "a": "Yes. ASCI's guidelines count a free product as a material connection even if it was sent without conditions, so the post needs an upfront label such as Free gift, Collaboration or Ad. The brand shares responsibility for that, so we put the labelling requirement in every creator brief."
+    },
+    {
+      "q": "What are dark patterns, and could our website have them?",
+      "a": "Dark patterns are design tricks that push buyers into decisions they didn't intend, such as fake timers, pre-ticked extras, charges revealed at the last step or making cancellation hard. The CCPA's 2023 guidelines list thirteen of them. Many small sites have one or two by accident, and our first audit checks for them."
+    },
+    {
+      "q": "Should we sell on marketplaces or only on our own website?",
+      "a": "Many brands need both. Marketplaces bring buyers who are already searching, while your own site keeps the customer relationship and the margin. We usually tidy the marketplace listings first, because they are quick to fix, and build the own-site channel for repeat buyers alongside."
+    },
+    {
+      "q": "Can you guarantee a return on ad spend?",
+      "a": "No. Results depend on your product, price, margins, reviews and delivery as much as on the ads, and anyone promising a fixed return is guessing. We agree a testing plan and a budget in writing, report the real numbers every week and stop spending on what doesn't work."
+    },
+    {
+      "q": "Which numbers should a D2C founder look at every week?",
+      "a": "Cost to acquire a customer, return on ad spend after returns and cancellations, and repeat purchase rate are the three that matter most. Add creative hit rate if you are testing ads. Follower counts and reach are useful context, but they don't tell you if the business is growing."
+    }
+  ],
+  "sibling_industries": [
+    "local-retail",
+    "restaurants",
+    "real-estate"
+  ],
+  "related_posts": [
+    {
+      "url": "/blog/meta-ads-budget-india.html",
+      "title": "How much to spend on Meta ads in India",
+      "summary": "Setting a test budget for lead and sales ads, with worked examples."
+    },
+    {
+      "url": "/blog/social-media-marketing-cost-india.html",
+      "title": "What does social media marketing cost in India?",
+      "summary": "What goes into a monthly quote, and why ad spend is separate."
+    },
+    {
+      "url": "/blog/agency-vs-freelancer-vs-in-house.html",
+      "title": "Agency, freelancer or in-house team?",
+      "summary": "Which set-up suits a small business, and what each one costs you in time."
+    }
+  ],
+  "related_links": [
+    {
+      "url": "/free-tools/ad-budget-gst-calculator.html",
+      "title": "Ad budget and GST calculator",
+      "summary": "See what an ad budget costs once GST is added.",
+      "kind": "Tool"
+    },
+    {
+      "url": "/free-tools/utm-builder.html",
+      "title": "UTM link builder",
+      "summary": "Tag each link so you can see which post or ad sent the enquiry.",
+      "kind": "Tool"
+    },
+    {
+      "url": "/how-we-work.html",
+      "title": "How we work",
+      "summary": "Our method, with a sample report, scope and content calendar.",
+      "kind": "Page"
+    },
+    {
+      "url": "/pricing.html",
+      "title": "How Consumeit prices its work",
+      "summary": "Written quotes, what affects them and why ad spend is separate.",
+      "kind": "Page"
+    }
+  ],
+  "compare": {
+    "rule_body": "ASCI, CCPA, Legal Metrology",
+    "main_channel": "Meta ads with creative testing",
+    "busy_season": "September to November"
+  },
+  "cta": {
+    "h2": "More ideas tested, *fewer guesses.*",
+    "lede": "Tell us what you sell, where you sell it and what an order is worth to you. We'll suggest the first round of tests and send a written quote."
+  },
+  "primary_kw": "digital marketing for D2C brands",
+  "secondary_kws": [
+    "D2C marketing agency India",
+    "Meta ads creative testing",
+    "D2C brand growth India",
+    "influencer marketing compliance India",
+    "dark patterns guidelines e-commerce",
+    "marketplace listing optimisation"
+  ],
+  "search_keywords": [
+    "d2c",
+    "dtc",
+    "ecommerce",
+    "e-commerce",
+    "online brand",
+    "shopify",
+    "amazon",
+    "flipkart",
+    "marketplace",
+    "meta ads",
+    "ugc",
+    "influencer"
+  ],
+  "search_title": "D2C brands",
+  "search_blurb": "Creative testing, labelled creator content and marketplace listings.",
+  "date_published": "2026-12-03",
+  "last_reviewed": "2026-12-03"
+}

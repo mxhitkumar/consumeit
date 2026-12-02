@@ -211,3 +211,19 @@ html:not(.js) .cc-faq .faq__a { height: auto; }
 }
 html[data-motion="paused"] .cc-hero__copy > *, html[data-motion="paused"] .cc-s, html[data-motion="paused"] .cc-f { animation: none; }
 html[data-motion="paused"] .cc-ring { animation: none; opacity: 0; }
+
+/* Phase 3: sources line, outcomes list, gear and comparison tables */
+.cc-src { max-width: 70ch; margin-top: 1.5rem; font-size: 0.9375rem; line-height: 1.55; color: var(--text-mute); }
+.cc-src a, .cc-after a, .cc-table a, .cc-head .lede a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 3px; }
+.cc-out { list-style: none; display: grid; gap: 0; border-top: 2px solid var(--text); }
+@media (min-width: 800px) { .cc-out { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(2rem, 5vw, 4rem); } }
+.cc-out li { padding-block: 1rem; border-bottom: 1px solid var(--line-strong); color: var(--text-soft); line-height: 1.55; }
+.cc-out strong { display: block; color: var(--text); font-size: 1.125rem; font-weight: 600; letter-spacing: -0.015em; }
+.cc-after { margin-top: 1.75rem; color: var(--text-soft); }
+.cc-table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; line-height: 1.5; }
+.cc-table th, .cc-table td { padding: 0.85rem 0.75rem 0.85rem 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.cc-table thead th { font-size: 0.8125rem; font-weight: 600; color: var(--text-mute); border-bottom-color: var(--text); }
+.cc-table tbody th { min-width: 9rem; font-weight: 600; color: var(--text); }
+.cc-table td { min-width: 10rem; color: var(--text-soft); }
+.cc-tag { display: inline-block; padding: 0.1rem 0.55rem; border: 1px solid var(--line-strong); border-radius: 999px; font-size: 0.8125rem; font-weight: 600; color: var(--text-mute); white-space: nowrap; }
+.cc-tag--need { border-color: var(--text); background: var(--accent); color: var(--on-accent); }

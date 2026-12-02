@@ -15,7 +15,11 @@ Pages are the same set tools/stamp.py stamps. For every page:
   file's own path; og:url equals it (a noindex page may omit both: warning)
 - og:title/description/url/image/image:alt, twitter:card/title/description/
   image/image:alt present and non-empty; og:image and twitter:image are
-  absolute https://www.consumeit.in/ URLs that resolve to a file
+  absolute https://www.consumeit.in/ URLs that resolve to a file; when
+  tools/make_og.py made the page its own image (assets/img/og/manifest.json),
+  og:image and twitter:image must point at it
+- every site image named in JSON-LD (image, logo, primaryImageOfPage,
+  thumbnailUrl, contentUrl) resolves to a file
 - every <script type="application/ld+json"> parses; every FAQPage question
   and answer appears in the page's visible text (whitespace and tags ignored)
 - no inline <script> other than JSON-LD, no on*= event-handler attributes
@@ -189,6 +193,33 @@ class Page(HTMLParser):
 
 
 # --------------------------------------------------------------------------
+OG_MANIFEST_FILE = ROOT / "assets/img/og/manifest.json"
+try:
+    OG_MANIFEST: dict = json.loads(OG_MANIFEST_FILE.read_text(encoding="utf-8"))
+except (OSError, ValueError):
+    OG_MANIFEST = {}
+IMAGE_KEYS = ("image", "logo", "primaryImageOfPage", "thumbnailUrl", "contentUrl")
+
+
+def ld_images(node) -> list:
+    """Every image URL named in a JSON-LD value (strings, ImageObjects, lists)."""
+    out = []
+    if isinstance(node, list):
+        for x in node:
+            out += ld_images(x)
+    elif isinstance(node, dict):
+        is_img = node.get("@type") == "ImageObject"
+        for k, v in node.items():
+            if k in IMAGE_KEYS or (is_img and k == "url"):
+                if isinstance(v, str):
+                    out.append(v)
+                else:
+                    out += ld_images(v)
+            elif isinstance(v, (dict, list)):
+                out += ld_images(v)
+    return out
+
+
 def page_url(rel: str) -> str:
     if rel == "index.html":
         return ORIGIN + "/"
@@ -323,12 +354,16 @@ def check_page(site: Site, f: Path, errors: list, warns: list):
         if not pg.meta.get((kind, key), "").strip():
             (W if noindex and key == "og:url" else E)(f"missing {key}")
 
+    own = OG_MANIFEST.get(pg.canonical[0]) if pg.canonical else None
     for kind, key in (("property", "og:image"), ("name", "twitter:image")):
         img = pg.meta.get((kind, key), "")
         if img and not img.startswith(ORIGIN + "/"):
             E(f"{key} {img!r} is not an absolute {ORIGIN}/ URL")
         elif img and site.check_url(img, f):
             E(f"{key}: {site.check_url(img, f)}")
+        elif img and own and not noindex and img != ORIGIN + own:
+            E(f"{key} {img!r} should be the page's own image {ORIGIN + own!r} "
+              "(run python3.13 tools/make_og.py --apply)")
 
     # scripts and JSON-LD
     for a, line, body in pg.scripts:
@@ -339,6 +374,9 @@ def check_page(site: Site, f: Path, errors: list, warns: list):
             except json.JSONDecodeError as e:
                 E(f"JSON-LD on line {line} does not parse: {e}")
                 continue
+            for img in ld_images(data):
+                if img.startswith(ORIGIN + "/") and site.check_url(img, f):
+                    E(f"JSON-LD image on line {line}: {site.check_url(img, f)}")
             visible = norm("".join(pg.text))
             for q, ans in faq_items(data):
                 for label, s in (("question", q), ("answer", ans)):

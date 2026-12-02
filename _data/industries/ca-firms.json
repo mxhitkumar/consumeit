@@ -1,0 +1,395 @@
+{
+  "slug": "ca-firms",
+  "order": 8,
+  "status": "live",
+  "name": "CA firms",
+  "name_plural": "CA firms",
+  "audience_type": "Chartered accountant firms and practising chartered accountants",
+  "title": "Digital Marketing for CA Firms Within ICAI Rules | Consumeit",
+  "meta_description": "Digital marketing for CA firms in India within ICAI rules: an educational website, LinkedIn, tax explainer videos and deadline reminders, with no solicitation.",
+  "h1": "Digital marketing for CA firms, *inside the ICAI rules.*",
+  "lede": "Educational websites, LinkedIn writing, tax explainer videos and opt-in deadline reminders for chartered accountants in Haryana and across India, planned around the CA Act and the ICAI Code of Ethics, 2026.",
+  "intro": [
+    "Consumeit is a digital marketing agency in Rohtak, Haryana that helps chartered accountants and CA firms become known for what they explain well. A practising CA cannot market the way a shop or a startup does: the Chartered Accountants Act restricts solicitation and advertising, and the ICAI's guidelines decide what may appear on a firm's website, in a write-up or in a video. So the work here is teaching in public, not selling.",
+    "We are also clear about what we will not do. We won't run ads or cold messages for audit and attestation work, put client names or testimonials on your site, call you the best or top firm in town, publish fee lists or \"free filing\" offers, or list reserved services on app-based aggregators. The 2026 edition of the Code of Ethics relaxed some limits, and we read the current text with you before planning anything that depends on it."
+  ],
+  "card_summary": "Educational content, LinkedIn and deadline reminders, within ICAI rules.",
+  "glance": [
+    {
+      "label": "Best first channel",
+      "value": "An educational website and the partners' LinkedIn profiles"
+    },
+    {
+      "label": "Busiest months",
+      "value": "Around tax deadlines, especially the July return season"
+    },
+    {
+      "label": "Main rules to know",
+      "value": "CA Act clauses (6) and (7), ICAI Code of Ethics, 2026"
+    },
+    {
+      "label": "Number we watch",
+      "value": "Consultation requests that came from content"
+    }
+  ],
+  "h2": {
+    "short": "What does digital marketing for a CA firm involve?",
+    "pains": "Problems chartered accountants tell us about",
+    "channels": "Which marketing channels are allowed and useful for CA firms?",
+    "formats": "What can a chartered accountant post online?",
+    "rules": "What do the ICAI rules allow a CA firm to do online?",
+    "kpis": "How does a CA firm measure marketing that isn't advertising?",
+    "plan": "What would the first 90 days look like for a CA firm?",
+    "season": "How do tax deadlines shape a CA firm's content calendar?",
+    "services": "Consumeit services that fit a CA firm",
+    "faq": "Questions chartered accountants ask us",
+    "proof": "CA firm projects we can show",
+    "author": "Who wrote this guide to marketing a CA firm?"
+  },
+  "channels_answer": "Start with a website built to ICAI's website guidelines and regular LinkedIn writing by the partners, then add short tax explainer videos, webinars and opt-in deadline reminders for existing clients.",
+  "formats_answer": "Educational content only: deadline explainers, what-changed summaries, document checklists and notice explainers, which the 2026 Code of Ethics allows to carry the firm's name and contact details.",
+  "plan_answer": "The first 90 days check your current website and profiles against ICAI's guidelines, publish the first explainers, and hold one webinar before the next tax deadline.",
+  "author_answer": "This guide is published by Consumeit, whose founder Rohit Mudgil has 5+ years in content creation and content strategy. Each rule in the table, including the ICAI announcements and journal guidance, links to its official source with the date it was last checked.",
+  "pain_points": [
+    {
+      "title": "Unsure where the line is",
+      "body": "You see other CAs posting reels, running page boosts and listing themselves on apps, and you can't tell which of it is allowed. Rather than risk a complaint to the Institute, you have stayed off social media altogether."
+    },
+    {
+      "title": "A website from years ago",
+      "body": "The firm's site still shows a stock photo of a handshake, a list of services and an old phone number. It says nothing a prospective client could learn from, and it may carry items the guidelines don't allow."
+    },
+    {
+      "title": "Growth only by word of mouth",
+      "body": "Referrals have built the practice, but they are slow and uneven. You would like business owners in the next town to know your name without you having to ask anyone for work."
+    },
+    {
+      "title": "The same questions every season",
+      "body": "Every July and every GST cycle, the team answers the same questions by phone. That time could be spent once, on a clear explainer that clients and others can read whenever they need it."
+    }
+  ],
+  "channels": [
+    {
+      "priority": 1,
+      "channel": "An educational website within ICAI's website guidelines",
+      "why": "Partners' qualifications, the services the firm offers, contact details and a library of plain-language articles on tax and compliance. It gives search engines and referrals something useful to land on, and we keep it free of fees, rankings and client testimonials."
+    },
+    {
+      "priority": 2,
+      "channel": "LinkedIn writing by the partners",
+      "why": "Business owners, finance heads and other professionals read LinkedIn. A short post explaining what a new rule means for a small company builds a reputation over months, and it is the partner's knowledge, not a sales pitch, that does the work."
+    },
+    {
+      "priority": 3,
+      "channel": "Short explainer videos on YouTube and Instagram",
+      "why": "A three-minute video on a new form or deadline answers a question many people are already searching for. The 2026 Code of Ethics allows educational videos and podcasts to show the designation, firm name and contact details."
+    },
+    {
+      "priority": 4,
+      "channel": "Webinars and seminars",
+      "why": "A session before a deadline or after the Union Budget lets people hear the partner explain. The 2026 Code expressly permits seminars and webinars, and invitations may go to people who are not clients."
+    },
+    {
+      "priority": 5,
+      "channel": "Opt-in reminders for existing clients",
+      "why": "A WhatsApp or email reminder before each deadline, with a list of documents to send, helps the clients you already have. It goes only to people who asked for it. A [WhatsApp link](/free-tools/whatsapp-link-generator.html) on the website makes opting in easy."
+    }
+  ],
+  "skip": [
+    {
+      "channel": "Ads and cold messages for audit or attestation",
+      "why": "Services reserved for chartered accountants can't be pushed at strangers. The 2026 changes allow push mode only for services that are not exclusive to CAs, such as consultancy and accounting, and we check each campaign against that line."
+    },
+    {
+      "channel": "Client names, logos and testimonials",
+      "why": "Client names may appear in a write-up only with the client's permission, and the rules differ for exclusive services. By default we show none, and we never write testimonials."
+    },
+    {
+      "channel": "\"Best CA in town\" and ranking claims",
+      "why": "ICAI's website advisory listed words such as best, top and leading, and mentions of awards and rankings, as not allowed. We describe what the firm does instead."
+    },
+    {
+      "channel": "Fee lists and \"free ITR filing\" offers",
+      "why": "The same advisory listed fees and free services as not allowed on a firm's website. Fees are discussed with each client directly."
+    },
+    {
+      "channel": "Listing reserved services on aggregator apps",
+      "why": "According to ICAI's journal, members may not list services reserved for CAs on app-based aggregators, though non-exclusive services and government portals are allowed."
+    }
+  ],
+  "formats": [
+    {
+      "format": "Deadline explainer",
+      "example_topic": "Who has to file an income tax return by the July due date, and what to keep ready"
+    },
+    {
+      "format": "What changed",
+      "example_topic": "The Income-tax Act, 2025 replaces the assessment year with a tax year: what a salaried client needs to know"
+    },
+    {
+      "format": "Document checklist",
+      "example_topic": "Eight documents a small trader should collect before the GST return each month"
+    },
+    {
+      "format": "Notice explained",
+      "example_topic": "Received a GST notice? What the common types mean and when to call your CA"
+    },
+    {
+      "format": "Myth or fact",
+      "example_topic": "Does filing a return late always mean a penalty? A partner answers in one minute"
+    },
+    {
+      "format": "Budget summary",
+      "example_topic": "Five Union Budget changes that affect a family business, explained the day after"
+    },
+    {
+      "format": "Webinar recording",
+      "example_topic": "A 30-minute session for shop owners on keeping books ready for the year end"
+    }
+  ],
+  "compliance": [
+    {
+      "rule": "Chartered Accountants Act, 1949, First Schedule, Part I, Clauses (6) and (7)",
+      "plain_meaning": "A practising CA may not solicit clients or professional work, directly or indirectly, and may not advertise except as the ICAI Council's guidelines allow. Not following the Council's guidelines is itself professional misconduct under Clause (1) of Part II of the Second Schedule.",
+      "source_label": "ICAI advisory, 14 Oct 2020",
+      "source_url": "https://www.icai.org/post/advisory-website-guidelines-of-the-institute",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "rule": "ICAI Code of Ethics, 13th edition (2026): advertisement and website guidelines",
+      "plain_meaning": "Applicable from 1 April 2026. The Council widened the scope of a \"write-up\" and allowed members and firms to use push technology for services that are not exclusive to CAs, such as consultancy and accounting. Network firms registered with ICAI may now run their own websites.",
+      "note": "The full text is on ICAI's publication portal. We read the relevant chapters with you before planning.",
+      "source_label": "ICAI press release, 12 Dec 2025",
+      "source_url": "https://icai.org/post/prc-icai-press-release-12-12-2025",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "rule": "Code of Ethics, 2026: educational videos, podcasts and webinars",
+      "plain_meaning": "Members may upload educational audio, video and podcasts showing the designation Chartered Accountant, the firm's name and contact details. They may hold seminars and webinars and invite non-clients, but should not give undue prominence to their own name in related material.",
+      "source_label": "The Chartered Accountant journal, Aug 2026",
+      "source_url": "https://cajournal.icai.org/upload/issue/1785550517_6a6d56b56b7d8_308_Know_Your_Ethics.pdf",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "rule": "Code of Ethics, 2026: client names and online aggregators",
+      "plain_meaning": "Client names may be mentioned in a write-up only with the client's permission; the nature of the assignment may be added only for non-exclusive services. Listing on app-based aggregators is not allowed for services reserved for CAs.",
+      "source_label": "The Chartered Accountant journal, Aug 2026",
+      "source_url": "https://cajournal.icai.org/upload/issue/1785550517_6a6d56b56b7d8_308_Know_Your_Ethics.pdf",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "rule": "ICAI website guidelines advisory (14 Oct 2020)",
+      "plain_meaning": "Listed items not allowed on a firm's website, including fees, free services, words such as best, top or leading, awards and rankings, testimonials naming clients and non-educational videos. Some limits changed in 2026, so where the current text does not clearly allow something, we treat this list as the safe default.",
+      "source_label": "ICAI advisory, 14 Oct 2020",
+      "source_url": "https://www.icai.org/post/advisory-website-guidelines-of-the-institute",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "rule": "ICAI announcement on the revised Code of Ethics (30 May 2026)",
+      "plain_meaning": "Confirms that the 13th edition, Volumes I to III, applies from 1 April 2026, with one management consultancy item effective from 11 December 2025, and links to the full text.",
+      "source_label": "ICAI Ethical Standards Board, 30 May 2026",
+      "source_url": "https://icai.org/post/revised-code-of-ethics-13th-edition",
+      "last_checked": "2026-12-03"
+    }
+  ],
+  "kpis": [
+    {
+      "metric": "Consultation requests from content",
+      "why": "Enquiries that name an article, video or webinar, counted by source. We ask new clients how they heard of the firm and record it."
+    },
+    {
+      "metric": "Subscribers to updates",
+      "why": "People who chose to receive the firm's newsletter or deadline reminders. A growing list means the content is useful enough to follow."
+    },
+    {
+      "metric": "Watch time on explainers",
+      "why": "How much of each video people actually watch tells us which topics deserve a longer guide."
+    },
+    {
+      "metric": "Questions after webinars",
+      "why": "The number and quality of questions shows whether the session reached the right audience."
+    }
+  ],
+  "kpi_note": "We don't chase likes, follower counts or ad clicks for a CA firm. The aim is a reputation for clear explanations, which shows up slowly in referrals and direct enquiries.",
+  "plan_90": [
+    {
+      "weeks": "Weeks 1–2",
+      "phase": "Read the rules together",
+      "actions": [
+        "Review the current website, LinkedIn pages and any listings against ICAI's guidelines",
+        "Remove fees, testimonials, ranking words and other items the guidelines don't allow",
+        "Agree which services are exclusive to CAs and which are not, because the rules differ",
+        "Pick ten topics the partners can explain well"
+      ]
+    },
+    {
+      "weeks": "Weeks 3–6",
+      "phase": "Publish the first explainers",
+      "actions": [
+        "Rebuild or tidy the website with partner profiles, services and an articles section",
+        "Write four LinkedIn posts with the partners and publish two articles",
+        "Record six short explainer videos in one session",
+        "Set up an opt-in list for client reminders"
+      ]
+    },
+    {
+      "weeks": "Weeks 7–12",
+      "phase": "Teach before the next deadline",
+      "actions": [
+        "Run one webinar before the next tax or GST deadline",
+        "Send document checklists to clients who opted in",
+        "Track consultation requests by source and ask new clients how they found the firm",
+        "Plan the next quarter's topics around the tax calendar"
+      ]
+    }
+  ],
+  "seasonality": [
+    "A CA firm's content calendar is the tax calendar. GST returns come round every month, advance tax falls due in instalments, and income tax return season peaks in July: for assessment year 2026-27 the Income Tax Department's FAQ gave a due date of 31 July 2026, or 31 August for non-audit cases. The [Income-tax Act, 2025](https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns) applies from April 2026, and returns for tax year 2026-27 are not due until July 2027, which gives clients plenty to ask about.",
+    "We publish explainers two to four weeks before each deadline, when people start searching, and keep quieter months for longer guides, webinar recordings and website work. Because due dates are often extended, we check the official portals before every reminder rather than relying on last year's dates."
+  ],
+  "season_calendar": [
+    {
+      "months": "Every month",
+      "what": "GST return reminders and document checklists for business clients"
+    },
+    {
+      "months": "April to June",
+      "what": "New financial year, explainers on the Income-tax Act, 2025 and document lists for return filing"
+    },
+    {
+      "months": "July to September",
+      "what": "Income tax return season, then help for anyone who missed the due date"
+    },
+    {
+      "months": "October to December",
+      "what": "Longer guides, webinar recordings and website updates while deadlines are fewer"
+    },
+    {
+      "months": "January to March",
+      "what": "Union Budget explainers in February and year-end tax planning before 31 March"
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-development",
+      "anchor": "CA firm website design",
+      "why": "Partner profiles, services and an articles library, built to ICAI's website guidelines."
+    },
+    {
+      "slug": "seo",
+      "anchor": "SEO for tax and compliance articles",
+      "why": "Plain-language articles that answer what clients search for before each deadline."
+    },
+    {
+      "slug": "branding-design",
+      "anchor": "Tax explainer videos",
+      "why": "Recording and editing short educational videos with the partners."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a CA firm advertise in India?",
+      "a": "Only within limits. Clauses (6) and (7) of the CA Act restrict solicitation and advertising, and the ICAI Council's guidelines set what is allowed. The Code of Ethics, 2026 widened the scope of write-ups and allowed push technology for services that are not exclusive to CAs. Audit and attestation work still cannot be pushed at strangers."
+    },
+    {
+      "q": "Can a chartered accountant post videos on YouTube or Instagram?",
+      "a": "Yes, if they are educational. According to ICAI's journal, the 2026 Code of Ethics lets members upload educational videos and podcasts that show the designation Chartered Accountant, the firm's name and contact details. We keep each video focused on explaining a rule or a deadline, with no sales pitch."
+    },
+    {
+      "q": "Can we mention our clients on our website?",
+      "a": "Only with the client's permission, and the rules differ by service. For services that are not exclusive to CAs, names and the nature of the work may be mentioned with permission; for exclusive services, only names. Our default is to show no client names at all, which avoids the question."
+    },
+    {
+      "q": "What will Consumeit not do for a CA firm?",
+      "a": "We won't run ads or cold messages for audit or attestation, publish client testimonials, use words like best or top, list fees or free offers, list reserved services on app-based aggregators or buy reviews. If a request falls in a grey area, we ask you to check the current ICAI text first."
+    },
+    {
+      "q": "Is LinkedIn worth it for a small CA practice?",
+      "a": "Often, yes. Many business owners and finance professionals read LinkedIn, and a partner who explains changes clearly becomes the person they remember. It works slowly, through steady writing over months rather than a burst of posts, and it costs time rather than ad money."
+    },
+    {
+      "q": "How long before content brings consultation requests?",
+      "a": "Usually months, not weeks, and we can't promise a date. Articles take time to be found in search and a reputation on LinkedIn builds gradually. We report consultation requests by source every month, so you can see whether it is working. Our guide on [how long SEO takes](/blog/how-long-does-seo-take.html) explains why."
+    }
+  ],
+  "sibling_industries": [
+    "clinics",
+    "coaching-institutes",
+    "local-retail"
+  ],
+  "related_posts": [
+    {
+      "url": "/blog/how-long-does-seo-take.html",
+      "title": "How long does SEO take?",
+      "summary": "What happens in the first months of SEO, and why nobody can promise a date."
+    },
+    {
+      "url": "/blog/website-cost-india.html",
+      "title": "How much does a website cost in India?",
+      "summary": "What drives the price of a business website, and what to ask before you pay."
+    },
+    {
+      "url": "/blog/agency-vs-freelancer-vs-in-house.html",
+      "title": "Agency, freelancer or in-house team?",
+      "summary": "Which set-up suits a small business, and what each one costs you in time."
+    }
+  ],
+  "related_links": [
+    {
+      "url": "/how-we-work.html",
+      "title": "How we work",
+      "summary": "Our method, with a sample report, scope and content calendar.",
+      "kind": "Page"
+    },
+    {
+      "url": "/glossary.html",
+      "title": "Digital marketing glossary",
+      "summary": "Plain definitions of the terms agencies use.",
+      "kind": "Page"
+    },
+    {
+      "url": "/pricing.html",
+      "title": "How Consumeit prices its work",
+      "summary": "Written quotes, what affects them and why ad spend is separate.",
+      "kind": "Page"
+    },
+    {
+      "url": "/locations/india.html",
+      "title": "Consumeit in Rohtak, Haryana and India",
+      "summary": "Where we are based and how we work with clients online.",
+      "kind": "Page"
+    }
+  ],
+  "compare": {
+    "rule_body": "ICAI (CA Act, Code of Ethics)",
+    "main_channel": "Educational website and LinkedIn",
+    "busy_season": "Tax deadlines, especially July"
+  },
+  "cta": {
+    "h2": "Known for what *you explain well.*",
+    "lede": "Tell us about your practice, the services you offer and where your clients come from. We'll suggest a plan that stays inside the ICAI rules and send a written quote."
+  },
+  "primary_kw": "digital marketing for CA firms",
+  "secondary_kws": [
+    "marketing for chartered accountants",
+    "ICAI advertising rules",
+    "CA firm website guidelines",
+    "LinkedIn for chartered accountants",
+    "CA firm marketing in Haryana"
+  ],
+  "search_keywords": [
+    "ca",
+    "chartered accountant",
+    "ca firm",
+    "accountant",
+    "tax consultant",
+    "icai",
+    "gst",
+    "itr",
+    "audit firm"
+  ],
+  "search_title": "CA firms",
+  "search_blurb": "Educational content and LinkedIn for chartered accountants, within ICAI rules.",
+  "date_published": "2026-12-03",
+  "last_reviewed": "2026-12-03"
+}

@@ -1,0 +1,207 @@
+/* Free tools: hub (free-tools.html) and tool pages (free-tools/*.html). tl- prefix.
+   Loaded after blog.css, which supplies the page head (.bl-hero), the prose
+   column (.bl-layout, .bl-prose, .bl-answer, .bl-example, .bl-callout), the
+   hub cards (.bl-cards, .bl-card) and the closing band (.bl-cta).
+   Tokens and kit classes (.wrap .field .form-grid .btn .faq .tr-*) come from
+   site.css. Flat colour only. The tools themselves run in
+   assets/js/tools/*.js; without JS the form stays visible and a <noscript>
+   note explains that the result needs JavaScript. */
+
+/* --------------------------------------------------------------------------
+   Tool section
+   -------------------------------------------------------------------------- */
+.tl-sec { padding-bottom: clamp(3rem, 6vw, 4.5rem); }
+
+.tl-tool {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1.25rem, 3vw, 2rem);
+  padding: clamp(1.1rem, 3vw, 2rem);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-lg);
+  background: var(--bg-warm);
+}
+.tl-tool > * { min-width: 0; }
+@media (min-width: 960px) {
+  .tl-tool { grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); align-items: start; }
+  .tl-tool__out { position: sticky; top: 6.5rem; }
+}
+
+.tl-tool__h {
+  font-size: clamp(1.3rem, 2.4vw, 1.6rem);
+  letter-spacing: -0.02em;
+}
+.tl-tool__intro { margin-top: 0.35rem; color: var(--text-soft); font-size: 0.9375rem; }
+.tl-form { display: grid; gap: 1rem; margin-top: 1.25rem; }
+
+/* Help text under a field */
+.tl-hint { font-size: 0.8125rem; line-height: 1.5; color: var(--text-mute); }
+
+/* Number with a fixed prefix (+ or the rupee sign) */
+.tl-affix { position: relative; }
+.tl-affix__pre {
+  position: absolute;
+  left: 0.95rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.9375rem;
+  color: var(--text-mute);
+  pointer-events: none;
+}
+.field .tl-affix input { padding-left: 1.9rem; }
+
+/* Two short fields side by side, even on phones (country code + number) */
+.tl-pair { display: grid; grid-template-columns: minmax(5.5rem, 0.32fr) minmax(0, 1fr); gap: 0.75rem; }
+
+/* Radio and checkbox rows */
+.tl-choice { border: 0; padding: 0; margin: 0; min-width: 0; display: grid; gap: 0.5rem; }
+.tl-choice legend { padding: 0; margin-bottom: 0.4rem; font-size: 0.8125rem; font-weight: 500; color: var(--text-soft); }
+.tl-choice__row { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
+.tl-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  color: var(--text);
+  cursor: pointer;
+}
+.tl-check input {
+  flex: none;
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-top: 0.12rem;
+  accent-color: var(--text);
+}
+.tl-check input:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.tl-check small { display: block; font-size: 0.8125rem; color: var(--text-mute); }
+
+/* --------------------------------------------------------------------------
+   Result panel
+   -------------------------------------------------------------------------- */
+.tl-out {
+  display: grid;
+  gap: 1rem;
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  border: 1px solid var(--line-input);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+}
+.tl-out__label { font: 600 0.8125rem var(--mono); color: var(--text-mute); }
+.tl-out__empty { color: var(--text-mute); font-size: 0.9375rem; }
+
+/* The generated link or text: selectable, wraps instead of widening the page */
+.tl-result {
+  width: 100%;
+  min-height: 5.5rem;
+  padding: 0.8rem 0.95rem;
+  border: 1px solid var(--line-input);
+  border-radius: var(--r-sm);
+  background: var(--bg-warm);
+  color: var(--text);
+  font: 400 0.875rem/1.55 var(--mono);
+  word-break: break-all;
+  overflow-wrap: anywhere;
+  resize: vertical;
+}
+.tl-result:focus { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+.tl-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.tl-actions .btn { padding: 0.75rem 1.1rem; }
+.tl-actions .btn[aria-disabled="true"] { opacity: 0.45; pointer-events: none; }
+.tl-copied { font-size: 0.875rem; color: var(--accent-ink); font-weight: 600; min-height: 1.3em; }
+
+/* Breakdown table (ad budget) */
+.tl-sum { display: grid; border-top: 1px solid var(--line); }
+.tl-sum > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.9375rem;
+}
+.tl-sum dt { color: var(--text-soft); }
+.tl-sum dd { margin: 0; font-family: var(--mono); font-size: 0.9rem; color: var(--text); white-space: nowrap; text-align: right; }
+.tl-sum .tl-sum__total { border-bottom: 2px solid var(--text); }
+.tl-sum .tl-sum__total dt,
+.tl-sum .tl-sum__total dd { font-weight: 700; color: var(--text); }
+
+/* Big headline figures */
+.tl-big { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+.tl-big > div { padding: 0.85rem 1rem; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--bg-warm); }
+.tl-big dt { font-size: 0.8125rem; color: var(--text-mute); }
+.tl-big dd { margin: 0.2rem 0 0; font-size: clamp(1.2rem, 2.6vw, 1.5rem); font-weight: 700; letter-spacing: -0.02em; color: var(--text); }
+
+/* Hypothetical estimate: dashed, labelled, never styled as a result */
+.tl-hypo {
+  padding: 0.85rem 1rem;
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--r-md);
+  font-size: 0.9375rem;
+  color: var(--text-soft);
+}
+.tl-hypo__t { display: block; margin-bottom: 0.3rem; font: 600 0.8125rem var(--mono); color: var(--text-mute); }
+.tl-hypo strong { color: var(--text); }
+
+/* Checks and warnings under the result */
+.tl-msgs { list-style: none; display: grid; gap: 0.5rem; padding: 0; margin: 0; }
+.tl-msgs li {
+  padding: 0.6rem 0.8rem;
+  border-left: 3px solid var(--line-strong);
+  border-radius: 0 var(--r-sm) var(--r-sm) 0;
+  background: var(--bg-warm);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--text-soft);
+}
+.tl-msgs li[data-kind="err"] { border-left-color: var(--danger); background: var(--danger-bg); color: var(--danger); }
+.tl-msgs li[data-kind="warn"] { border-left-color: var(--warn-line); background: var(--warn-bg); color: var(--warn-text); }
+.tl-msgs li[data-kind="ok"] { border-left-color: var(--accent-ink); background: var(--ok-bg); color: var(--accent-ink); }
+
+/* Privacy line under each tool */
+.tl-privacy { font-size: 0.8125rem; color: var(--text-mute); }
+.tl-privacy::before { content: ""; display: inline-block; width: 0.5rem; height: 0.5rem; margin-right: 0.45rem; border-radius: 50%; background: var(--accent); vertical-align: 0.05em; }
+
+/* No-JS note */
+.tl-nojs { margin-top: 1rem; }
+
+/* Character counter */
+.tl-count { justify-self: end; font: 400 0.75rem var(--mono); color: var(--text-mute); }
+
+/* --------------------------------------------------------------------------
+   Related links block at the end of a tool page
+   -------------------------------------------------------------------------- */
+.tl-related { display: grid; gap: 0.5rem; padding-left: 1.35rem; }
+
+/* --------------------------------------------------------------------------
+   Hub
+   -------------------------------------------------------------------------- */
+.tl-card__list { display: grid; gap: 0.3rem; padding-left: 1.1rem; font-size: 0.9375rem; color: var(--text-soft); }
+.tl-card__list li::marker { color: var(--accent-ink); }
+
+@media (max-width: 540px) {
+  .tl-big { grid-template-columns: minmax(0, 1fr); }
+  .tl-actions .btn { flex: 1 1 100%; }
+}
+
+@media print {
+  .tl-actions, .tl-nojs { display: none; }
+  .tl-tool { border-color: var(--line); }
+}
+
+/* Disabled buttons in the result panel (enabled by JS once there is a result) */
+.tl-actions .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+/* Long example URLs inside the prose wrap instead of widening the column */
+.bl-prose code { font: 400 0.9em var(--mono); overflow-wrap: anywhere; word-break: break-all; }
+
+/* Respect [hidden] on elements this file gives a display value */
+.tl-tool [hidden] { display: none !important; }
+
+/* Hub: three tool cards in a row on wide screens */
+@media (min-width: 1080px) { .bl-cards.tl-cards3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Side-by-side fields: keep label, input and hint packed to the top when the
+   neighbouring field's hint wraps to more lines */
+.tl-form .field { align-content: start; }

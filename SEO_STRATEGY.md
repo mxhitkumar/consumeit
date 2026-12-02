@@ -1201,8 +1201,8 @@ The final run on 2026-12-02 gave: `validate_seo.py` 27 pages checked, 24 indexab
 - [ ] **Company LinkedIn page:** create it, then add it to `sameAs` in `_partials/ld-org.html`, to `social.linkedin` in `config.js` and to the footer.
 - [ ] **Canonical Google Business Profile and Justdial URLs for schema `sameAs`:** the current links are search and redirect URLs, so they appear only as visible links. Once you have the canonical GBP URL (a `maps.google.com/?cid=…` or `g.page` link) and the canonical Justdial listing URL, add them to `sameAs` (and GBP to `hasMap`).
 - [ ] **Domain email** (for example `hello@consumeit.in`), replacing `consumeit.services@gmail.com` in `_partials/nap.html`, `_partials/ld-org.html`, `_partials/header.html`, `_partials/footer.html`, `assets/js/config.js`, `assets/js/site.js`, `contact.html` and `llms.txt`. Then restamp.
-- [ ] **PNG logo:** `/assets/img/logo/logo-512.png` (square, 512×512). Then point `"logo"` in `ld-org.html` at it (M15).
-- [ ] **Per-page OG images** (1200×630) for the services, industries, blog post and location pages. Every page uses `/assets/img/og-image.png` until then.
+- [x] **PNG logo:** `/assets/img/logo/logo-512.png` (square, 512×512). Then point `"logo"` in `ld-org.html` at it (M15). Done in wave 2 (section 11).
+- [x] **Per-page OG images** (1200×630) for the services, industries, blog post and location pages. Done in wave 2 with `tools/make_og.py` (section 11).
 - [ ] **Content Creation Program length:** once the owner confirms it, add it to the visible page and restore `hasCourseInstance` with `courseWorkload` or `courseSchedule`.
 - [ ] Phone and WhatsApp (optional): `config.js` `phone` and `whatsapp`, and `telephone` in schema, only if the owner wants them public.
 
@@ -1259,3 +1259,168 @@ The final run on 2026-12-02 gave: `validate_seo.py` 27 pages checked, 24 indexab
 - [ ] Quarterly: re-run the competitor checks (titles, new industry pages, Mayank Digital Labs status) and backlink-gap tools.
 - [ ] Every 180 days: refresh the `last_checked` dates on compliance blocks.
 - [ ] **Check compliance sources on the industry pages periodically** (at least every 180 days, and whenever a regulator issues new rules): open every `source_url` in `_data/industries/*.json` (CCPA coaching guidelines, BSEH/CBSE, NMC, Drugs and Magic Remedies Act, RERA/HRERA, Legal Metrology, ASCI, DPDP). Confirm each rule is still current, update `last_checked`, then run `python3.13 tools/build_industries.py`.
+
+---
+
+## 11. Wave 2 implementation log (2026-12-03)
+
+Wave 2 added 17 indexable pages (41 in total, up from 24), per-page Open Graph images, a raster logo, cache busting, and a cross-linking pass. It is on branch `rohit_branch` and not committed yet. The same rules apply as in Phase 2: every fact about Consumeit comes from the owner fact sheet. Market rules, prices and statistics appear only with an outbound source checked on 3 Dec 2026, and any example number is labelled as hypothetical or made up.
+
+### 11.1 New pages
+
+| Page | What it is | Schema |
+|---|---|---|
+| `blog/how-long-does-seo-take.html` | Honest SEO timeline: what Google says, the milestones (indexed → impressions → clicks → enquiries), monthly checks | BlogPosting, BreadcrumbList, FAQPage |
+| `blog/agency-vs-freelancer-vs-in-house.html` | Full cost, skills, continuity and account control compared, plus hybrid setups. No salary figures, because no reliable source was found. | same |
+| `blog/google-business-profile-guide-india.html` | Service-area setup, categories, photo specs, review rules, NAP | same |
+| `blog/meta-ads-budget-india.html` | Learning phase, daily budget maths with hypothetical examples, fee vs ad spend | same |
+| `blog/website-cost-india.html` | Cost drivers, one-time vs yearly costs, domain ownership (ICANN) | same |
+| `blog/social-media-marketing-cost-india.html` | What sets the price, what is extra, sample scopes labelled as illustrations | same |
+| `blog/reels-plan-local-business.html` | 30-day Reels plan, Hinglish hooks, measuring saves, shares and DMs | same |
+| `blog/advertising-rules-coaching-clinics-india.html` | CCPA 2024 coaching guidelines and NMC 2026 advertising rules, marked "Not legal advice" | same, plus `about` Legislation |
+| `industries/restaurants.html`, `industries/d2c-brands.html`, `industries/ca-firms.html` | Generated from `_data/industries/*.json`, about 2,750 words each, worst 5-gram Jaccard 0.056 | WebPage (lastReviewed, reviewedBy, citation, primaryImageOfPage), Service, BreadcrumbList, FAQPage |
+| `free-tools.html` + `free-tools/{whatsapp-link-generator,ad-budget-gst-calculator,utm-builder}.html` | Three browser-only tools. No network calls, no storage, inputs have no `name`. | CollectionPage + ItemList, WebApplication, BreadcrumbList, FAQPage |
+| `glossary.html` | 78 terms, each with its own `#anchor` | WebPage, DefinedTermSet, BreadcrumbList, FAQPage |
+| `how-we-work.html` | Talk, plan, make, check. Ownership and handover. A SAMPLE scope, calendar and report, each labelled "made-up numbers". | WebPage, BreadcrumbList, FAQPage |
+
+### 11.2 Changed files
+
+| File(s) | Change |
+|---|---|
+| `blog.html` | Featured flagship card, then all 9 posts in five topic groups (SEO and Google, Ads and budgets, Social and content, Choosing help, Rules and compliance) with a topic jump list. "Coming next" now lists only unwritten reserve posts. JSON-LD `@graph`: Blog with 9 `blogPost` items, plus CollectionPage → ItemList of 9. Links to the glossary, how we work and the free tools. |
+| `blog/*.html` (all 9) | A "Related guides" list (`#related`, `.bl-related`) of three sibling posts before the author card. Own OG image. The flagship also gained contextual links to the cost, SEO-timeline, GBP, rules and agency-vs-freelancer posts, the ad budget calculator, `locations/india.html` and `how-we-work.html#sample-report`, and `dateModified` is now 2026-12-03. |
+| `services/*.html` | The "Who this works well for" lists add the new industries: schools, restaurants and D2C on digital-marketing and branding-design; CA firms and restaurants on seo and web-development; D2C on ai-automation. Each page now links `locations/india.html` in body text. |
+| `index.html`, `service.html`, `services/*.html`, `about.html`, `contact.html`, `faq.html`, `pricing.html`, `locations/*.html`, `content-creation.html`, `privacy.html`, `terms.html` | Wave 2 content by the page builders (question H2s with direct answers, bylines dated 3 Dec 2026, new FAQs and tables, citations, links to the new pages). Own OG image, image alt text and `primaryImageOfPage`. |
+| `_partials/footer.html` | Columns: Services (6), Industries (hub + 6), Resources (blog, free tools, glossary, how we work, program), Company (4), Where we work (2). "How it works" now points at `/how-we-work.html`. |
+| `_partials/ld-org.html` | Organization `logo` is an ImageObject: `assets/img/logo/logo-512.png`, 512×512. |
+| `_partials/head-common.html`, every page | CSS and JS URLs carry `?v=<hash>` (from `version_assets.py`). |
+| `_data/industries/*.json`, `_templates/*.tmpl`, `tools/build_industries.py` | New required answer fields, `compare`, `related_links` with `kind`, hub FAQ and comparison table. Per-industry `og:image`, `primaryImageOfPage` and new alt text. Clinics NMC row now states what the notice says (read in full), including para 8.1(ii), with a link to the rules guide. Coaching rows cite the official CCPA PDF instead of PIB, and the disclaimer wording is now "same font as the claim". |
+| `assets/js/search.js` | 23 new rows appended (POP indexes unchanged): 8 posts, 3 industries, 4 tool pages, glossary, how we work and its samples, `service#compare`, `#which-service`, `about#editorial-policy`, `l/india#hinglish`. The industries row and the keywords on about, faq and india are updated. |
+| `llms.txt` | New industries, 8 posts, glossary, a "Free tools" section, how we work, editorial policy and the Hinglish FAQ. |
+| `sitemap.xml` | Regenerated: 41 URLs. |
+| `tools/make_og.py` (new) | Renders OG images. `--apply` writes each page's own image into `og:image`, `twitter:image`, the alt text and its JSON-LD, and `--check` also fails on stale page tags. |
+| `tools/version_assets.py` (new) | `?v=` cache busting for CSS and JS. |
+| `tools/build.py` | `free-tools` added to `DIRS`. The build fails when a CSS or JS reference is stale (the `version_assets` check), and `assets/img/og/manifest.json` is no longer published. Still runs on Python 3.9. |
+| `tools/validate_seo.py` | New checks: `og:image` and `twitter:image` must be the page's own image when one exists in the manifest, and every site image named in JSON-LD (image, logo, primaryImageOfPage, contentUrl) must exist. |
+| `render.yaml` | `/assets/css/*` and `/assets/js/*` get `public, max-age=31536000, immutable`. `/assets/img/*` and `/assets/fonts/*` stay at 7 days, because they are not versioned. |
+| `preview.py` | Threaded server with a larger listen backlog. The single-threaded server reset some of a browser's parallel CSS and JS requests. |
+| `assets/css/blog.css` | Hub topic groups, featured card, `bl-topics`, `bl-more`, `bl-related`. |
+| `assets/css/tools.css` (new), `info.css`, `company.css`, `content-creation.css`, `home.css`, `services.css` | Styles for the new sections. |
+| `README.md` | New pages, stylesheets, industry data fields, the OG and cache-busting workflow, the updated build checks and the "Before you push" order. |
+
+### 11.3 How to maintain it
+
+```sh
+python3.13 tools/stamp.py                 # after editing _partials/
+python3.13 tools/build_industries.py      # after editing _data/ or _templates/
+python3.13 tools/make_og.py --apply       # after adding a page or changing an H1
+python3.13 tools/version_assets.py        # after editing any CSS or JS file
+python3 tools/build_sitemap.py            # after adding or removing a page
+python3.13 tools/validate_seo.py          # must end with 0 error(s)
+python3 tools/build.py                    # what Render runs
+```
+
+- **New blog post:** copy a post, add a card to the right topic group and to both JSON-LD lists in `blog.html`, add a "Related guides" block, link the post from two or three existing posts or service pages in running text, add a `search.js` row and an `llms.txt` line, then run the commands above.
+- **Rules content:** every 180 days, re-check each `source_url` in `_data/industries/*.json` and the Sources lists on the blog posts, then update the `last_checked` and "Last checked" dates.
+- **Inbound links:** the smallest number of contextual inbound links (body text only, hubs excluded) to a new page is now 8, for the advertising-rules post. Every new page is linked from at least 3 non-hub pages.
+
+### 11.4 Checks run on 2026-12-03
+
+- `validate_seo.py`: 44 pages checked, 41 indexable, **0 errors**, 2 warnings (the expected 404 page has no canonical and no `og:url`).
+- `stamp.py --check`: 0 pages out of date. `build_industries.py --check`: 0 out of date. `version_assets.py --check`: 0 stale. `make_og.py --check`: 41 pages checked, 0 problems.
+- `build.py`: passed, with 114 files in `dist/`.
+- **Smoke test** (`preview.py` with `curl`): every sitemap URL, the tool pages, every CSS and JS file (including `?v=` URLs), `llms.txt`, `robots.txt`, the logo and all 41 OG images returned 200.
+- **Headless Chrome (via the DevTools protocol):**
+  - All 41 sitemap pages loaded with 0 console errors or exceptions.
+  - No page scrolls sideways at a 390px viewport.
+  - Each tool gave the correct output for a test input:
+    - WhatsApp link: `098765 43210` became `wa.me/919876543210`, with the message URL-encoded.
+    - UTM builder: the `utm_` tags went in before the `#fragment`, and `x=1` was kept.
+    - Ad budget calculator: ₹30,000 spend plus a ₹15,000 fee plus 18% GST on the fee came to ₹47,700.
+
+### 11.5 Updated on-page scorecard (self-assessed against the section 2 rubric)
+
+These scores are our own estimate. They cover on-page and technical factors only: titles, H1s, question headings with direct answers, depth, internal links, schema, bylines and citations.
+
+| Page group | Section 2 score | Now |
+|---|---|---|
+| index, service, services/* | 4–5 | 8–8.5 |
+| about, contact, faq, pricing | 4–6 | 8–8.5 |
+| locations/india, locations/global | 2–5 | 8 |
+| content-creation | 5 | 8 |
+| industries hub and pages | new in Phase 2 | 8.5–9 |
+| blog posts, glossary, how we work, free tools | new | 8.5–9 |
+
+**What still caps the score (section 6 E-E-A-T):** the site has no consented case studies, reviews, founder photo, company LinkedIn page or canonical GBP and Justdial URLs, and almost no off-site authority (section 8). Only the owner can supply these. The site will not invent them, so the Experience and Authoritativeness pillars stay low until they exist.
+
+### 11.6 Open items
+
+- **Meta learning phase:** confirm in a browser that Meta's "About the learning phase" page (facebook.com/business/help/112167992830700) still says an ad set leaves learning after about 50 optimisation events in the 7 days after its last significant edit. The page renders with JavaScript and could not be read by script. Third-party reports (2024–2025) say Meta has tested lower thresholds (about 10 or 25 events) for some objectives such as purchases and app installs. Until the owner checks, `blog/meta-ads-budget-india.html` hedges the figure ("Meta has long described…; Meta has tested lower thresholds…") in the takeaway, body and FAQ 1 and FAQ 3 (visible and JSON-LD), and presents "daily budget ≈ 7 × cost per result" as our own rule of thumb, not Meta guidance.
+- **Owner confirmations (before deploy).** Until each item is confirmed, the pages use the softened wording shown:
+  - **Bylines and reviews.** Every editorial page says "Written by Rohit Mudgil, Founder & CEO", and the JSON-LD on many pages has `reviewedBy` the founder. These pages were drafted for Consumeit, not by the founder. He should read and approve each page before deploy. If he doesn't, change the byline to "Published by Consumeit" and remove `reviewedBy`. The industry pages no longer say he "checks the sources before each review date". They now say the guide is published by Consumeit, and that each rule links to its source with the date it was last checked. The industries hub no longer says he "wrote and reviews every industry page".
+  - **Clinics and doctors.** The NMC notice of 6 Oct 2026 (para 8.1(ii)) says a doctor shall not engage any third party for marketing medical services. The rules post, the clinics page and the industries hub FAQ (visible text and JSON-LD) now state this neutrally and first. They tell doctors to get written advice from a lawyer or their State Medical Council before hiring any agency. They also say Consumeit takes on clinic work only after that is confirmed. **The owner should decide whether to keep offering clinic marketing at all.** The owner should also check the NMC paragraph numbers against the scanned PDF. Only 8.1(ii) is still cited by number; the others now read "the notice".
+  - **Google Business Profile eligibility.** Google's guidelines allow a profile only for a business that customers visit or that travels to customers. An online-only agency may not qualify. The GBP guide no longer says "we follow this ourselves". The India page no longer cites Google's guidelines as the reason there is no address; it says Consumeit works online and has no public office. The owner should review whether the Consumeit listing fits Google's guidelines.
+  - **Operational claims, softened until confirmed:**
+    - Hindi as a meeting language: the table row and the Hinglish line are removed.
+    - "Your message is read by Rohit Mudgil": now "Messages are answered by the Consumeit team" on contact, pricing, `locations/india` and `locations/global`.
+    - "calls are set at a time that suits your time zone": now "call times are agreed with you".
+    - "the program is led by its founder": now "run by Consumeit, whose founder…".
+    - "small team": removed from index and service.
+    - The named Canva, Adobe and CapCut row on `how-we-work`: now "Design and video-editing apps".
+    - The `terms.html` "Terms in short" bullets now match the clauses below them.
+    - "Either side can end the work in writing" and the deletion promise in `privacy.html` are unchanged, because they match the existing terms and privacy text.
+  - **Privacy:** a named Grievance Officer (IT Rules 2011, rule 5(9)), the legal entity name, the governing law, and a domain email for the data contact are still missing.
+  - **GST:** the calculator defaults to 18% and labels it as an assumption ("a rate commonly charged on these services; check your invoice"). No CBIC rate source is cited. (An earlier note here said the rate was left unstated. That was wrong.)
+- **WebApplication schema:** `free-tools.html` and the three `free-tools/*.html` pages carry WebApplication JSON-LD for entity clarity only. Google's Software App rich result needs `aggregateRating` or `review`. None exist, and the site will not invent them. So Search Console or the Rich Results Test may list these as invalid or ineligible Software App items. This is expected and is not counted in the scorecard. Add `aggregateRating` only if real user ratings are collected later.
+- **Deploy:** the section 10 Render, Cloudflare and Search Console tasks still apply. After deploy, submit the 41-URL sitemap and request indexing for the 17 new URLs.
+- **Year-long cache:** the one-year rule applies only once Render serves the `render.yaml` headers (Blueprint or dashboard, section 10).
+
+### 11.7 Scorecard after wave 2
+
+Self-assessed with the section 2 rubric (title and description, one H1 and its outline, question headings with a direct answer first, depth, internal links in and out, schema, byline and citations), re-estimated after the honesty and technical fixes on 3 Dec 2026. "Baseline" is the Phase 2 score where one exists; "new" means the page did not exist then. Some honesty fixes cost a little on-page score: hedged claims, removed first-hand lines and less specific author text. That is deliberate.
+
+| Page | Baseline score | New score | Remaining owner-blocked items |
+|---|---|---|---|
+| `index.html` | 8 | 9.15 | founder sign-off on byline; consented case studies, reviews, founder photo |
+| `service.html` | 8 | 9.15 | founder sign-off on byline; consented case studies, reviews, founder photo |
+| `services/seo.html` | 8.5 | 9.25 | founder sign-off on byline; consented case studies |
+| `services/digital-marketing.html` | 8.3 | 9.2 | founder sign-off on byline; consented case studies |
+| `services/web-development.html` | 8.4 | 9.25 | founder sign-off on byline; consented case studies |
+| `services/branding-design.html` | 8.2 | 9.3 | founder sign-off on byline; consented portfolio |
+| `services/ai-automation.html` | 8.2 | 9.25 | founder sign-off on byline; consented case studies |
+| `industries.html` | 7.6 | 9.75 | founder sign-off on byline; decide whether to keep offering clinic marketing (NMC 8.1(ii)) |
+| `industries/clinics.html` | 8.6 | 9.55 | founder sign-off on byline; decide whether to keep offering clinic marketing; check NMC para numbers |
+| `industries/coaching-institutes.html` | 8.5 | 9.5 | founder sign-off on byline; consented results posts |
+| `industries/schools.html` | 8.5 | 9.6 | founder sign-off on byline |
+| `industries/local-retail.html` | 8.5 | 9.6 | founder sign-off on byline |
+| `industries/real-estate.html` | 8.5 | 9.6 | founder sign-off on byline |
+| `industries/restaurants.html` | new | 9.55 | founder sign-off on byline |
+| `industries/d2c-brands.html` | new | 9.55 | founder sign-off on byline |
+| `industries/ca-firms.html` | new | 9.6 | founder sign-off on byline |
+| `blog.html` | 7 | 9.33 | none beyond site-wide E-E-A-T |
+| `blog/how-to-choose-digital-marketing-agency-india.html` | 9 | 9.27 | founder sign-off on byline |
+| `blog/how-long-does-seo-take.html` | new | 9.4 | founder sign-off on byline |
+| `blog/agency-vs-freelancer-vs-in-house.html` | new | 9.6 | founder sign-off on byline |
+| `blog/google-business-profile-guide-india.html` | new | 9.4 | founder sign-off on byline; review Consumeit GBP eligibility (online-only) |
+| `blog/reels-plan-local-business.html` | new | 9.4 | founder sign-off on byline |
+| `blog/meta-ads-budget-india.html` | new | 9.35 | founder sign-off on byline; confirm Meta learning-phase figure in a browser |
+| `blog/website-cost-india.html` | new | 9.35 | founder sign-off on byline |
+| `blog/social-media-marketing-cost-india.html` | new | 9.37 | founder sign-off on byline |
+| `blog/advertising-rules-coaching-clinics-india.html` | new | 9.2 | founder sign-off on byline; check NMC para 8.1(ii) against the scanned PDF; clinic-offer decision |
+| `free-tools.html` | new | 9.07 | none (WebApplication is not eligible for rich results without real ratings) |
+| `free-tools/whatsapp-link-generator.html` | new | 9.15 | founder sign-off on byline |
+| `free-tools/ad-budget-gst-calculator.html` | new | 9.15 | founder sign-off on byline; optional CBIC source for the GST rate |
+| `free-tools/utm-builder.html` | new | 9.25 | founder sign-off on byline |
+| `glossary.html` | new | 8.87 | founder sign-off on byline |
+| `how-we-work.html` | new | 9.25 | founder sign-off on byline; confirm the tools list |
+| `about.html` | 8.3 | 9.37 | founder photo, company LinkedIn page, consented case studies |
+| `contact.html` | 7.5 | 9.3 | confirm who answers messages; canonical GBP and Justdial URLs |
+| `faq.html` | 7.8 | 9.05 | founder sign-off on byline |
+| `pricing.html` | 7.8 | 9.7 | confirm who answers quote requests |
+| `locations/india.html` | 8.3 | 9.5 | review GBP eligibility; confirm Hindi meetings before restoring that line |
+| `locations/global.html` | 8 | 9.5 | confirm who answers messages |
+| `content-creation.html` | 6.7 | 9.65 | confirm the founder's role in the program |
+| `privacy.html` | 6.2 | 9.0 | named Grievance Officer, legal entity name, governing law, domain email for the data contact; founder sign-off |
+| `terms.html` | 6.4 | 8.8 | legal entity name, governing law |
+
+All 41 indexable pages now score 8.8 or higher (lowest: `terms.html`, 8.8). The ceiling is set by the owner-blocked items above, mainly the section 6 Experience and Authoritativeness signals, not by code.

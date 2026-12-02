@@ -16,22 +16,45 @@ Consumeit is a service-area business: it has no public street address or phone n
 
 ## Industries
 
-- [Industries we cover](https://www.consumeit.in/industries.html): How digital marketing differs by type of business.
+- [Industries we cover](https://www.consumeit.in/industries.html): How digital marketing differs across eight types of business, with the advertising rules for each.
 - [Coaching institutes](https://www.consumeit.in/industries/coaching-institutes.html): Marketing and websites for coaching institutes.
 - [Schools](https://www.consumeit.in/industries/schools.html): Marketing and websites for schools.
 - [Clinics](https://www.consumeit.in/industries/clinics.html): Marketing and websites for clinics and doctors.
 - [Local retail](https://www.consumeit.in/industries/local-retail.html): Marketing for local shops and retail businesses.
-- [Real estate](https://www.consumeit.in/industries/real-estate.html): Marketing for real estate businesses.
+- [Real estate](https://www.consumeit.in/industries/real-estate.html): Marketing for real estate businesses, within RERA rules.
+- [Restaurants and cafes](https://www.consumeit.in/industries/restaurants.html): Google Maps, Zomato and Swiggy listings and dish Reels for restaurants, cafes and cloud kitchens, within FSSAI and CCPA rules.
+- [D2C brands](https://www.consumeit.in/industries/d2c-brands.html): Creative testing, labelled creator content and marketplace listings for direct-to-consumer brands.
+- [CA firms](https://www.consumeit.in/industries/ca-firms.html): Educational content, LinkedIn and websites for chartered accountants, within ICAI rules.
 
 ## Guides
 
 - [Blog](https://www.consumeit.in/blog.html): Plain-English marketing guides from Consumeit.
 - [How to choose a digital marketing agency in India](https://www.consumeit.in/blog/how-to-choose-digital-marketing-agency-india.html): What to ask and what to watch for before you hire an agency.
+- [Agency vs freelancer vs in-house](https://www.consumeit.in/blog/agency-vs-freelancer-vs-in-house.html): Full cost, skills, continuity and account control compared.
+- [How long does SEO take?](https://www.consumeit.in/blog/how-long-does-seo-take.html): What Google says about timing, and the milestones to check each month.
+- [Google Business Profile guide for India](https://www.consumeit.in/blog/google-business-profile-guide-india.html): Service-area setup, categories, photos and review requests that follow Google's rules.
+- [How much to spend on Meta ads in India](https://www.consumeit.in/blog/meta-ads-budget-india.html): The learning phase, daily budget maths and agency fee vs ad spend.
+- [Website cost in India for small businesses](https://www.consumeit.in/blog/website-cost-india.html): Cost drivers, yearly costs and why the domain should be in your name.
+- [Social media marketing package prices in India](https://www.consumeit.in/blog/social-media-marketing-cost-india.html): What sets the price, what is usually extra and how to compare quotes.
+- [30-day Reels plan for local businesses](https://www.consumeit.in/blog/reels-plan-local-business.html): Thirty prompts, phone filming tips and Hinglish hooks.
+- [Advertising rules for coaching institutes and doctors in India](https://www.consumeit.in/blog/advertising-rules-coaching-clinics-india.html): What the CCPA 2024 coaching guidelines and the NMC 2026 rules allow. Not legal advice.
+- [Digital marketing glossary](https://www.consumeit.in/glossary.html): 78 marketing terms explained in plain English, with Indian examples.
+
+## Free tools
+
+All three run in the browser; nothing typed is sent or stored.
+
+- [Free marketing tools](https://www.consumeit.in/free-tools.html): The tools hub.
+- [WhatsApp link generator](https://www.consumeit.in/free-tools/whatsapp-link-generator.html): Make a wa.me chat link with a pre-filled message.
+- [Ad budget and GST calculator](https://www.consumeit.in/free-tools/ad-budget-gst-calculator.html): Monthly ad cost with agency fee, GST and daily budget.
+- [UTM builder](https://www.consumeit.in/free-tools/utm-builder.html): Tag campaign links for Google Analytics 4.
 
 ## Company
 
-- [About Consumeit](https://www.consumeit.in/about.html): Who we are, how we work and the founder, Rohit Mudgil.
-- [Rohtak, Haryana and India](https://www.consumeit.in/locations/india.html): Working with businesses in Rohtak, Haryana and across India.
+- [About Consumeit](https://www.consumeit.in/about.html): Who we are, the founder, Rohit Mudgil, and the key facts at a glance.
+- [Editorial policy](https://www.consumeit.in/about.html#editorial-policy): How we handle facts, sources and example numbers on this site.
+- [How we work](https://www.consumeit.in/how-we-work.html): The four steps (talk, plan, make, check), who owns which account, and a sample scope, content calendar and monthly report with made-up numbers.
+- [Rohtak, Haryana and India](https://www.consumeit.in/locations/india.html): Working with businesses in Rohtak, Haryana and across India, including a [Hinglish FAQ](https://www.consumeit.in/locations/india.html#hinglish).
 - [Outsource digital marketing to India](https://www.consumeit.in/locations/global.html): How clients outside India work with Consumeit online: time zones, shared files and written quotes.
 - [Pricing](https://www.consumeit.in/pricing.html): How work is quoted, in writing, before you pay.
 - [FAQ](https://www.consumeit.in/faq.html): Plain answers on cost, ads, websites, content and results.

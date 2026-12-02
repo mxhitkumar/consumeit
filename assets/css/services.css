@@ -175,3 +175,16 @@ html:not(.js) .sv-faq .ico { display: none; }
   .sv-hero__copy > *, .sv-svg * { animation: none !important; }
 }
 html[data-motion="paused"] .sv-hero__copy > *, html[data-motion="paused"] .sv-svg * { animation: none !important; }
+
+/* ---- SEO/AEO additions (Dec 2026) -----------------------------------------
+   Hub compare table, direct-answer line under a section head, founder block. */
+.sv-tablewrap--wide { max-width: none; }
+.sv-table--compare tbody th { width: 22%; }
+.sv-table--compare td:last-child { min-width: 9rem; }
+.sv-table a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 0.15em; text-decoration-thickness: 1px; }
+.sv-table a:hover { text-decoration-thickness: 2px; }
+.sv-table tbody th a { color: var(--text); text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
+.sv-head__lead { font-size: clamp(1.0625rem, 1.5vw, 1.1875rem); line-height: 1.55; color: var(--text); max-width: 60ch; }
+.sv-head__lead a, .sv-who__p a, .sv-head__sub a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 0.15em; text-decoration-thickness: 1px; }
+.sv-who { display: grid; gap: 1rem; max-width: 46rem; margin-top: clamp(2.5rem, 5vw, 3.5rem); }
+.sv-who__p { color: var(--text-soft); max-width: 60ch; }

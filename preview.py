@@ -27,8 +27,12 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         return full
 
 
-socketserver.TCPServer.allow_reuse_address = True
-with socketserver.TCPServer(("127.0.0.1", PORT), Handler) as httpd:
+# Threaded, so a browser's parallel CSS/JS requests don't queue behind one
+# kept-alive connection (the single-threaded server reset some of them).
+socketserver.ThreadingTCPServer.allow_reuse_address = True
+socketserver.ThreadingTCPServer.daemon_threads = True
+socketserver.ThreadingTCPServer.request_queue_size = 64
+with socketserver.ThreadingTCPServer(("127.0.0.1", PORT), Handler) as httpd:
     print("Consumeit preview running:  http://localhost:%d" % PORT)
     print("  homepage        http://localhost:%d/" % PORT)
     print("  campaign page   http://localhost:%d/content-creation.html" % PORT)

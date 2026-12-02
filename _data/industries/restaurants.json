@@ -1,0 +1,389 @@
+{
+  "slug": "restaurants",
+  "order": 6,
+  "status": "live",
+  "name": "Restaurants and cafes",
+  "name_plural": "Restaurants and cafes",
+  "audience_type": "Restaurants, cafes, cloud kitchens, dhabas and sweet shops",
+  "title": "Digital Marketing for Restaurants and Cafes | Consumeit",
+  "meta_description": "Digital marketing for restaurants, cafes and cloud kitchens in India: Google Maps, Zomato and Swiggy listings, Reels of real dishes and honest offers.",
+  "h1": "Digital marketing for restaurants and cafes, *starting with the menu.*",
+  "lede": "Google Maps, delivery app listings, Reels of your real dishes and WhatsApp for regulars, for restaurants, cafes and cloud kitchens in Haryana and across India, within FSSAI and consumer rules.",
+  "intro": [
+    "Consumeit is a digital marketing agency in Rohtak, Haryana that helps restaurants, cafes, cloud kitchens and sweet shops get chosen by hungry people who are deciding right now: on the map, on a delivery app or while scrolling Reels. That choice is often made quickly, from a photo, a price and a few reviews, so we start with what diners see first.",
+    "Food is also a field with its own rules. Your FSSAI licence number belongs on every bill, words like fresh, natural and home-made have legal meanings, service charge cannot be added by default, and food bloggers who get a free meal must say so. None of this is hard, but it changes how we write menus, captions and offers, and this page sets out how we handle it."
+  ],
+  "card_summary": "Maps, Zomato and Swiggy listings and Reels of real dishes, within FSSAI rules.",
+  "glance": [
+    {
+      "label": "Best first channel",
+      "value": "Google Maps listing with an up-to-date menu"
+    },
+    {
+      "label": "Busiest months",
+      "value": "Festive season and the winter wedding season"
+    },
+    {
+      "label": "Main rules to know",
+      "value": "FSSAI licence on bills, FSSAI claim rules, no default service charge"
+    },
+    {
+      "label": "Number we watch",
+      "value": "Table bookings and direct orders, by source"
+    }
+  ],
+  "h2": {
+    "short": "What does digital marketing for a restaurant involve?",
+    "pains": "Problems restaurant owners tell us about",
+    "channels": "Which marketing channels bring diners to a restaurant?",
+    "formats": "What should a restaurant post on Instagram?",
+    "rules": "What rules apply to restaurant marketing in India?",
+    "kpis": "How do you know restaurant marketing is working?",
+    "plan": "What would the first 90 days look like for a restaurant?",
+    "season": "When are restaurants busiest, and how do we plan for it?",
+    "services": "Consumeit services that fit a restaurant or cafe",
+    "faq": "Questions restaurant and cafe owners ask us",
+    "proof": "Restaurant projects we can show",
+    "author": "Who wrote this guide to restaurant marketing?"
+  },
+  "channels_answer": "Start with an accurate [Google Maps listing](/blog/google-business-profile-guide-india.html) and complete delivery app pages, then add Reels of real dishes and a WhatsApp list for regulars; paid ads help most before festivals and launches.",
+  "formats_answer": "Post the food as it really arrives: dish Reels filmed in your kitchen, the chef explaining a recipe, menu updates with prices and honest posts about timings, parking and seating.",
+  "plan_answer": "The first 90 days fix the map and app listings, build a library of dish videos and a regulars list, and test one small local campaign before your next busy season.",
+  "author_answer": "This guide is published by Consumeit, whose founder Rohit Mudgil has 5+ years in content creation and content strategy. Each rule in the table, including the FSSAI and CCPA texts, links to its official source with the date it was last checked.",
+  "pain_points": [
+    {
+      "title": "Photos that don't match the plate",
+      "body": "The delivery app still shows a stock image or a dish you stopped making last year. Diners order something that looks different when it arrives, and the disappointment ends up in a one-star review."
+    },
+    {
+      "title": "Busy weekends, empty weekdays",
+      "body": "Friday and Sunday nights are full, but Tuesday lunch is quiet, and discounting the whole menu on every app is eating into a margin that was already thin."
+    },
+    {
+      "title": "Depending on the apps for everything",
+      "body": "Most of your orders come through aggregators, so you never learn who your regulars are and every repeat order still pays commission. You would like some customers to order or book with you directly."
+    },
+    {
+      "title": "No time to film",
+      "body": "The kitchen is busiest exactly when the food looks best. Nobody on the team has time to shoot, edit and caption videos between lunch and dinner service."
+    }
+  ],
+  "channels": [
+    {
+      "priority": 1,
+      "channel": "Google Maps listing",
+      "why": "People searching for \"cafe near me\" or \"best thali in Rohtak\" decide from the map. Correct hours, a current menu with prices, real photos of the dining area and food, a reservation or order link and polite replies to reviews do more than any single post."
+    },
+    {
+      "priority": 2,
+      "channel": "Zomato and Swiggy listing content",
+      "why": "Within a delivery app, the dish photo, name and description decide the order. We rewrite dish descriptions so they say what is in the plate and how much it serves, replace stock images with your own photos and keep the menu and prices in step with the kitchen."
+    },
+    {
+      "priority": 3,
+      "channel": "Instagram Reels of real dishes",
+      "why": "A ten-second clip of a tandoor, a sizzling plate or a sweet being finished makes people hungry in a way a poster can't. Reels reach people in your city who don't follow you yet, and work best when they show the price and how to order. See our [Reels plan for local businesses](/blog/reels-plan-local-business.html)."
+    },
+    {
+      "priority": 4,
+      "channel": "WhatsApp for regulars, bookings and party orders",
+      "why": "Regulars and families planning a get-together prefer to message. A WhatsApp Business number with the menu, quick replies for table and party bookings and a broadcast to customers who opted in gives you a direct line that pays no commission."
+    },
+    {
+      "priority": 5,
+      "channel": "Small local ads before busy periods",
+      "why": "A Meta campaign within a few kilometres, around a new menu, a festive thali or party bookings for the wedding season, with a clear price and a way to book. We switch it off when the period ends."
+    }
+  ],
+  "skip": [
+    {
+      "channel": "Bought or swapped reviews",
+      "why": "Paying for reviews, offering a free dessert for five stars or asking staff to post them breaks Google's policy and can get reviews removed. A quick, calm reply to every review works better."
+    },
+    {
+      "channel": "Undisclosed food-blogger visits",
+      "why": "A free meal in return for a post is a material connection under ASCI's influencer guidelines, so the post must carry a clear label such as Ad or Collaboration. We brief every creator on that before they visit."
+    },
+    {
+      "channel": "\"Free\" offers with a catch",
+      "why": "Calling something free when the diner must pay for packing, a minimum order or another item breaks the CCPA's rules on free claims. We write the condition into the offer itself."
+    },
+    {
+      "channel": "Discounts on every app, all year",
+      "why": "Permanent discounts train diners to wait for the next one. We prefer offers tied to slow hours or specific dishes, with an end date."
+    }
+  ],
+  "formats": [
+    {
+      "format": "Dish Reel",
+      "example_topic": "The paneer tikka from marinade to plate, in twelve seconds, with the price on screen"
+    },
+    {
+      "format": "Chef explains",
+      "example_topic": "Why our dal makhani simmers overnight, told by the cook who makes it"
+    },
+    {
+      "format": "Menu update",
+      "example_topic": "Three winter specials added this week, with photos, prices and portion sizes"
+    },
+    {
+      "format": "Behind the pass",
+      "example_topic": "How the kitchen gets ready before Sunday lunch, filmed before service starts"
+    },
+    {
+      "format": "Practical info post",
+      "example_topic": "Parking, family seating, wheelchair access and the quietest times to visit"
+    },
+    {
+      "format": "Party and catering explainer",
+      "example_topic": "How a group booking or a small wedding function order works, with sample menus"
+    },
+    {
+      "format": "Regulars' favourites",
+      "example_topic": "The five dishes ordered most this month, chosen from your own sales data"
+    }
+  ],
+  "compliance": [
+    {
+      "rule": "FSSAI order: licence or registration number on bills and invoices",
+      "plain_meaning": "Food businesses must print their 14-digit FSSAI licence or registration number on cash memos, bills and invoices. FSSAI's order of June 2021 was enforced from 1 January 2022. We also show the number on your website and in delivery app listings where the app has a field for it.",
+      "source_label": "FSSAI orders, 8 Jun and 30 Sep 2021",
+      "source_url": "https://fssai.gov.in/upload/advisories/2021/10/6156936ac80bbOrder_License_Number_Print_01_10_2021.pdf",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "rule": "Food Safety and Standards (Advertising and Claims) Regulations, 2018",
+      "plain_meaning": "Claims must be truthful and not misleading. Words such as natural, fresh, pure, original, traditional and authentic may be used only under the conditions in Schedule V, phrases like home-made or home cooked that could mislead are not allowed, and food may not be advertised as preventing or curing a disease.",
+      "source_label": "FSSAI, Gazette notification, 2018",
+      "source_url": "https://fssai.gov.in/docs/food-law/regulations/Gazette_Notification_Advertising_Claims_27_11_2018.pdf",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "rule": "CCPA guidelines on service charge in hotels and restaurants (4 Jul 2022)",
+      "plain_meaning": "Service charge may not be added to the bill automatically or under another name, must be described as voluntary, cannot be a condition of entry and cannot be added to the food bill with GST charged on the total. Menus, captions and booking pages must not suggest otherwise.",
+      "source_label": "CCPA guidelines, 4 Jul 2022",
+      "source_url": "https://ccpa.doca.gov.in/files/guidelines-to-prevent.pdf",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "rule": "CCPA Guidelines for Prevention of Misleading Advertisements, 2022: free claims and surrogate ads",
+      "plain_meaning": "An offer cannot be called free if the diner has to pay something other than the unavoidable cost of responding, and the extent of the commitment must be clear. Where advertising a product is restricted by law, it cannot be promoted indirectly by dressing it up as an ad for something else.",
+      "source_label": "CCPA notification, 9 Jun 2022",
+      "source_url": "https://ccpa.doca.gov.in/files/CCPA_Notification.pdf",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "rule": "ASCI Guidelines for Influencer Advertising in Digital Media",
+      "plain_meaning": "A free meal, discount or payment is a material connection, so food bloggers and creators must label the post upfront with a term such as Ad, Collaboration or Free gift, not hidden among hashtags. The responsibility is shared by the restaurant and the creator.",
+      "source_label": "ASCI influencer guidelines (PDF)",
+      "source_url": "https://www.ascionline.in/social/wp-content/uploads/2025/04/ASCI-Influencer-Guidelines.pdf",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "rule": "Google Maps policy on fake engagement",
+      "plain_meaning": "Reviews may not be bought, rewarded with discounts or freebies, or collected only from happy diners, and staff should not pressure people to post while they are still on the premises. Breaking this can get reviews taken down from your listing.",
+      "source_label": "Google, prohibited and restricted content",
+      "source_url": "https://support.google.com/contributionpolicy/answer/7400114",
+      "last_checked": "2026-12-03"
+    }
+  ],
+  "kpis": [
+    {
+      "metric": "Table bookings and direct orders, by source",
+      "why": "Calls, WhatsApp messages and booking-link clicks, each tagged to the Reel, listing or ad that brought them. This is the number we report first."
+    },
+    {
+      "metric": "Map listing actions",
+      "why": "Calls, direction requests and menu views from Google, compared month to month, show whether people who find you go on to act."
+    },
+    {
+      "metric": "Orders on quiet days",
+      "why": "If the plan is to fill Tuesday lunch, we track Tuesday lunch, not total followers."
+    },
+    {
+      "metric": "Repeat customers on the WhatsApp list",
+      "why": "How many people on the broadcast order or book again tells you whether the direct channel is worth keeping."
+    }
+  ],
+  "kpi_note": "We don't report follower counts or star ratings as results. Ratings belong to your diners, and followers who never visit don't pay the rent.",
+  "plan_90": [
+    {
+      "weeks": "Weeks 1–2",
+      "phase": "Fix the listings",
+      "actions": [
+        "Check the Google Maps listing and every delivery app page for wrong hours, old menus and stock photos",
+        "Add the FSSAI number where it is missing and remove any default service charge wording",
+        "Photograph the twenty dishes that sell most, in natural light, as they leave the pass",
+        "Set up WhatsApp Business with the menu and quick replies for bookings"
+      ]
+    },
+    {
+      "weeks": "Weeks 3–6",
+      "phase": "Film the kitchen",
+      "actions": [
+        "Film a month of dish Reels in two short sessions before service",
+        "Rewrite dish descriptions on the apps and the website so they say what arrives and how much it serves",
+        "Start a regulars list from customers who opt in at the counter or by message",
+        "Tag booking and order links with a [UTM link](/free-tools/utm-builder.html) so every enquiry shows its source"
+      ]
+    },
+    {
+      "weeks": "Weeks 7–12",
+      "phase": "Fill the quiet hours",
+      "actions": [
+        "Run one small local campaign around a slow time slot or a party-booking offer",
+        "Brief any food bloggers on disclosure before they visit",
+        "Reply to every review within a day or two",
+        "Review bookings and orders by source, then plan the next festive or wedding season"
+      ]
+    }
+  ],
+  "seasonality": [
+    "Restaurants are busiest around festivals, the winter wedding season and long weekends, and quietest on ordinary weekday afternoons. In Haryana, Navratri changes what many families order, Karva Chauth and Diwali bring sweets and gifting orders, and the wedding months from November bring party and catering enquiries. Summer favours cold drinks, desserts and delivery; the monsoon brings comfort food.",
+    "We plan dish videos and menu changes four to six weeks before each of these moments, so the content is ready when people start searching, and keep ad money for the last two weeks. On quiet weekdays we use small, specific offers rather than blanket discounts, and we rest the account during months when the kitchen is already full."
+  ],
+  "season_calendar": [
+    {
+      "months": "March to June",
+      "what": "Summer menu, cold drinks and desserts, delivery-friendly dishes and Holi gatherings"
+    },
+    {
+      "months": "July to September",
+      "what": "Monsoon comfort food, Teej and Raksha Bandhan sweets and gifting orders"
+    },
+    {
+      "months": "October to November",
+      "what": "Navratri menus, Karva Chauth and Diwali sweets, gift boxes and family outings"
+    },
+    {
+      "months": "November to February",
+      "what": "Wedding season party bookings and catering, winter specials, Lohri and new-year gatherings"
+    }
+  ],
+  "services": [
+    {
+      "slug": "digital-marketing",
+      "anchor": "Social media and local ads for restaurants",
+      "why": "Reels of your dishes, a WhatsApp list for regulars and small campaigns before busy periods."
+    },
+    {
+      "slug": "seo",
+      "anchor": "Google Maps and local SEO for restaurants",
+      "why": "A complete map listing, accurate menu and photos, and review replies that stay within Google's rules."
+    },
+    {
+      "slug": "branding-design",
+      "anchor": "Food photography and menu design",
+      "why": "Dish photos and videos for apps and Instagram, and a menu that is easy to read on a phone."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should a restaurant rely on Zomato and Swiggy or build its own orders?",
+      "a": "Both, for different jobs. The apps bring new diners who would never have found you, so keep those listings accurate and appetising. Your own channels, mainly the map listing, WhatsApp and a simple website, are where regulars can book or order directly. We help with both and track which one each order came from."
+    },
+    {
+      "q": "Is it legal to show prices with a service charge on the menu?",
+      "a": "Under the CCPA's July 2022 guidelines, a restaurant may not add service charge to the bill automatically, collect it under another name or make it a condition of entry, and must tell diners it is voluntary. We keep menu, caption and booking-page wording in line with that, and suggest you check with your adviser for your own bills."
+    },
+    {
+      "q": "Can we call our food fresh, natural or home-made in ads?",
+      "a": "Be careful. FSSAI's Advertising and Claims Regulations allow words such as fresh and natural only under set conditions, and phrases like home-made or home cooked that could mislead are not allowed. We describe dishes by what is in them and how they are made, which is usually more appetising anyway."
+    },
+    {
+      "q": "Do food bloggers need to say they got a free meal?",
+      "a": "Yes. ASCI treats a free meal, a discount or payment as a material connection, so the post needs a clear upfront label such as Ad, Collaboration or Free gift. The restaurant shares responsibility for it. We brief creators before the visit and check their posts before we share them."
+    },
+    {
+      "q": "How do we get more Google reviews without breaking the rules?",
+      "a": "Ask every diner the same way, for example with a line on the bill or a message after a booking, and never offer a discount or freebie in return. Google bars rewarded and bought reviews, asking only happy diners and pressuring people to post while still at the table. Then reply to each review, good or bad, briefly and politely, which also shows future diners how you treat people."
+    },
+    {
+      "q": "Do you guarantee more covers or orders?",
+      "a": "No. Footfall depends on your food, prices, location and service, and an agency that promises a number of covers is guessing. We commit in writing to the work, show you bookings and orders by source every month and change the plan when something isn't working. See [how we price our work](/pricing.html)."
+    }
+  ],
+  "sibling_industries": [
+    "local-retail",
+    "d2c-brands",
+    "clinics"
+  ],
+  "related_posts": [
+    {
+      "url": "/blog/google-business-profile-guide-india.html",
+      "title": "Google Business Profile guide for India",
+      "summary": "Set up, verify and keep a map listing accurate, step by step."
+    },
+    {
+      "url": "/blog/reels-plan-local-business.html",
+      "title": "A Reels plan for a local business",
+      "summary": "What to film, how often to post and how to plan around festivals."
+    },
+    {
+      "url": "/blog/social-media-marketing-cost-india.html",
+      "title": "What does social media marketing cost in India?",
+      "summary": "What goes into a monthly quote, and why ad spend is separate."
+    }
+  ],
+  "related_links": [
+    {
+      "url": "/free-tools/whatsapp-link-generator.html",
+      "title": "WhatsApp link generator",
+      "summary": "Make a click-to-chat link with a pre-filled message, free.",
+      "kind": "Tool"
+    },
+    {
+      "url": "/free-tools/utm-builder.html",
+      "title": "UTM link builder",
+      "summary": "Tag each link so you can see which post or ad sent the enquiry.",
+      "kind": "Tool"
+    },
+    {
+      "url": "/pricing.html",
+      "title": "How Consumeit prices its work",
+      "summary": "Written quotes, what affects them and why ad spend is separate.",
+      "kind": "Page"
+    },
+    {
+      "url": "/how-we-work.html",
+      "title": "How we work",
+      "summary": "Our method, with a sample report, scope and content calendar.",
+      "kind": "Page"
+    }
+  ],
+  "compare": {
+    "rule_body": "FSSAI, CCPA",
+    "main_channel": "Google Maps and delivery apps",
+    "busy_season": "Festivals and wedding season"
+  },
+  "cta": {
+    "h2": "Make people hungry, *then easy to book.*",
+    "lede": "Tell us what you serve, where you are and how people order today. We'll suggest the first two or three fixes and send a written quote."
+  },
+  "primary_kw": "digital marketing for restaurants",
+  "secondary_kws": [
+    "restaurant marketing in India",
+    "Zomato listing optimisation",
+    "restaurant Google Business Profile",
+    "Instagram marketing for cafes",
+    "cloud kitchen marketing",
+    "restaurant marketing in Haryana"
+  ],
+  "search_keywords": [
+    "restaurant",
+    "cafe",
+    "food",
+    "cloud kitchen",
+    "dhaba",
+    "sweet shop",
+    "bakery",
+    "zomato",
+    "swiggy",
+    "fssai",
+    "menu"
+  ],
+  "search_title": "Restaurants and cafes",
+  "search_blurb": "Maps, Zomato and Swiggy listings and dish Reels, within FSSAI rules.",
+  "date_published": "2026-12-03",
+  "last_reviewed": "2026-12-03"
+}

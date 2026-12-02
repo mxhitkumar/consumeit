@@ -15,7 +15,7 @@
     <meta property="og:title" content="{{ title }}">
     <meta property="og:description" content="{{ meta_description }}">
     <meta property="og:url" content="{{ url }}">
-    <meta property="og:image" content="https://www.consumeit.in/assets/img/og-image.png">
+    <meta property="og:image" content="{{ og_image }}">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="{{ og_alt }}">
@@ -24,7 +24,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{{ title }}">
     <meta name="twitter:description" content="{{ meta_description }}">
-    <meta name="twitter:image" content="https://www.consumeit.in/assets/img/og-image.png">
+    <meta name="twitter:image" content="{{ og_image }}">
     <meta name="twitter:image:alt" content="{{ og_alt }}">
 
     <!-- @stamp head-common -->
@@ -32,8 +32,8 @@
     <!-- @stamp ld-org -->
     <!-- @/stamp ld-org -->
 
-    <link rel="stylesheet" href="/assets/css/services.css">
-    <link rel="stylesheet" href="/assets/css/industries.css">
+    <link rel="stylesheet" href="/assets/css/services.css?v=bdf58a3d">
+    <link rel="stylesheet" href="/assets/css/industries.css?v=6707335b">
 
     <script type="application/ld+json">{{{ jsonld }}}</script>
 </head>
@@ -100,6 +100,7 @@
         <div class="sv-rail__h" data-reveal><p class="eyebrow"><span class="eyebrow__n">03</span> What works here</p></div>
         <div class="sv-rail__m">
             <h2 id="ind-ch-h" data-reveal>{{ h2.channels | rich }}</h2>
+            <p class="lede ind-answer" data-reveal>{{ channels_answer | rich }}</p>
             <ol class="ind-rank">{% for c in channels %}
                 <li class="ind-rank__row" data-reveal><span class="sv-step__n" aria-hidden="true">{{ loop.n }}</span><div><h3>{{ c.channel }}</h3><p>{{ c.why | rich }}</p></div></li>{% endfor %}
             </ol>
@@ -117,6 +118,7 @@
         <div class="sv-rail__h" data-reveal><p class="eyebrow"><span class="eyebrow__n">04</span> Content formats</p></div>
         <div class="sv-rail__m">
             <h2 id="ind-fmt-h" data-reveal>{{ h2.formats | rich }}</h2>
+            <p class="lede ind-answer" data-reveal>{{ formats_answer | rich }}</p>
             <dl class="ind-formats">{% for f in formats %}
                 <div class="ind-formats__row" data-reveal><dt>{{ f.format }}</dt><dd><span class="ind-formats__k">Example topic</span> {{ f.example_topic | rich }}</dd></div>{% endfor %}
             </dl>
@@ -164,6 +166,7 @@
         <div class="sv-head" data-reveal>
             <p class="eyebrow"><span class="eyebrow__n">07</span> A typical starting plan, not a promise</p>
             <h2 id="ind-plan-h">{{ h2.plan | rich }}</h2>
+            <p class="lede ind-answer">{{ plan_answer | rich }}</p>
         </div>
         <ol class="ind-plan">{% for ph in plan_90 %}
             <li class="ind-plan__step" data-reveal data-delay="{{ loop.n }}"><span class="sv-step__n" aria-hidden="true">{{ loop.n }}</span><p class="ind-plan__weeks">{{ ph.weeks }}</p><h3>{{ ph.phase }}</h3><ul class="sv-list">{% for a in ph.actions %}<li>{{ a | rich }}</li>{% endfor %}</ul></li>{% endfor %}
@@ -224,7 +227,7 @@
         <div class="sv-rail__h" data-reveal><p class="eyebrow"><span class="eyebrow__n">11</span> Read next</p></div>
         <div class="sv-rail__m">
             <h2 id="ind-rel-h" class="sv-small" data-reveal>Related reading and industries</h2>
-            <ol class="ix">{% for r in related_posts %}<li class="ix__row" data-reveal><a class="ix__link" href="{{ r.url }}" data-track="related_click" data-track-label="post"><span class="ix__n">Guide</span><span class="ix__t">{{ r.title }}</span><span class="ix__d">{{ r.summary }}</span><span class="ix__go" aria-hidden="true">&rarr;</span></a></li>{% endfor %}{% for s in siblings %}<li class="ix__row" data-reveal><a class="ix__link" href="/industries/{{ s.slug }}.html" data-track="related_click" data-track-label="industry-{{ s.slug }}"><span class="ix__n">Industry</span><span class="ix__t">{{ s.name }}</span><span class="ix__d">{{ s.summary }}</span><span class="ix__go" aria-hidden="true">&rarr;</span></a></li>{% endfor %}</ol>
+            <ol class="ix">{% for r in related %}<li class="ix__row" data-reveal><a class="ix__link" href="{{ r.url }}" data-track="related_click" data-track-label="{{ r.kind }}"><span class="ix__n">{{ r.kind }}</span><span class="ix__t">{{ r.title }}</span><span class="ix__d">{{ r.summary }}</span><span class="ix__go" aria-hidden="true">&rarr;</span></a></li>{% endfor %}{% for s in siblings %}<li class="ix__row" data-reveal><a class="ix__link" href="/industries/{{ s.slug }}.html" data-track="related_click" data-track-label="industry-{{ s.slug }}"><span class="ix__n">Industry</span><span class="ix__t">{{ s.name }}</span><span class="ix__d">{{ s.summary }}</span><span class="ix__go" aria-hidden="true">&rarr;</span></a></li>{% endfor %}</ol>
         </div>
     </div>
 </section>
@@ -234,7 +237,7 @@
     <div class="wrap sv-rail">
         <div class="sv-rail__h"><p class="eyebrow"><span class="eyebrow__n">12</span> Work</p></div>
         <div class="sv-rail__m">
-            <h2 id="ind-proof-h" class="sv-small">Work for businesses like yours</h2>
+            <h2 id="ind-proof-h" class="sv-small">{{ h2.proof }}</h2>
             <article class="tr-case">
                 <p class="tr-case__tag">…industry · project type…</p>
                 <h3 class="tr-case__title">…</h3>
@@ -252,7 +255,8 @@
     <div class="wrap sv-rail">
         <div class="sv-rail__h" data-reveal><p class="eyebrow"><span class="eyebrow__n">12</span> Who wrote this</p></div>
         <div class="sv-rail__m">
-            <h2 id="ind-author-h" class="sv-small" data-reveal>Who is behind this page?</h2>
+            <h2 id="ind-author-h" class="sv-small" data-reveal>{{ h2.author | rich }}</h2>
+            <p class="lede ind-answer" data-reveal>{{ author_answer | rich }}</p>
             <!-- @stamp author-card -->
             <!-- @/stamp author-card -->
         </div>

@@ -103,8 +103,25 @@ services:
           upgrade-insecure-requests
 
       # ---- Caching --------------------------------------------------------
-      # Fingerprint these filenames (site.abc123.css) before lengthening this.
-      - path: /assets/*
+      # CSS and JS: every reference carries ?v=<hash of the file>
+      # (tools/version_assets.py; tools/build.py fails if one is stale), so a
+      # changed file gets a new URL and these can be cached for a year.
+      - path: /assets/css/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+
+      - path: /assets/js/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+
+      # Images and fonts are NOT versioned (CSS url() and og:image point at
+      # bare paths), so they keep a week. Rename a file if a change must reach
+      # everyone at once.
+      - path: /assets/img/*
+        name: Cache-Control
+        value: public, max-age=604800, stale-while-revalidate=86400
+
+      - path: /assets/fonts/*
         name: Cache-Control
         value: public, max-age=604800, stale-while-revalidate=86400
 
