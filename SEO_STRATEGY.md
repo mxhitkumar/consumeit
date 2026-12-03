@@ -1264,7 +1264,7 @@ The final run on 2026-12-02 gave: `validate_seo.py` 27 pages checked, 24 indexab
 
 ## 11. Wave 2 implementation log (2026-12-03)
 
-Wave 2 added 17 indexable pages (41 in total, up from 24), per-page Open Graph images, a raster logo, cache busting, and a cross-linking pass. It is on branch `rohit_branch` and not committed yet. The same rules apply as in Phase 2: every fact about Consumeit comes from the owner fact sheet. Market rules, prices and statistics appear only with an outbound source checked on 3 Dec 2026, and any example number is labelled as hypothetical or made up.
+Wave 2 added 17 indexable pages (41 in total, up from 24), per-page Open Graph images, a raster logo, cache busting, and a cross-linking pass. It was committed on branch `rohit_branch` as `6332547`, pushed, and is live (re-tested with `curl` on 2026-12-03; see section 12.1). The same rules apply as in Phase 2: every fact about Consumeit comes from the owner fact sheet. Market rules, prices and statistics appear only with an outbound source checked on 3 Dec 2026, and any example number is labelled as hypothetical or made up.
 
 ### 11.1 New pages
 
@@ -1355,10 +1355,10 @@ These scores are our own estimate. They cover on-page and technical factors only
 
 ### 11.6 Open items
 
-- **Meta learning phase:** confirm in a browser that Meta's "About the learning phase" page (facebook.com/business/help/112167992830700) still says an ad set leaves learning after about 50 optimisation events in the 7 days after its last significant edit. The page renders with JavaScript and could not be read by script. Third-party reports (2024–2025) say Meta has tested lower thresholds (about 10 or 25 events) for some objectives such as purchases and app installs. Until the owner checks, `blog/meta-ads-budget-india.html` hedges the figure ("Meta has long described…; Meta has tested lower thresholds…") in the takeaway, body and FAQ 1 and FAQ 3 (visible and JSON-LD), and presents "daily budget ≈ 7 × cost per result" as our own rule of thumb, not Meta guidance.
+- **Meta learning phase: resolved 2026-12-03 (wave 3).** Read in a browser: the page says ad sets usually exit learning after about 50 results in the week after the last significant edit, with a separate figure for Shops ads. `blog/meta-ads-budget-india.html` now states Meta's figure directly; the "tested lower thresholds" hedge is gone (section 12). Original note: confirm in a browser that Meta's "About the learning phase" page (facebook.com/business/help/112167992830700) still says an ad set leaves learning after about 50 optimisation events in the 7 days after its last significant edit. The page renders with JavaScript and could not be read by script. Third-party reports (2024–2025) say Meta has tested lower thresholds (about 10 or 25 events) for some objectives such as purchases and app installs. Until the owner checks, `blog/meta-ads-budget-india.html` hedges the figure ("Meta has long described…; Meta has tested lower thresholds…") in the takeaway, body and FAQ 1 and FAQ 3 (visible and JSON-LD), and presents "daily budget ≈ 7 × cost per result" as our own rule of thumb, not Meta guidance.
 - **Owner confirmations (before deploy).** Until each item is confirmed, the pages use the softened wording shown:
   - **Bylines and reviews.** Every editorial page says "Written by Rohit Mudgil, Founder & CEO", and the JSON-LD on many pages has `reviewedBy` the founder. These pages were drafted for Consumeit, not by the founder. He should read and approve each page before deploy. If he doesn't, change the byline to "Published by Consumeit" and remove `reviewedBy`. The industry pages no longer say he "checks the sources before each review date". They now say the guide is published by Consumeit, and that each rule links to its source with the date it was last checked. The industries hub no longer says he "wrote and reviews every industry page".
-  - **Clinics and doctors.** The NMC notice of 6 Oct 2026 (para 8.1(ii)) says a doctor shall not engage any third party for marketing medical services. The rules post, the clinics page and the industries hub FAQ (visible text and JSON-LD) now state this neutrally and first. They tell doctors to get written advice from a lawyer or their State Medical Council before hiring any agency. They also say Consumeit takes on clinic work only after that is confirmed. **The owner should decide whether to keep offering clinic marketing at all.** The owner should also check the NMC paragraph numbers against the scanned PDF. Only 8.1(ii) is still cited by number; the others now read "the notice".
+  - **Clinics and doctors.** The NMC notice of 6 Oct 2026 (para 8.1(ii)) says a doctor shall not engage any third party for marketing medical services. The rules post, the clinics page and the industries hub FAQ (visible text and JSON-LD) now state this neutrally and first. They tell doctors to get written advice from a lawyer or their State Medical Council before hiring any agency. They also say Consumeit takes on clinic work only after that is confirmed. **The owner should decide whether to keep offering clinic marketing at all.** The NMC paragraph numbers were checked against the scanned PDF on 2026-12-03 (wave 3): 8.1(ii) is correct, and the agency-payment rule is 8.1(viii), now cited by number in the rules post. 8.1(viii) says agency engagements must not tie payment to patient referrals, which suggests agencies are not banned outright, but it sits beside 8.1(ii)'s third-party bar. The site keeps the conservative wording (written advice first). The clinic-offer decision is still the owner's.
   - **Google Business Profile eligibility.** Google's guidelines allow a profile only for a business that customers visit or that travels to customers. An online-only agency may not qualify. The GBP guide no longer says "we follow this ourselves". The India page no longer cites Google's guidelines as the reason there is no address; it says Consumeit works online and has no public office. The owner should review whether the Consumeit listing fits Google's guidelines.
   - **Operational claims, softened until confirmed:**
     - Hindi as a meeting language: the table row and the Hinglish line are removed.
@@ -1372,7 +1372,7 @@ These scores are our own estimate. They cover on-page and technical factors only
   - **Privacy:** a named Grievance Officer (IT Rules 2011, rule 5(9)), the legal entity name, the governing law, and a domain email for the data contact are still missing.
   - **GST:** the calculator defaults to 18% and labels it as an assumption ("a rate commonly charged on these services; check your invoice"). No CBIC rate source is cited. (An earlier note here said the rate was left unstated. That was wrong.)
 - **WebApplication schema:** `free-tools.html` and the three `free-tools/*.html` pages carry WebApplication JSON-LD for entity clarity only. Google's Software App rich result needs `aggregateRating` or `review`. None exist, and the site will not invent them. So Search Console or the Rich Results Test may list these as invalid or ineligible Software App items. This is expected and is not counted in the scorecard. Add `aggregateRating` only if real user ratings are collected later.
-- **Deploy:** the section 10 Render, Cloudflare and Search Console tasks still apply. After deploy, submit the 41-URL sitemap and request indexing for the 17 new URLs.
+- **Deploy:** the section 10 Render, Cloudflare and Search Console tasks still apply. After deploy, submit the sitemap (44 URLs after wave 3) and request indexing for the 17 wave 2 URLs and the 3 wave 3 posts (section 12).
 - **Year-long cache:** the one-year rule applies only once Render serves the `render.yaml` headers (Blueprint or dashboard, section 10).
 
 ### 11.7 Scorecard after wave 2
@@ -1389,7 +1389,7 @@ Self-assessed with the section 2 rubric (title and description, one H1 and its o
 | `services/branding-design.html` | 8.2 | 9.3 | founder sign-off on byline; consented portfolio |
 | `services/ai-automation.html` | 8.2 | 9.25 | founder sign-off on byline; consented case studies |
 | `industries.html` | 7.6 | 9.75 | founder sign-off on byline; decide whether to keep offering clinic marketing (NMC 8.1(ii)) |
-| `industries/clinics.html` | 8.6 | 9.55 | founder sign-off on byline; decide whether to keep offering clinic marketing; check NMC para numbers |
+| `industries/clinics.html` | 8.6 | 9.55 | founder sign-off on byline; decide whether to keep offering clinic marketing |
 | `industries/coaching-institutes.html` | 8.5 | 9.5 | founder sign-off on byline; consented results posts |
 | `industries/schools.html` | 8.5 | 9.6 | founder sign-off on byline |
 | `industries/local-retail.html` | 8.5 | 9.6 | founder sign-off on byline |
@@ -1403,10 +1403,10 @@ Self-assessed with the section 2 rubric (title and description, one H1 and its o
 | `blog/agency-vs-freelancer-vs-in-house.html` | new | 9.6 | founder sign-off on byline |
 | `blog/google-business-profile-guide-india.html` | new | 9.4 | founder sign-off on byline; review Consumeit GBP eligibility (online-only) |
 | `blog/reels-plan-local-business.html` | new | 9.4 | founder sign-off on byline |
-| `blog/meta-ads-budget-india.html` | new | 9.35 | founder sign-off on byline; confirm Meta learning-phase figure in a browser |
+| `blog/meta-ads-budget-india.html` | new | 9.35 | founder sign-off on byline (Meta figure confirmed 2026-12-03) |
 | `blog/website-cost-india.html` | new | 9.35 | founder sign-off on byline |
 | `blog/social-media-marketing-cost-india.html` | new | 9.37 | founder sign-off on byline |
-| `blog/advertising-rules-coaching-clinics-india.html` | new | 9.2 | founder sign-off on byline; check NMC para 8.1(ii) against the scanned PDF; clinic-offer decision |
+| `blog/advertising-rules-coaching-clinics-india.html` | new | 9.2 | founder sign-off on byline; clinic-offer decision (NMC paras checked 2026-12-03) |
 | `free-tools.html` | new | 9.07 | none (WebApplication is not eligible for rich results without real ratings) |
 | `free-tools/whatsapp-link-generator.html` | new | 9.15 | founder sign-off on byline |
 | `free-tools/ad-budget-gst-calculator.html` | new | 9.15 | founder sign-off on byline; optional CBIC source for the GST rate |
@@ -1424,3 +1424,100 @@ Self-assessed with the section 2 rubric (title and description, one H1 and its o
 | `terms.html` | 6.4 | 8.8 | legal entity name, governing law |
 
 All 41 indexable pages now score 8.8 or higher (lowest: `terms.html`, 8.8). The ceiling is set by the owner-blocked items above, mainly the section 6 Experience and Authoritativeness signals, not by code.
+
+---
+
+## 12. Wave 3 implementation log (2026-12-03)
+
+Wave 3 publishes the three posts the blog hub listed under "Coming next", settles two open items from 11.6 by reading the sources, and re-tests production. Nothing is committed yet. The rules are the same as in waves 1 and 2: facts about Consumeit come only from pages already on the site, and every market rule or platform claim links to a source opened on 3 Dec 2026.
+
+### 12.1 Production re-test (`curl`, 2026-12-03)
+
+- **Wave 2 is live.** Commit `6332547` is pushed, and the new pages (for example `/free-tools.html`, `/glossary.html`, `/industries/restaurants.html`) return 200.
+- **The Critical and High hosting issues are still open.** Production still publishes the repo root:
+  - `/xxxxxxx/`, `/removedthings.html`, `/_partials/header.html`, `/README.md`, `/render.yaml` and `/tools/stamp.py` all return 200.
+  - There is no HSTS, CSP or X-Frame-Options header.
+  - `/` and `/assets/css/site.css` are served with `cache-control: public, max-age=0, s-maxage=300`.
+  - `http://consumeit.in/` still redirects to `https://consumeit.in/` first, so reaching www takes two hops (M2).
+- **Render settings are the top task.** The section 10 switch (Build Command `python3 tools/build.py`, Publish Directory `./dist`, or a Blueprint connection) is still the most important task on the whole list. Until it is done, the `render.yaml` headers, redirects and one-year asset cache do nothing.
+- **Section URLs.** `/blog/` and `/industries` return the hub page with 200 rather than a 301. The canonical tag points to the `.html` URL, so this is harmless; the `render.yaml` routes will turn them into 301s once applied. `/services/` serves the 404 page.
+
+### 12.2 New pages
+
+| Page | Target terms (section 3) | Notes |
+|---|---|---|
+| `blog/seo-cost-india.html` | SEO cost in India, SEO packages price, monthly SEO cost | No price range: the only survey found (Ahrefs, global, small India sample) is cited to explain why. The hours split is labelled hypothetical, with ₹X as a placeholder. Red flags cite Google's "Do you need an SEO?" and spam policies. 7 sources. |
+| `blog/do-you-need-a-website-instagram.html` | do I need a website if I have Instagram, website vs Instagram | Instagram help pages on disabled and hacked accounts (read in a browser), the Terms of Use, Google Business Profile eligibility and links rules, and ICANN on registrants. Says plainly when a profile is enough for now. Makes no claim that Consumeit has a GBP listing. 10 sources. |
+| `blog/ai-marketing-without-sounding-generic.html` | AI tools for small business marketing, is AI content bad for SEO | Google's AI-content guidance and scaled-content policy, Meta's AI labelling (Transparency Center page updated 2 Dec 2026), ASCI's synthetic-content labelling guidelines (17 Sep 2026), NMC para 7.2, and the PIB summary of the DPDP Rules. Marked "Not legal advice". 8 sources. |
+
+Each page has BlogPosting, BreadcrumbList and FAQPage markup (the JSON-LD text matches the visible FAQ), a byline, Sources with a last-checked date, Related guides, the author card and its own OG image.
+
+### 12.3 Changed files
+
+| File(s) | Change |
+|---|---|
+| `blog.html` | Three cards: SEO cost under "Ads and budgets" (heading now "what should ads, SEO and a website cost you?"), and website-or-Instagram and AI under "Social and content". `Blog.blogPost` and the ItemList now list 12 posts. "Coming next" now lists only the school admission-season calendar. |
+| Inbound body links | SEO cost ← `services/seo.html`, `pricing.html` (prose and the SEO row), `blog/how-long-does-seo-take.html`. Website or Instagram ← `services/web-development.html`, `blog/website-cost-india.html#essentials`, `blog/google-business-profile-guide-india.html`. AI ← `services/ai-automation.html`, `blog/reels-plan-local-business.html`, `glossary.html#eeat`. |
+| `blog/meta-ads-budget-india.html` | The learning-phase figure now comes from Meta's page (12.4), in the takeaway, the body and FAQ 1 and FAQ 3 (visible text and JSON-LD). The third-party "tested lower thresholds" hedge is removed. The 7 × cost-per-result rule is still labelled as our rule of thumb. |
+| `blog/advertising-rules-coaching-clinics-india.html` | The agency-payment rule is now cited as para 8.1(viii). |
+| `blog/website-cost-india.html` | Stray `</script></script>` after the FAQPage JSON-LD removed. |
+| `assets/js/search.js` | 3 rows appended (POP indexes unchanged). |
+| `llms.txt` | 3 blog lines. |
+| `sitemap.xml` | Regenerated: 44 URLs. |
+| `assets/img/og/` | 3 new PNGs and manifest entries. |
+| Every page | `?v=` hash for `search.js` refreshed by `version_assets.py`. |
+
+### 12.4 Sources checked by hand
+
+- **Meta, "About the learning phase"** (read in a browser): ad sets usually exit learning after about 50 results in the week after the last significant edit. Shops ads have their own minimum: 17 website purchases and 5 through Meta.
+- **NMC public notice R-13014/01/2024-Ethics, 6 Oct 2026** (scanned PDF, rendered locally):
+  - 8.1(ii) bars engaging any third party for marketing medical services.
+  - 8.1(viii) says agency, influencer or platform engagements must not tie payment to procuring or referring individual patients.
+  - 8.1(ix) bars unverifiable "best" or "No.1" claims.
+  - 8.1(xii) bars fake followers, reviews and manipulated rankings.
+  - 7.2 bans AI-generated promotional campaigns for commercial gain and requires an AI source mark on any AI promotional content.
+  - Read together, 8.1(ii) and 8.1(viii) are not clear on whether a doctor may hire an agency at all. The site keeps the conservative wording ("get written advice first").
+- **Meta Transparency Center, "Transparency for AI-generated media"** (updated 2 Dec 2026) and Meta's newsroom post on AI labels: every claim in the AI post matched, including the "AI content" label, the disclosure rules for photorealistic content, loss of recommendations (account-wide for repeated misses), and the 2 Dec 2026 update.
+
+### 12.5 Checks run on 2026-12-03
+
+- **Validator:** `validate_seo.py` checked 47 pages, 44 of them indexable: **0 errors** and the 2 known 404 warnings.
+- **Build and asset checks:**
+  - `stamp.py --check`: 0 pages out of date.
+  - `build_industries.py --check`: 0 out of date; the worst 5-gram Jaccard is 0.0565.
+  - `version_assets.py --check`: 0 stale references.
+  - `make_og.py --check`: 44 pages checked, 0 problems.
+  - `build.py`: 120 files in `dist/`.
+- **Browser** (local `preview.py`, 390px viewport), on the three new posts and `blog.html`:
+  - Each page has one H1, and every JSON-LD block parses.
+  - The FAQ opens, nothing scrolls sideways, and the console shows 0 errors.
+  - Tables scroll inside their wrapper.
+  - The only image that doesn't load is the lazy logo in the closed menu drawer. Every page has it, and it loads when the drawer opens.
+
+The three new posts are not in the 11.7 scorecard. They have not been re-scored against the section 2 rubric.
+
+### 12.6 What is left
+
+**Owner and ops (code cannot do these):**
+
+1. The Render settings switch, Cloudflare purge and redirects, and headers (section 10; still Critical after the 12.1 re-test).
+2. After deploy:
+   - Submit the 44-URL sitemap in GSC and Bing.
+   - Request indexing for the 17 wave 2 URLs and the 3 new posts.
+3. Founder sign-off on bylines, now on 3 more posts. Otherwise use "Published by Consumeit" and remove `reviewedBy`.
+4. The clinic-offer decision. 12.4 gives the owner both NMC paragraphs.
+5. The owner data in 9.4 and section 10:
+   - founder photo
+   - domain email
+   - legal entity name and governing law
+   - Grievance Officer
+   - canonical GBP and Justdial URLs
+   - company LinkedIn page
+   - consented case studies and genuine reviews
+6. Section 8 outreach and listings.
+
+**Code backlog still unbuilt:**
+
+- the school admission-season calendar post, already announced on the hub
+- `industries/trading-finance.html` (7.5 wave 2). It needs the owner to confirm the studio takes this work, plus a SEBI finfluencer-rules check.
+- the 7.6 platform checklists, a WhatsApp QR code generator and industry content calendars

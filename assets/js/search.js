@@ -71,7 +71,10 @@ const DATA = [
 'service#compare|How our services compare|What you get from each service and the first deliverable.|S|compare services,which service,first deliverable',
 '#which-service|Which service fits which goal?|Match your goal to a service in one table.|S|goal,which service,what do i need',
 'about#editorial-policy|How we handle facts|Our editorial policy: sources, examples and no invented numbers.|C|editorial policy,fact check,sources,accuracy',
-'l/india#hinglish|Hinglish FAQ|Common questions answered in Hinglish.|C|hinglish,hindi,sawal,jawab'
+'l/india#hinglish|Hinglish FAQ|Common questions answered in Hinglish.|C|hinglish,hindi,sawal,jawab',
+'blog/seo-cost-india|SEO cost in India|What a monthly SEO fee pays for, how to read an SEO quote and red flags.|L|seo cost,seo price,seo packages,monthly seo,seo charges,seo quote,local seo cost,seo retainer',
+'blog/do-you-need-a-website-instagram|Do you need a website if you are on Instagram?|What a site does that a profile cannot, and when a profile is enough for now.|L|website or instagram,instagram enough,need a website,instagram only business,website vs instagram,link in bio,one page website',
+'blog/ai-marketing-without-sounding-generic|Using AI for marketing without sounding generic|What Google says about AI content, what to check, what to keep private and AI labels.|L|ai content,ai marketing,chatgpt captions,ai seo,is ai content bad for seo,ai tools small business,ai label,made with ai,ai info'
 ];
 const STOP = new Set('a an the and or but if so to of in on at by for with from as is are was were be do does can could would should will have i me my we us our you your it this that what which who when where why how about some any someone want wants need needs like looking help get make please just much tell show give find know'.split(' '));
 /* synonym groups; "tag:" also sets the intent */

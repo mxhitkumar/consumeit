@@ -31,7 +31,7 @@ because every page uses root-relative paths such as `/assets/css/site.css`.
 ├── service.html               Services overview
 ├── services/*.html            One page per service
 ├── industries.html            Industries hub; industries/*.html one page per industry
-├── blog.html                  Blog hub (9 posts grouped by topic); blog/*.html posts
+├── blog.html                  Blog hub (12 posts grouped by topic); blog/*.html posts
 ├── free-tools.html            Free tools hub; free-tools/*.html one page per tool
 ├── glossary.html              Digital marketing glossary (DefinedTermSet, one #anchor per term)
 ├── how-we-work.html           Method, ownership and a labelled SAMPLE scope, calendar and report
