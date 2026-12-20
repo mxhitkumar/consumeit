@@ -117,38 +117,6 @@
   });
 
   /* -------------------------------------------------------------------------
-     Contact channels — inject configured links, hide unconfigured ones
-     ------------------------------------------------------------------------- */
-  (function channels() {
-    var links = C.links || {};
-
-    $$('[data-link]').forEach(function (el) {
-      var href = links[el.dataset.link];
-      if (href) {
-        el.setAttribute('href', href);
-        if (/^https?:/.test(href)) { el.target = '_blank'; el.rel = 'noopener'; }
-      } else if (el.dataset.linkOptional !== undefined) {
-        el.remove();
-      } else {
-        el.setAttribute('href', '/contact.html');
-      }
-    });
-
-    $$('[data-text]').forEach(function (el) {
-      var path = el.dataset.text.split('.');
-      var val = path.reduce(function (acc, k) { return acc && acc[k]; }, C);
-      if (val) el.textContent = val;
-    });
-
-    /* Social links: drop any anchor whose profile isn't configured. */
-    $$('[data-social]').forEach(function (el) {
-      var url = (C.social || {})[el.dataset.social];
-      if (url) el.setAttribute('href', url);
-      else el.remove();
-    });
-  })();
-
-  /* -------------------------------------------------------------------------
      Floating "Let's Talk" dock — a plain link to /contact.html, shown once the
      page has scrolled 400px. Not shown on the contact page itself.
      ------------------------------------------------------------------------- */
@@ -242,10 +210,11 @@
       var INDUSTRIES = {
         'coaching-institutes': 'Coaching institute', 'schools': 'School',
         'clinics': 'Clinic or doctor', 'local-retail': 'Local shop or retail',
-        'real-estate': 'Real estate'
+        'real-estate': 'Real estate', 'restaurants': 'Restaurant or cafe',
+        'd2c-brands': 'D2C brand', 'ca-firms': 'CA firm'
       };
       var field = form.querySelector('[name="industry"]');
-      var m = /[?&]industry=([a-z-]+)(?:&|$)/.exec(w.location.search);
+      var m = /[?&]industry=([a-z0-9-]+)(?:&|$)/.exec(w.location.search);
       if (field && m && Object.prototype.hasOwnProperty.call(INDUSTRIES, m[1])) field.value = INDUSTRIES[m[1]];
     })();
 

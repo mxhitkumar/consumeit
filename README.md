@@ -235,13 +235,14 @@ Most settings that change between environments or over time live in
 
 | Key | What it does |
 |---|---|
-| `contact.email` | Address used by the contact-form fallback and `mailto:` links built in JS |
-| `contact.whatsapp` | E.164 number without `+`. Setting it turns on the WhatsApp dock and "Chat on WhatsApp" actions. If empty, those actions link to the contact page. |
-| `contact.phone`, `contact.booking` | Optional call and booking links |
-| `social.*` | Public profile URLs (Instagram is set) |
+| `contact.email` | Address the contact form's email fallback writes to |
 | `formEndpoint` | URL of a form relay (Formspree, Web3Forms and so on). If empty, the contact form opens a pre-filled email instead. |
 | `analytics.ga4` / `gtm` / `metaPixel` / `clarity` | Vendor IDs. Only GA4 is set right now. |
 | `analytics.debug` | `true` logs every tracked event to the console |
+
+Phone, WhatsApp and social links are plain links in the partials, not settings
+here: add a WhatsApp number as an `https://wa.me/<number>` link in
+`_partials/footer.html` and `_partials/nap.html`, then re-stamp.
 
 The email address and Instagram link are also written directly into
 `_partials/header.html`, `_partials/footer.html`, `_partials/nap.html`,

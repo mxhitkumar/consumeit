@@ -473,6 +473,13 @@ def check_site(site: Site, indexable: dict[str, Path], errors: list, warns: list
                 if i >= len(rows):
                     errors.append(f"assets/js/search.js: POP index {i} is past the end of DATA")
 
+    # contact.html?industry=<slug> is only filled in for slugs site.js knows
+    js = (ROOT / "assets/js/site.js").read_text(encoding="utf-8")
+    known = set(re.findall(r"'([a-z0-9-]+)': '", js.split("var INDUSTRIES = {", 1)[-1].split("};", 1)[0]))
+    for f in sorted((ROOT / "_data/industries").glob("*.json")):
+        if f.stem not in known:
+            errors.append(f"assets/js/site.js: INDUSTRIES has no label for {f.stem!r}")
+
 
 def main(argv: list[str]) -> int:
     quiet = "-q" in argv
