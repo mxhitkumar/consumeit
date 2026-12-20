@@ -237,7 +237,7 @@ Most settings that change between environments or over time live in
 |---|---|
 | `contact.email` | Address the contact form's email fallback writes to |
 | `formEndpoint` | URL of a form relay (Formspree, Web3Forms and so on). If empty, the contact form opens a pre-filled email instead. |
-| `analytics.ga4` / `gtm` / `metaPixel` / `clarity` | Vendor IDs. Only GA4 is set right now. |
+| `analytics.ga4` | GA4 measurement ID. Loaded only after the visitor accepts cookies. |
 | `analytics.debug` | `true` logs every tracked event to the console |
 
 Phone, WhatsApp and social links are plain links in the partials, not settings

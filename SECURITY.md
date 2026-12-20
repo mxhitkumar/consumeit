@@ -71,15 +71,11 @@ The one that does the heavy lifting. See `render.yaml` for the full value.
    (e.g. `style="--w:92%"` on the hero meters). `script-src` does **not** need
    it — there are no inline `<script>` blocks — so scripts stay strictly
    allow-listed.
-2. The Google / Meta / Clarity origins are pre-authorised because
-   `assets/js/config.js` can enable those vendors. **Delete the ones you will
-   never use.** If you set `formEndpoint` in `config.js`, add that origin to
-   `connect-src` or submissions will be silently blocked.
-
-**Google Tag Manager caveat:** if you set a `gtm` ID in `config.js`, GTM
-normally requires `'unsafe-inline'` in `script-src`, which materially weakens
-the policy. Prefer using GA4 directly (already configured), or set up a GTM
-nonce/hash if you must.
+2. Only the Google origins GA4 needs are allowed. Adding another tracker
+   (Meta Pixel, Clarity, Tag Manager) means adding its loader to
+   `assets/js/analytics.js` and its origins here. If you set `formEndpoint` in
+   `config.js`, add that origin to `connect-src` or submissions will be
+   silently blocked.
 
 ---
 

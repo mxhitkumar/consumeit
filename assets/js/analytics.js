@@ -1,23 +1,22 @@
 /* =============================================================================
    Consumeit — Analytics (consent first)
-   Loads whichever vendors are configured in config.js, but ONLY after the
-   visitor has said yes on the cookie notice. Until then (or if they say no)
-   no third-party analytics script is requested and no cookie is set.
+   Loads GA4 (analytics.ga4 in config.js), but ONLY after the visitor has
+   said yes on the cookie notice. Until then (or if they say no) no
+   third-party analytics script is requested and no cookie is set.
 
    Public API:  ConsumeITAnalytics.track('contact_click', {...})
    (track() is a silent no-op while analytics is off.)
 
    The choice is remembered in localStorage under "consumeit_consent".
-   The notice is only built when at least one analytics ID is configured.
+   The notice is only built when a GA4 ID is set.
    ============================================================================= */
 (function (w, d) {
   'use strict';
 
   var cfg = (w.CONSUMEIT && w.CONSUMEIT.analytics) || {};
   var KEY = 'consumeit_consent';
-  var loaded = { ga4: false, gtm: false, meta: false, clarity: false };
   var enabled = false;
-  var hasVendor = !!(cfg.ga4 || cfg.gtm || cfg.metaPixel || cfg.clarity);
+  var hasVendor = !!cfg.ga4;
 
   function read() { try { return w.localStorage.getItem(KEY); } catch (e) { return null; } }
   function write(v) { try { w.localStorage.setItem(KEY, v); } catch (e) { /* storage blocked: choice lasts this page only */ } }
@@ -29,56 +28,23 @@
     d.head.appendChild(s);
   }
 
-  /* --- vendors (called once, after consent) ------------------------------- */
+  /* --- GA4 (called once, after consent) ---------------------------------- */
   function enable() {
     if (enabled) return;
     enabled = true;
-
-    if (cfg.ga4) {
-      w['ga-disable-' + cfg.ga4] = false;
-      w.dataLayer = w.dataLayer || [];
-      w.gtag = w.gtag || function () { w.dataLayer.push(arguments); };
-      if (!d.querySelector('script[src*="googletagmanager.com/gtag/js"]')) {
-        inject('https://www.googletagmanager.com/gtag/js?id=' + cfg.ga4);
-      }
-      w.gtag('js', new Date());
-      w.gtag('config', cfg.ga4, { allow_google_signals: false, allow_ad_personalization_signals: false });
-      loaded.ga4 = true;
+    w['ga-disable-' + cfg.ga4] = false;
+    w.dataLayer = w.dataLayer || [];
+    w.gtag = w.gtag || function () { w.dataLayer.push(arguments); };
+    if (!d.querySelector('script[src*="googletagmanager.com/gtag/js"]')) {
+      inject('https://www.googletagmanager.com/gtag/js?id=' + cfg.ga4);
     }
-    if (cfg.gtm) {
-      w.dataLayer = w.dataLayer || [];
-      w.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
-      inject('https://www.googletagmanager.com/gtm.js?id=' + cfg.gtm);
-      loaded.gtm = true;
-    }
-    if (cfg.metaPixel) {
-      /* eslint-disable */
-      !function (f, b, e, v, n, t, s) {
-        if (f.fbq) return; n = f.fbq = function () {
-          n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
-        };
-        if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = [];
-        t = b.createElement(e); t.async = !0; t.src = v;
-        s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
-      }(w, d, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
-      /* eslint-enable */
-      w.fbq('init', cfg.metaPixel);
-      w.fbq('track', 'PageView');
-      loaded.meta = true;
-    }
-    if (cfg.clarity) {
-      (function (c, l, a, r, i) {
-        c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
-        var t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
-        var y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
-      })(w, d, 'clarity', 'script', cfg.clarity);
-      loaded.clarity = true;
-    }
+    w.gtag('js', new Date());
+    w.gtag('config', cfg.ga4, { allow_google_signals: false, allow_ad_personalization_signals: false });
   }
 
   function disable() {
     enabled = false;
-    if (cfg.ga4) w['ga-disable-' + cfg.ga4] = true; /* stops GA4 sending for the rest of this page */
+    w['ga-disable-' + cfg.ga4] = true; /* stops GA4 sending for the rest of this page */
   }
 
   /* --- the notice ---------------------------------------------------------- */
@@ -156,10 +122,7 @@
       var p = params || {};
       if (cfg.debug) console.info('[analytics]', name, p, enabled ? '' : '(off: no consent)');
       if (!enabled) return;
-      if (loaded.ga4 && w.gtag) w.gtag('event', name, p);
-      if (loaded.gtm && w.dataLayer) w.dataLayer.push(Object.assign({ event: name }, p));
-      if (loaded.meta && w.fbq) w.fbq('trackCustom', name, p);
-      if (loaded.clarity && w.clarity) w.clarity('event', name);
+      if (w.gtag) w.gtag('event', name, p);
     },
     formStart: function (formId) { this.track('form_start', { form_id: formId }); },
     formSubmit: function (formId, extra) {

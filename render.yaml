@@ -78,8 +78,7 @@ services:
       # style attributes (e.g. progress-bar widths). No inline <script> exists,
       # so script-src stays strict.
       #
-      # Google/Meta/Clarity origins are listed because assets/js/config.js can
-      # switch those vendors on. Remove any you will never use. If you set
+      # The Google origins are for GA4 (config.js analytics.ga4). If you set
       # `formEndpoint` in config.js, add that origin to connect-src.
       - path: /*
         name: Content-Security-Policy
@@ -90,16 +89,14 @@ services:
           frame-ancestors 'none';
           form-action 'self';
           script-src 'self' https://www.googletagmanager.com
-            https://www.google-analytics.com https://connect.facebook.net
-            https://www.clarity.ms https://*.clarity.ms;
+            https://www.google-analytics.com;
           style-src 'self' 'unsafe-inline';
           font-src 'self';
           img-src 'self' data: https://www.google-analytics.com
-            https://www.googletagmanager.com https://www.facebook.com
-            https://*.clarity.ms;
+            https://www.googletagmanager.com;
           connect-src 'self' https://www.google-analytics.com
             https://*.google-analytics.com https://*.analytics.google.com
-            https://www.googletagmanager.com https://*.clarity.ms;
+            https://www.googletagmanager.com;
           upgrade-insecure-requests
 
       # ---- Caching --------------------------------------------------------

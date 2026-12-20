@@ -16,9 +16,6 @@ window.CONSUMEIT = {
 
   analytics: {
     ga4: 'G-V0TV22JN33',   // live property
-    gtm: '',               // e.g. 'GTM-XXXXXXX'
-    metaPixel: '',         // e.g. '1234567890'
-    clarity: '',           // e.g. 'abcdefghij'
     debug: false           // true => log every event to the console
   }
 };
