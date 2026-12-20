@@ -7,11 +7,11 @@
     python3.13 tools/version_assets.py --list     print each asset and its hash
     python3.13 tools/version_assets.py --root DIR run on another copy of the site
 
-Render serves /assets/* with a week-long Cache-Control, so a returning visitor
-can keep an old site.css after a deploy. Every href="/assets/css/NAME.css" and
-src="/assets/js/PATH.js" therefore gets ?v=<first 8 hex of the MD5 of that
-file's content>. Change the file and the URL changes; leave it alone and the
-URL stays the same.
+render.yaml caches /assets/css/* and /assets/js/* for a year (immutable), so a
+returning visitor would keep an old site.css after a deploy. Every
+href="/assets/css/NAME.css" and src="/assets/js/PATH.js" therefore gets
+?v=<first 8 hex of the MD5 of that file's content>. Change the file and the
+URL changes; leave it alone and the URL stays the same.
 
 Files rewritten, in this order:
   1. _partials/*.html  (so a later `tools/stamp.py` copies the versioned URLs)
