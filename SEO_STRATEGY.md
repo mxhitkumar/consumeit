@@ -859,7 +859,7 @@ Each post needs:
 1. The city is only in `config.js:22`, which nothing renders. Fix with H4.
 2. **Founder hidden.** `search.js:32` indexes `founder,rohit`, but `about.html` names nobody.
 3. **Gmail address.** `consumeit.services@gmail.com` appears in the footer, the drawer (`_partials/header.html:38`), `contact.html:220`, `privacy.html:134`, `config.js:11` and all 15 org blocks. Switch to `hello@consumeit.in`.
-4. **No phone or WhatsApp.** GBP, Justdial and IndiaMART all need a phone number. The contact form only opens mailto.
+4. **No phone or WhatsApp.** GBP, Justdial and IndiaMART all need a phone number. The contact form only opens mailto. *Fixed 2026-12-20: see section 14.*
 5. **Social config mismatch.** `config.js` has an empty `social.instagram`, while the footer hard-codes Instagram. There is no LinkedIn, although the starter plan sells LinkedIn setup (`business-owner-starter-plan.html:329`).
 6. **Legal pages lack a legal identity.** No grievance or contact person (IT Rules 2011 r.5(9); DPDP Act 2023/Rules 2025, owner to confirm dates). No governing law (`terms.html:241`).
 7. **No-guarantee claims are uncited.** Cite Google's "Do you need an SEO?" on `seo.html:272`. Cite NMC/ASCI for healthcare, SEBI/ASCI for finance and CCPA 2024 for coaching.
@@ -1083,7 +1083,7 @@ Regards,
 [phone] | consumeit.in
 ```
 
-The [X], [N] and [Y] values in template A must come from the real study, never from estimates. Add the phone line only once `config.js` `phone` is set.
+The [X], [N] and [Y] values in template A must come from the real study, never from estimates. The [phone] line is +91 90175 53287 (section 14).
 
 ---
 
@@ -1204,7 +1204,7 @@ The final run on 2026-12-02 gave: `validate_seo.py` 27 pages checked, 24 indexab
 - [x] **PNG logo:** `/assets/img/logo/logo-512.png` (square, 512×512). Then point `"logo"` in `ld-org.html` at it (M15). Done in wave 2 (section 11).
 - [x] **Per-page OG images** (1200×630) for the services, industries, blog post and location pages. Done in wave 2 with `tools/make_og.py` (section 11).
 - [ ] **Content Creation Program length:** once the owner confirms it, add it to the visible page and restore `hasCourseInstance` with `courseWorkload` or `courseSchedule`.
-- [ ] Phone and WhatsApp (optional): `config.js` `phone` and `whatsapp`, and `telephone` in schema, only if the owner wants them public.
+- [x] Phone and WhatsApp: done 2026-12-20 (section 14). They are plain links in `_partials/footer.html` and `_partials/nap.html`, plus `telephone` in `_partials/ld-org.html`; `config.js` no longer has `phone` or `whatsapp` keys.
 
 ---
 
@@ -1233,7 +1233,7 @@ The final run on 2026-12-02 gave: `validate_seo.py` 27 pages checked, 24 indexab
 
 **Local and entity**
 
-- [ ] **GBP and Justdial consistency:** the name ("Consumeit"), the location ("Rohtak, Haryana"), the service-area setting (no street address), the email, the website URL and the categories must match `_partials/nap.html` exactly. Then send the canonical GBP and Justdial listing URLs so they can go into schema `sameAs` (see 9.4).
+- [ ] **GBP and Justdial consistency:** the name ("Consumeit"), the location ("Rohtak, Haryana"), the service-area setting (no street address), the phone (+91 90175 53287), the email, the website URL and the categories must match `_partials/nap.html` exactly. Then send the canonical GBP and Justdial listing URLs so they can go into schema `sameAs` (see 9.4).
 - [ ] **Google Business Profile:** create or claim it as a service-area business in Rohtak (hide the address if home-based). Use the categories in §8 #1, the NAP **exactly** as on the site, and add the GBP URL to schema `sameAs` and `hasMap`.
 - [ ] **Bing Places** (import from GBP) and **Apple Business Connect**.
 - [ ] **Directories:** Justdial, Sulekha, IndiaMART, TradeIndia, Clutch, GoodFirms, DesignRush, Sortlist. Keep a citation sheet.
@@ -1243,7 +1243,7 @@ The final run on 2026-12-02 gave: `validate_seo.py` 27 pages checked, 24 indexab
 **Owner decisions and data (they block parts of Phase 2)**
 
 - [ ] Confirm that "Rohtak, Haryana" can be public, and choose service-area wording or a street address and PIN.
-- [ ] Business phone and WhatsApp number → `config.js` `phone` and `whatsapp`.
+- [x] Business phone and WhatsApp number: +91 90175 53287, live 2026-12-20 (section 14).
 - [ ] Domain email (`hello@consumeit.in`) via Cloudflare Email Routing, Zoho or Google Workspace. Set up SPF, DKIM and DMARC.
 - [ ] Legal entity name, GSTIN/Udyam (if any), and a grievance or contact person for privacy. Default governing law for terms.
 - [ ] Founder name, photo, bio and founding year. Free certificates (Google Skillshop Ads and GA4, Meta, HubSpot).
@@ -1545,3 +1545,35 @@ The three new posts are not in the 11.7 scorecard. They have not been re-scored 
 1. Google Business Profile: hide the street address (service-area business) and set service areas to Delhi, Gurugram, Noida, Faridabad, Ghaziabad and the rest of NCR. The profile still shows Rohtak until this is done.
 2. Justdial, IndiaMART and any other listing: same change, so the name and area match the site.
 3. Ask happy clients in NCR for Google reviews, and get listed in NCR directories and chambers (TiE Delhi-NCR, PHDCCI).
+
+## 14. Phone and WhatsApp (2026-12-20)
+
+**Number:** +91 90175 53287, for calls and WhatsApp. This closes gap 6.2 #4 and the phone part of P1 #7: Google, Justdial and IndiaMART all expect a phone number, and it should match the site exactly.
+
+**How it is written:**
+
+| Where | Form |
+|---|---|
+| Visible text | `+91 90175 53287` |
+| Call link | `tel:+919017553287` |
+| WhatsApp link | `https://wa.me/919017553287`, with the pre-filled message "Hi Consumeit, I'd like to discuss a project." |
+| Organization JSON-LD | `"telephone": "+91-90175-53287"`, on the organisation and its `contactPoint` |
+
+**Where it shows (commits `b4d166f` phone, `f5ea1ae` WhatsApp):**
+
+- Footer on every page: "+91 90175 53287 · WhatsApp".
+- The `nap` contact block on contact, about and `locations/india.html`: a "Phone and WhatsApp" row.
+- Contact FAQ, visible and in FAQPage schema: "Do you have a phone number or WhatsApp?" now answers yes.
+- `llms.txt`: summary and Contact line. It no longer says there is no phone number.
+- Privacy policy (last updated 20 Dec 2026): calls and WhatsApp messages listed as data people send us, and WhatsApp (Meta) added to "Which other companies are involved?".
+
+**Tracking:** taps send GA4 events `phone_click` and `whatsapp_click`, with `location` = `footer`, `nap` or `faq`. They fire only for visitors who accept analytics cookies.
+
+**Not added:** WhatsApp in schema (schema.org has no WhatsApp property, and `telephone` already carries the number); a floating WhatsApp button.
+
+**Owner actions:**
+
+1. Use the same number, written `+91 90175 53287`, as the primary phone on the Google Business Profile, Justdial, IndiaMART and the Instagram contact button.
+2. In GA4 → Admin → Events, mark `phone_click` and `whatsapp_click` as key events, so calls and chats count as leads next to the contact form.
+3. Use WhatsApp Business on this number, with the business name "Consumeit", the website link and an away message.
+4. Tap the WhatsApp link once on a phone to confirm it opens a chat with the right account.
