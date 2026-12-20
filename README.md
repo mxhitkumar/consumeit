@@ -174,7 +174,7 @@ or `<h3>` above them.
 |---|---|---|
 | `author-card` → `.tr-person` | Founder card: "RM" initials avatar (photo `<img>` commented out until a photo exists), name, role, "5+ years in content creation and content strategy", two-sentence bio, LinkedIn, link to `/about.html#founder` | about (inside the element with `id="founder"`), compact on services, industries and blog posts |
 | `trust-strip` → `.tr-trust`, `.tr-metrics` | Four tiles: 25+ clients, founded 2025, 5+ years founder experience, Delhi NCR with India and abroad; source line "Consumeit client records, Dec 2026"; "We don't publish client names without consent." | home, about, industries hub |
-| `nap` → `.tr-nap` | Name, Delhi NCR (service-area business; meetings online), email, phone (+91 90175 53287), founded 2025, Find us on Google / Justdial / Instagram | contact, about, locations/india. The footer has its own compact copy (`.tr-nap--compact`). |
+| `nap` → `.tr-nap` | Name, Delhi NCR (service-area business; meetings online), email, phone and WhatsApp (+91 90175 53287), founded 2025, Find us on Google / Justdial / Instagram | contact, about, locations/india. The footer has its own compact copy (`.tr-nap--compact`). |
 | `.tr-pagemeta` (no partial) | Byline under the H1 | services, industries, pricing, faq, blog |
 | `.tr-case`, `.tr-quote`, `.tr-creds` | Styles only | Not rendered (see below) |
 
@@ -240,9 +240,8 @@ Most settings that change between environments or over time live in
 | `analytics.ga4` | GA4 measurement ID. Loaded only after the visitor accepts cookies. |
 | `analytics.debug` | `true` logs every tracked event to the console |
 
-Phone, WhatsApp and social links are plain links in the partials, not settings
-here: add a WhatsApp number as an `https://wa.me/<number>` link in
-`_partials/footer.html` and `_partials/nap.html`, then re-stamp.
+Phone, WhatsApp and social links are plain links in `_partials/footer.html`
+and `_partials/nap.html`, not settings here. Change them there, then re-stamp.
 
 The email address and Instagram link are also written directly into
 `_partials/header.html`, `_partials/footer.html`, `_partials/nap.html`,
