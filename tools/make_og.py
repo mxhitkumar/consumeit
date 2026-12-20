@@ -14,8 +14,8 @@
                                                 (industry pages get theirs from build_industries.py)
 
 Pages: every page tools/build_sitemap.py would list (stamped, not noindex, with a
-canonical), plus any page in sitemap.xml that exists on disk. New pages are
-picked up automatically the next time the script runs.
+canonical). New pages are picked up automatically the next time the
+script runs.
 
 Headline: the page's <h1> if it is 60 characters or fewer; otherwise the H1's
 first sentence; otherwise the <title> without the "| Consumeit" suffix;
@@ -103,7 +103,6 @@ FOLDER_LABELS = {
 H1 = re.compile(r"<h1\b[^>]*>(.*?)</h1>", re.S | re.I)
 TITLE = re.compile(r"<title>(.*?)</title>", re.S | re.I)
 TAG = re.compile(r"<[^>]+>")
-LOC = re.compile(r"<loc>([^<]+)</loc>")
 CANON = re.compile(r'<link\s+rel="canonical"\s+href="([^"]+)"', re.I)
 ROBOTS = re.compile(r'<meta\s+name="robots"\s+content="([^"]*)"', re.I)
 
@@ -157,19 +156,8 @@ def slug(rel: str) -> str:
 
 
 def collect_pages() -> list[tuple[str, Path]]:
-    """[(canonical_url, path)] for indexable pages + sitemap.xml pages on disk."""
-    found = {url: p for url, p in build_sitemap.indexable()}
-    sm = ROOT / "sitemap.xml"
-    if sm.is_file():
-        for url in LOC.findall(sm.read_text(encoding="utf-8")):
-            url = url.strip()
-            if url in found or not url.startswith(ORIGIN + "/"):
-                continue
-            path = url[len(ORIGIN):]
-            p = ROOT / ("index.html" if path == "/" else path.lstrip("/"))
-            if p.is_file():
-                found[url] = p
-    return sorted(found.items(), key=lambda kv: kv[0])
+    """[(canonical_url, path)] for every indexable page, sorted by URL."""
+    return sorted(build_sitemap.indexable())
 
 
 def page_from_arg(arg: str) -> tuple[str, Path]:

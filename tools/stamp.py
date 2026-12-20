@@ -42,13 +42,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PARTIALS = ROOT / "_partials"
-SKIP = {"removedthings.html"}
-# xxxxxxx/ is the leftover ThemeForest demo (slated for deletion), not a site page.
-# _data/, _templates/ and blog-drafts/ hold sources, not pages; dist/ is build output.
-SKIP_DIRS = {
-    "_partials", "_data", "_templates", "tools", ".git", "xxxxxxx",
-    "node_modules", "dist", "blog-drafts",
-}
+# _data/ and _templates/ hold sources, not pages; dist/ is build output.
+SKIP_DIRS = {"_partials", "_data", "_templates", "tools", ".git", "dist"}
 # Folder -> header link that is the "parent" of every page in it.
 SECTIONS = {
     "services": "/service.html",
@@ -122,7 +117,7 @@ def stamp(text: str, path: Path) -> str:
 
 def is_page(p: Path) -> bool:
     rel = p.relative_to(ROOT)
-    return p.suffix == ".html" and rel.parts[0] not in SKIP_DIRS and rel.name not in SKIP
+    return p.suffix == ".html" and rel.parts[0] not in SKIP_DIRS
 
 
 def pages():

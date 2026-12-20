@@ -6,7 +6,7 @@
 Copies ONLY the public files, so repo internals (_partials/, tools/, README.md,
 render.yaml, SEO_STRATEGY.md, preview.py ...) are never served:
 
-    *.html at the root (except SKIP in stamp.py), services/, locations/,
+    *.html at the root, services/, locations/,
     industries/, blog/, free-tools/, assets/ (without assets/img/og/manifest.json),
     robots.txt, sitemap.xml, llms.txt and any root favicon.
 
@@ -91,8 +91,6 @@ def main() -> int:
 
     count = 0
     for p in sorted(ROOT.glob("*.html")):
-        if p.name in stamp.SKIP:
-            continue
         shutil.copy2(p, DIST / p.name)
         count += 1
     for name in DIRS:

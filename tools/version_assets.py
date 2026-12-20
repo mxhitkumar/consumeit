@@ -42,7 +42,7 @@ from pathlib import Path
 
 sys.dont_write_bytecode = True  # keep tools/ free of __pycache__
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import stamp  # noqa: E402  (only for its SKIP_DIRS / SKIP page rules)
+import stamp  # noqa: E402  (only for its SKIP_DIRS page rule)
 
 # (href|src)="  /assets/css/x.css | /assets/js/a/b.js  [?v=hash | ?other]  "
 REF = re.compile(
@@ -63,7 +63,7 @@ def targets(root: Path) -> list[Path]:
         out += sorted(p for p in tdir.iterdir() if p.is_file() and not p.name.startswith("."))
     for p in sorted(root.rglob("*.html")):
         rel = p.relative_to(root)
-        if rel.parts[0] in stamp.SKIP_DIRS or rel.name in stamp.SKIP:
+        if rel.parts[0] in stamp.SKIP_DIRS:
             continue
         out.append(p)
     return out

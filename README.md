@@ -156,8 +156,8 @@ To check that every page matches the partials without writing anything:
 python3.13 tools/stamp.py --check   # exits 1 if any page is out of date
 ```
 
-`stamp.py` skips `_partials/`, `_data/`, `_templates/`, `tools/`, `dist/`,
-`blog-drafts/` and `xxxxxxx/`. Any other `.html` file must contain stamp markers.
+`stamp.py` skips `_partials/`, `_data/`, `_templates/`, `tools/` and `dist/`.
+Any other `.html` file must contain stamp markers.
 
 > **Note:** use `python3.13` (or any Python 3.10+) for `stamp.py`. It now also
 > runs on the macOS Python 3.9 (`from __future__ import annotations`), and
