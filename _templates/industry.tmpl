@@ -6,7 +6,7 @@
     <title>{{ title }}</title>
     <meta name="description" content="{{ meta_description }}">
     <meta name="robots" content="{{ robots }}">
-    <meta name="author" content="Rohit Mudgil">
+    <meta name="author" content="Consumeit">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <link rel="canonical" href="{{ url }}">
 
@@ -49,7 +49,7 @@
         <div class="sv-hero__copy">
             <ol class="crumbs"><li><a href="/">Home</a></li><li><a href="/industries.html">Industries</a></li><li aria-current="page">{{ name }}</li></ol>
             <h1 id="ind-h1">{{ h1 | rich }}</h1>
-            <p class="tr-pagemeta">Written by <a href="/about.html#founder">Rohit Mudgil</a>, Founder &amp; CEO <span class="tr-pagemeta__sep" aria-hidden="true">·</span> Last reviewed <time datetime="{{ last_reviewed }}">{{ reviewed_human }}</time></p>
+            <p class="tr-pagemeta">Published by <a href="/about.html">Consumeit</a> <span class="tr-pagemeta__sep" aria-hidden="true">·</span> Last reviewed <time datetime="{{ last_reviewed }}">{{ reviewed_human }}</time></p>
             <p class="lede">{{ lede | rich }}</p>
             <div class="btn-row">
                 <a class="btn btn--accent btn--lg" href="/contact.html?industry={{ slug }}" data-track="contact_click" data-track-location="ind-hero" data-track-label="{{ slug }}">Let's Talk<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -253,7 +253,7 @@
 <!-- 13. WHO WROTE THIS -->
 <section class="sv-sec" id="author" aria-labelledby="ind-author-h">
     <div class="wrap sv-rail">
-        <div class="sv-rail__h" data-reveal><p class="eyebrow"><span class="eyebrow__n">12</span> Who wrote this</p></div>
+        <div class="sv-rail__h" data-reveal><p class="eyebrow"><span class="eyebrow__n">12</span> Who publishes this</p></div>
         <div class="sv-rail__m">
             <h2 id="ind-author-h" class="sv-small" data-reveal>{{ h2.author | rich }}</h2>
             <p class="lede ind-answer" data-reveal>{{ author_answer | rich }}</p>

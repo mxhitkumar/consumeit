@@ -186,17 +186,20 @@ Insert a component with its markers, then stamp the file:
 ```
 
 `about.html` must give the section around the founder card `id="founder"`,
-because the Person `@id`, the card's own link and every byline point at
+because the Person `@id` and the card's own link point at
 `/about.html#founder`. On `about.html` the marker is
 `<!-- @stamp author-card self=1 -->`: `self=1` drops the text the partial wraps
 in `{{ifnot:self}}…{{/ifnot}}`, so the card there doesn't link to its own
 section.
 
-Byline markup (update the date when the page is reviewed, and `dateModified`
-in that page's JSON-LD to match):
+Byline markup. Pages say "Published by Consumeit" and their JSON-LD `author`
+and `reviewedBy` point at `#organization`, because the founder has not signed
+off the drafted text. Switch a page to "Written by" only after he has read it.
+Update the date when the page is reviewed, and `dateModified` in that page's
+JSON-LD to match:
 
 ```html
-<p class="tr-pagemeta">Written by <a href="/about.html#founder">Rohit Mudgil</a>, Founder &amp; CEO
+<p class="tr-pagemeta">Published by <a href="/about.html">Consumeit</a>
   <span class="tr-pagemeta__sep" aria-hidden="true">·</span>
   Last reviewed <time datetime="2026-12-02">2 Dec 2026</time></p>
 ```
