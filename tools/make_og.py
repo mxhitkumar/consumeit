@@ -67,7 +67,7 @@ FONT = ROOT / "assets/fonts/Inter-normal.woff2"
 W, H = 1200, 630
 MAX_HEADLINE = 60
 MAX_BYTES = 150 * 1024
-TEMPLATE_VERSION = "1"  # bump to force every image to re-render after a design change
+TEMPLATE_VERSION = "2"  # bump to force every image to re-render after a design change
 
 # Page path (relative to the site root) -> headline, when the automatic choice
 # reads badly. Keep each one at 60 characters or fewer.
@@ -338,7 +338,7 @@ def og_html(title: str, tag: str, font_uri: str, logo_uri: str) -> str:
         "<div class=\"main\">"
         f"<p class=\"label\"><i></i>{html.escape(tag)}</p>"
         f"<h1>{html.escape(title)}</h1></div>"
-        "<p class=\"foot\"><span><b>consumeit.in</b> · Rohtak, Haryana</span>"
+        "<p class=\"foot\"><span><b>consumeit.in</b> · Delhi NCR, India</span>"
         "<span>Digital marketing, India</span></p>"
         f"</div><script>{FIT_JS}</script></body></html>"
     )
@@ -407,7 +407,7 @@ KEEP_ALT = {"index.html"}
 
 
 def alt_text(title: str) -> str:
-    return html.escape(f"{title.rstrip('.!?')}, from Consumeit, a digital marketing agency in Rohtak, Haryana", quote=True)
+    return html.escape(f"{title.rstrip('.!?')}, from Consumeit, a digital marketing agency in Delhi NCR", quote=True)
 
 
 def applied(job: dict, text: str) -> str:

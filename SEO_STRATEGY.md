@@ -1521,3 +1521,27 @@ The three new posts are not in the 11.7 scorecard. They have not been re-scored 
 - the school admission-season calendar post, already announced on the hub
 - `industries/trading-finance.html` (7.5 wave 2). It needs the owner to confirm the studio takes this work, plus a SEBI finfluencer-rules check.
 - the 7.6 platform checklists, a WhatsApp QR code generator and industry content calendars
+
+## 13. Location positioning: Delhi NCR, then India, then worldwide (2026-12-20)
+
+**Owner decision:** the site no longer names Rohtak. Consumeit is presented as based in **Delhi NCR**, serving Delhi NCR first, then all of India, then clients worldwide. Earlier sections that mention Rohtak describe the site as it was.
+
+**Why "Delhi NCR" is accurate:** Rohtak is one of the 14 Haryana districts in the National Capital Region (NCR Planning Board, [suo-motu disclosure updated 30.12.2024](https://ncrpb.nic.in/pdf_files/suo-motu-updated-30.12.2024.pdf)), so no office or address was invented.
+
+**What changed:**
+
+- Titles: home "Digital Marketing Agency in Delhi NCR, India"; `locations/india.html` "Digital Marketing in Delhi NCR and Across India"; about "Founder and Story, Delhi NCR, India"; real estate "Digital Marketing for Real Estate in Gurugram".
+- Home H1 keyword line: "A digital marketing agency in Delhi NCR for businesses across India and the world."
+- Organization JSON-LD: no locality or region in `address` (country only); `areaServed` is Delhi NCR (in India), India, Worldwide. Service and industry pages use Delhi NCR in place of Rohtak/Haryana.
+- `locations/india.html` is now the Delhi NCR + India page: names Delhi, Gurugram, Noida, Faridabad and Ghaziabad, and its FAQ (including the Hinglish one) says Delhi NCR.
+- Example searches in guides, glossary and industry pages use NCR places (Gurugram, Noida, Sonipat). Facts about Haryana regulators stay as they are, because they apply to clients there: Haryana RERA (real estate), BSEH (schools), HSSC (coaching).
+- All 44 share images re-rendered: the footer reads "Delhi NCR, India" (`make_og.py` TEMPLATE_VERSION 2).
+- No city doorway pages were added (spam-policy risk, as in 2.14 and 7.x).
+
+**Trade-off:** "digital marketing agency Rohtak" was the easiest query to win (3.x). Delhi NCR and India head terms are far more competitive; directories and large agencies hold most of page one. Content alone will not move the site to the top. Reviews, links and the Google Business Profile carry most of the weight.
+
+**Owner actions this needs:**
+
+1. Google Business Profile: hide the street address (service-area business) and set service areas to Delhi, Gurugram, Noida, Faridabad, Ghaziabad and the rest of NCR. The profile still shows Rohtak until this is done.
+2. Justdial, IndiaMART and any other listing: same change, so the name and area match the site.
+3. Ask happy clients in NCR for Google reviews, and get listed in NCR directories and chambers (TiE Delhi-NCR, PHDCCI).

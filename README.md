@@ -1,7 +1,7 @@
 # Consumeit website
 
 Source for [www.consumeit.in](https://www.consumeit.in), the marketing site for
-Consumeit, a digital marketing agency based in Rohtak, Haryana, India.
+Consumeit, a digital marketing agency based in Delhi NCR, India.
 
 The site is plain static HTML, CSS and vanilla JavaScript. It has no framework
 and no `npm`. The only build step is `tools/build.py`, which copies the public
@@ -173,8 +173,8 @@ or `<h3>` above them.
 | Partial / class | What it shows | Use it on |
 |---|---|---|
 | `author-card` → `.tr-person` | Founder card: "RM" initials avatar (photo `<img>` commented out until a photo exists), name, role, "5+ years in content creation and content strategy", two-sentence bio, LinkedIn, link to `/about.html#founder` | about (inside the element with `id="founder"`), compact on services, industries and blog posts |
-| `trust-strip` → `.tr-trust`, `.tr-metrics` | Four tiles: 25+ clients, founded 2025, 5+ years founder experience, Rohtak, Haryana with India and abroad; source line "Consumeit client records, Dec 2026"; "We don't publish client names without consent." | home, about, industries hub |
-| `nap` → `.tr-nap` | Name, Rohtak, Haryana (service-area business; meetings online), email, founded 2025, Find us on Google / Justdial / Instagram | contact, about, locations/india. The footer has its own compact copy (`.tr-nap--compact`). |
+| `trust-strip` → `.tr-trust`, `.tr-metrics` | Four tiles: 25+ clients, founded 2025, 5+ years founder experience, Delhi NCR with India and abroad; source line "Consumeit client records, Dec 2026"; "We don't publish client names without consent." | home, about, industries hub |
+| `nap` → `.tr-nap` | Name, Delhi NCR (service-area business; meetings online), email, founded 2025, Find us on Google / Justdial / Instagram | contact, about, locations/india. The footer has its own compact copy (`.tr-nap--compact`). |
 | `.tr-pagemeta` (no partial) | Byline under the H1 | services, industries, pricing, faq, blog |
 | `.tr-case`, `.tr-quote`, `.tr-creds` | Styles only | Not rendered (see below) |
 

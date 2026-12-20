@@ -535,7 +535,7 @@ def page_ld(d: dict, sib: dict, image: str = "") -> str:
             "audience": {"@type": "BusinessAudience", "audienceType": d["audience_type"]},
             "areaServed": [
                 {"@type": "Country", "name": "India"},
-                {"@type": "State", "name": "Haryana",
+                {"@type": "Place", "name": "Delhi NCR",
                  "containedInPlace": {"@type": "Country", "name": "India"}},
             ],
             "hasOfferCatalog": {
@@ -647,7 +647,7 @@ def context(d: dict, all_data: dict) -> dict:
     c["og_image"] = og_image(f"industries-{d['slug']}")
     c["jsonld"] = page_ld(d, c["siblings"], c["og_image"])
     c["og_alt"] = (f"Digital marketing for {lower_name(d['name_plural'])}, a guide from Consumeit, "
-                   "a digital marketing agency in Rohtak, Haryana")
+                   "a digital marketing agency in Delhi NCR")
     return c
 
 

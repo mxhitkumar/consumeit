@@ -5,12 +5,12 @@
   "name": "Real estate",
   "name_plural": "Real estate businesses",
   "audience_type": "Real estate developers, builders and registered agents",
-  "title": "Digital Marketing for Real Estate in Haryana | Consumeit",
-  "meta_description": "Real estate digital marketing in Haryana: qualified leads, site-visit videos and RERA-compliant ads for projects in Rohtak, Sonipat, Gurugram and nearby areas.",
-  "h1": "Real estate digital marketing in Haryana, *for site visits, not just leads.*",
-  "lede": "Lead forms with qualifying questions, project walk-through videos and RERA-compliant creatives for builders, developers and channel partners in Rohtak, Sonipat, Gurugram and the rest of Haryana.",
+  "title": "Digital Marketing for Real Estate in Gurugram | Consumeit",
+  "meta_description": "Real estate digital marketing in Gurugram and Haryana: qualified leads, site-visit videos and RERA-compliant ads for projects in Gurugram, Sonipat and nearby.",
+  "h1": "Real estate digital marketing in Gurugram, *for site visits, not just leads.*",
+  "lede": "Lead forms with qualifying questions, project walk-through videos and RERA-compliant creatives for builders, developers and channel partners in Gurugram, Sonipat and the rest of Haryana.",
   "intro": [
-    "Consumeit is a digital marketing agency in Rohtak, Haryana that plans property marketing around one goal: buyers who turn up for a site visit. We make project and locality videos, set up lead forms that ask the right questions, and design ads that carry the project's RERA registration number and the authority's website, as the law requires.",
+    "Consumeit is a digital marketing agency in Delhi NCR that plans property marketing around one goal: buyers who turn up for a site visit. We make project and locality videos, set up lead forms that ask the right questions, and design ads that carry the project's RERA registration number and the authority's website, as the law requires.",
     "Property buyers research for months, compare several projects and involve the whole family before they visit. Cheap leads from instant forms rarely survive that process, and a sales team that calls hundreds of uninterested numbers loses heart. Better marketing here means fewer, better leads: honest information on price, possession and location, clear answers to loan and approval questions, and a fast, polite follow-up."
   ],
   "card_summary": "Qualified leads, walk-through videos and RERA-compliant ads across Haryana.",
@@ -40,7 +40,7 @@
     "rules": "What advertising rules apply to real estate in Haryana?",
     "kpis": "Which numbers matter in real estate marketing?",
     "plan": "What would the first 90 days look like for a project?",
-    "season": "When do property buyers in Haryana decide?",
+    "season": "When do property buyers in Delhi NCR decide?",
     "services": "Consumeit services that fit real estate",
     "faq": "Questions builders and brokers often have",
     "proof": "Real estate projects we can show",
@@ -73,7 +73,7 @@
     {
       "priority": 2,
       "channel": "Google Search for project and locality searches",
-      "why": "People searching a project name, \"plots in Rohtak\" or \"flats on Dwarka Expressway\" are already comparing. Search ads and a fast project page catch that intent and stop competitors taking your project-name searches."
+      "why": "People searching a project name, \"plots in Sonipat\" or \"flats on Dwarka Expressway\" are already comparing. Search ads and a fast project page catch that intent and stop competitors taking your project-name searches."
     },
     {
       "priority": 3,
@@ -112,7 +112,7 @@
     },
     {
       "format": "Locality drive video",
-      "example_topic": "The drive from IMT Rohtak to the project in real time, with landmarks"
+      "example_topic": "The drive from the nearest highway exit to the project in real time, with landmarks"
     },
     {
       "format": "Price and payment-plan explainer",
@@ -138,7 +138,7 @@
   "compliance": [
     {
       "rule": "RERA Act, 2016, Section 3: register before advertising",
-      "plain_meaning": "A project that needs registration can't be advertised, marketed, booked or sold until the state authority registers it. In Haryana that is HRERA Gurugram for Gurugram district and HRERA Panchkula for the other districts, including Rohtak and Sonipat.",
+      "plain_meaning": "A project that needs registration can't be advertised, marketed, booked or sold until the state authority registers it. In Haryana that is HRERA Gurugram for Gurugram district and HRERA Panchkula for the other districts, including Sonipat.",
       "source_label": "MoHUA, RERA Act, 2016",
       "source_url": "https://mohua.gov.in/cms/real-estate-regulation-and-development-act-2016.php",
       "last_checked": "2026-12-02"
@@ -218,8 +218,8 @@
     }
   ],
   "seasonality": [
-    "Property decisions in Haryana follow the family calendar as much as the market. Many buyers prefer to book during auspicious periods such as Navratri, Dussehra, Dhanteras and Diwali, and around Akshaya Tritiya, while Shraadh (Pitru Paksha) and Kharmas are traditionally avoided for new purchases. Year-end tax planning before March and new launches also shift demand.",
-    "We use the quiet periods to film progress, answer buyer questions and build a list of interested families, then put most of the ad budget into the weeks before an auspicious window. Local news matters too: a new road link, industrial units opening around IMT Rohtak or a new sector in Gurugram can each bring a wave of searches, and we plan content around them when they happen."
+    "Property decisions in Delhi NCR follow the family calendar as much as the market. Many buyers prefer to book during auspicious periods such as Navratri, Dussehra, Dhanteras and Diwali, and around Akshaya Tritiya, while Shraadh (Pitru Paksha) and Kharmas are traditionally avoided for new purchases. Year-end tax planning before March and new launches also shift demand.",
+    "We use the quiet periods to film progress, answer buyer questions and build a list of interested families, then put most of the ad budget into the weeks before an auspicious window. Local news matters too: a new road link, industrial units opening around IMT Manesar or a new sector in Gurugram can each bring a wave of searches, and we plan content around them when they happen."
   ],
   "season_calendar": [
     {
@@ -316,13 +316,13 @@
     "h2": "Fewer leads, *more site visits.*",
     "lede": "Tell us the project, where it is and its RERA status. We'll suggest a launch plan and how we would measure it."
   },
-  "primary_kw": "real estate digital marketing in Haryana",
+  "primary_kw": "real estate digital marketing in Gurugram",
   "secondary_kws": [
     "real estate marketing agency",
     "property lead generation",
     "RERA advertising rules in Haryana",
     "real estate marketing in Gurugram",
-    "real estate marketing in Rohtak"
+    "real estate marketing in Delhi NCR"
   ],
   "search_keywords": [
     "real estate",
@@ -339,7 +339,7 @@
     "gurugram",
     "sonipat"
   ],
-  "search_title": "Real estate in Haryana",
+  "search_title": "Real estate in Gurugram",
   "search_blurb": "Site-visit leads and RERA-compliant ads.",
   "date_published": "2026-12-02",
   "last_reviewed": "2026-12-03",
@@ -367,7 +367,7 @@
     },
     {
       "url": "/locations/india.html",
-      "title": "Consumeit in Rohtak, Haryana and India",
+      "title": "Consumeit in Delhi NCR and India",
       "summary": "Where we are based and how we work with clients online.",
       "kind": "Page"
     },
