@@ -1504,7 +1504,7 @@ The three new posts are not in the 11.7 scorecard. They have not been re-scored 
 2. After deploy:
    - Submit the 44-URL sitemap in GSC and Bing.
    - Request indexing for the 17 wave 2 URLs and the 3 new posts.
-3. Founder sign-off on bylines, now on 3 more posts. Otherwise use "Published by Consumeit" and remove `reviewedBy`.
+3. Founder sign-off on bylines. The 3 wave 3 posts now say "Published by Consumeit" (author meta and BlogPosting `author` point to the organisation, 2026-12-20). The wave 1 and 2 pages still say "Written by Rohit Mudgil" until he approves them or they get the same change.
 4. The clinic-offer decision. 12.4 gives the owner both NMC paragraphs.
 5. The owner data in 9.4 and section 10:
    - founder photo
