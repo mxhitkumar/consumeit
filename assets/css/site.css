@@ -1404,7 +1404,7 @@ html[data-motion="paused"] .dp .dp-a, html[data-motion="paused"] .dp .dp-m, html
   .tr-person__avatar, .tr-person__photo { width: 3.75rem; height: 3.75rem; font-size: 1.125rem; }
 }
 
-/* Byline: Written by Rohit Mudgil, Founder & CEO · Last reviewed 2 Dec 2026 */
+/* Byline: Published by Consumeit · Last reviewed 2 Dec 2026 */
 /* Plain inline text (not flex), so loose text around the link keeps its normal
    spacing ("Rohit Mudgil, Founder") and long bylines wrap like a sentence. */
 .tr-pagemeta {
